@@ -1,14 +1,15 @@
 /* Wiki of the simulator: the game's own plates (pale sheet, PT Sans, desk blue, red index). */
 @font-face{font-family:"PT Sans";src:url(fonts/PTSans-Regular.woff2) format("woff2");font-weight:400}
 @font-face{font-family:"PT Sans";src:url(fonts/PTSans-Bold.woff2) format("woff2");font-weight:700}
-:root{color-scheme:light dark;--bg:light-dark(#f3f3ef,#14181b);--plate:light-dark(#d9dbd6,#1e2428);
---ink:light-dark(#15181b,#e4e5e0);--soft:light-dark(#4b5257,#a9afb1);--rule:light-dark(#b3b7b2,#3a4349);
---blue:light-dark(#1f4b75,#8fbae2);--sign:#1f4b75;--red:light-dark(#b0241b,#ff8a7d);--mark:light-dark(#dfe6ec,#26323c);
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#14181b);--plate:light-dark(#e1e6e8,#1e2428);
+--ink:light-dark(#15181b,#e4e5e0);--soft:light-dark(#4b5257,#a9afb1);--rule:light-dark(#b0b8bb,#3a4349);
+--blue:light-dark(#1d5469,#8cc3d6);--sign:#1f3c48;--red:light-dark(#b0241b,#ff8a7d);--mark:light-dark(#dbe5e8,#24343b);
 --pipe:light-dark(#1f4b75,#7fb0dc);--steam:light-dark(#8a8f8c,#9aa3a6)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:76px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "PT Sans",system-ui,sans-serif;overflow-x:clip}
+i{font-style:normal}
 a{color:var(--blue);text-underline-offset:3px}
 :focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 header{position:sticky;top:0;z-index:5;display:flex;gap:16px;align-items:center;background:var(--plate);border-bottom:1px solid var(--rule);padding:8px 16px;min-height:60px}
@@ -52,7 +53,7 @@ input[type=checkbox]:checked{background:linear-gradient(45deg,transparent 45%,va
 label:has(:checked) span{color:var(--soft)}
 .reset{margin:10px 0 0}
 .near{display:grid;grid-template-columns:1fr 1fr;gap:24px;border-top:2px solid var(--ink);margin-top:56px;padding-top:14px}
-.near a{font-weight:700}.near a:last-child{text-align:right}.near a span{display:block;font-weight:400;font-size:15px;color:var(--soft)}
+.near a{font-weight:700}.near a:last-child{text-align:right}.near a span{font-weight:400;color:var(--soft)}
 .plan{position:relative;margin:0 0 30px}.plan img{display:block;width:100%;height:auto}
 .plan a{position:absolute;transform:translate(-50%,-50%);background:var(--plate);color:var(--ink);text-decoration:none;font-size:15px;line-height:1.2;padding:6px 10px;border:1px solid #14181b;white-space:nowrap}
 .plan a:hover{background:var(--sign);color:#fff}

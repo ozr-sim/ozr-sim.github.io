@@ -1,7 +1,8 @@
 /* Site: the shell and the home page, over wiki.css (the plates of the game). */
-:root{--dark:#14181b;--deep:light-dark(#1f4b75,#183b5d)}
+:root{--dark:#14181b;--deep:#1f3c48}
 .skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;z-index:9;background:var(--bg);padding:8px 12px}
-header{gap:8px 16px}header .sign{flex:none}
+header{gap:8px 16px}header .sign{flex:none;align-items:center;gap:10px;background:none;color:var(--ink);padding:0;outline:0}.sign img{display:block}
+.sign:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 .top,.langs{display:flex;flex:none}.top{margin-left:auto;order:2}.langs{order:3}.find{order:1;margin-left:0;flex:1 1 200px;max-width:380px}
 .top a,.langs a{display:grid;place-items:center;min-height:44px;padding:0 12px;color:var(--ink);text-decoration:none;font-size:16px}
 .langs a{padding:0 9px;min-width:40px}
@@ -20,13 +21,14 @@ section.in{padding-block:clamp(44px,6vw,84px)}
 .home td:not(:first-child),.home th:not(:first-child){white-space:nowrap}
 
 .hero{background:var(--deep);color:#fff}
-.hero img{display:block;width:100%;height:min(56vh,47.5vw);min-height:240px;object-fit:cover;object-position:50% 45%}
-.hero .in{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px clamp(28px,5vw,80px);padding-block:clamp(28px,3.6vw,52px)}
-.hero h1{font-size:clamp(32px,4.4vw,52px);margin:0 0 14px}
-.hero .lead{color:#e3eaf1;margin:0;max-width:54ch}
-.soon{border:1px solid #fff;outline:1px solid #fff;outline-offset:4px;margin:5px;padding:20px 22px;align-self:start}
+.hero>img{display:block;width:100%;height:min(56vh,47.5vw);min-height:240px;object-fit:cover;object-position:50% 45%}
+.hero .in{display:grid;grid-template-columns:auto minmax(0,1.5fr) minmax(0,1fr);gap:28px clamp(24px,3.4vw,52px);padding-block:clamp(28px,3.6vw,52px)}
+.logo{display:block;width:clamp(190px,19vw,250px);height:auto;margin:-10px 0 0 -12px}
+.hero h1{font-size:clamp(32px,3.6vw,44px);margin:0 0 14px}
+.hero .lead{color:#dfe7e9;margin:0;max-width:54ch}
+.soon{align-self:start}
 .home .soon h2{font-size:clamp(23px,2.3vw,28px);margin:0 0 8px}.soon p{margin:0 0 18px}
-.key{display:inline-block;background:#f3f3ef;color:#15181b;font-weight:700;text-decoration:none;padding:11px 20px}
+.key{display:inline-block;background:#fff;color:#15181b;font-weight:700;text-decoration:none;padding:11px 20px}
 .key:hover{background:#15181b;color:#fff}.key:focus-visible{outline-color:#fff}
 
 .play,.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:28px clamp(28px,5vw,80px)}
@@ -38,27 +40,10 @@ section.in{padding-block:clamp(44px,6vw,84px)}
 .photo>img{display:block;width:100%;height:min(62vh,50vw);min-height:220px;object-fit:cover;object-position:50% 40%}
 .photo .in{padding-block:clamp(32px,4vw,56px) clamp(44px,6vw,84px)}
 .photo .say{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:0 clamp(28px,5vw,80px)}.photo .say p{margin-top:4px}
-.desks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:36px}
+.desks{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:28px 32px;margin-top:36px}.desks a:first-child{grid-row:span 2}
 .desks a{color:var(--ink);text-decoration:none}.desks img{display:block;width:100%;height:auto}
 .desks b{display:block;font-size:20px;margin:12px 0 2px;color:var(--blue);text-decoration:underline;text-underline-offset:3px}
 .desks a:hover b{text-decoration-thickness:3px}
-
-.core{background:var(--dark);color:#e4e5e0;--soft:#a9afb1}
-.core .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,600px);gap:32px clamp(28px,5vw,80px);padding-block:clamp(44px,6vw,84px)}
-.core a{color:#a9cdee}
-#core{display:block;width:100%;aspect-ratio:1;cursor:crosshair;touch-action:pan-y}
-#tip{margin:10px 0;min-height:1.6em;font-size:16px}
-.legend{list-style:none;margin:0;padding:12px 0 0;border-top:1px solid #3a4349;display:grid;grid-template-columns:1fr 1fr;gap:4px 18px;font-size:15px;color:var(--soft);max-width:none}
-.legend i{display:inline-block;width:12px;height:12px;margin-right:9px}
-.legend .green{background:#4fae78}.legend .red{background:#d8483b}.legend .yellow{background:#dcbf45}.legend .blue{border:2px solid #6fa8ef;border-radius:50%}
-.scram{display:flex;gap:26px;align-items:center;margin:26px 0 18px}
-#az5{width:108px;height:108px;border-radius:50%;border:8px solid #0a0c0d;outline:2px solid #59636a;background:#bf2a1c;color:#fff;font:700 24px "PT Sans",sans-serif;box-shadow:inset 0 -7px 0 #841a10}
-#az5:hover{background:#d13224}#az5:active,#az5.down{box-shadow:inset 0 4px 0 #841a10}
-#az5.back{width:auto;height:auto;border-radius:0;border:1px solid #59636a;outline:0;background:none;box-shadow:none;font-size:16px;font-weight:400}
-#az5.back:hover{background:#2a3238}#az5:focus-visible{outline:3px solid #a9cdee;outline-offset:3px}
-#clock{margin:0;font-size:40px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1}
-#log{list-style:none;padding:0;margin:0 0 20px;font-size:16px;min-height:0}#log:not(:empty){border-top:1px solid #3a4349}
-#log li{display:grid;grid-template-columns:78px minmax(0,1fr);gap:12px;margin:0;padding:7px 0;border-bottom:1px solid #2a3238}#log b{font-variant-numeric:tabular-nums}
 
 .curve .chart{max-width:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 40px}.curve .cell{min-width:0}.curve details{grid-column:1/-1}
 section.in.curve{padding-top:clamp(44px,5vw,64px)}
@@ -66,11 +51,13 @@ section.in.curve{padding-top:clamp(44px,5vw,64px)}
 @media(max-width:900px){
 .wiki header{flex-wrap:wrap}.wiki .find{order:5;flex:1 1 60%;max-width:none}#menu{order:4}
 .wiki #side{inset:113px 0 0}html:has(.wiki){scroll-padding-top:128px}
-.hero .in,.play,.calc,.photo .say,.core .in{grid-template-columns:minmax(0,1fr)}
+.hero .in{grid-template-columns:auto minmax(0,1fr)}.hero .soon{grid-column:1/-1}
+.play,.calc,.photo .say{grid-template-columns:minmax(0,1fr)}
 .curve .chart{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){
-header{padding:8px 10px}.sign{padding:6px 11px}.top a{padding:0 8px}.langs a{padding:0 5px;min-width:36px}.top{margin-left:auto}
-.desks{grid-template-columns:minmax(0,1fr)}.home table{font-size:16px}.home td,.home th{padding-right:12px}.home td:last-child,.home th:last-child{padding-right:0}
+.hero .in{grid-template-columns:minmax(0,1fr)}.logo{width:200px}
+header{padding:8px 10px}.top a{padding:0 8px}.langs a{padding:0 5px;min-width:36px}.top{margin-left:auto}
+.desks{grid-template-columns:minmax(0,1fr)}.desks a:first-child{grid-row:auto}.home table{font-size:16px}.home td,.home th{padding-right:12px}.home td:last-child,.home th:last-child{padding-right:0}
 .play td:nth-child(3),.play th:nth-child(3){display:none}
-.calc td:not(:first-child),.calc th:not(:first-child){white-space:normal}.legend{grid-template-columns:1fr}}
+.calc td:not(:first-child),.calc th:not(:first-child){white-space:normal}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
