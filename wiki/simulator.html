@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>What is simulated, and how, ОЗР wiki</title>
+<meta name="claude:search" content="No dial is animated by hand. The needles read a plant computed ten times a second, and the controls have no effect except through it.">
+<meta name="description" content="No dial is animated by hand. The needles read a plant computed ten times a second, and the controls have no effect except through it.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="What is simulated, and how, ОЗР wiki">
+<meta property="og:description" content="No dial is animated by hand. The needles read a plant computed ten times a second, and the controls have no effect except through it.">
+<link rel="alternate" hreflang="en" href="https://ozr-sim.github.io/ozr.github.io/wiki/simulator.html">
+<link rel="alternate" hreflang="fr" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/simulator.html">
+<link rel="alternate" hreflang="ru" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/simulator.html">
+<link rel="canonical" href="https://ozr-sim.github.io/ozr.github.io/wiki/simulator.html">
+<meta property="og:image" content="https://ozr-sim.github.io/ozr.github.io/static/img/share.jpg">
+<link rel="icon" href="../static/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../static/wiki.css">
+<link rel="stylesheet" href="../static/site.css">
+</head>
+<body class="wiki">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="sign" href="../index.html"><b>ОЗР</b></a>
+<button id="menu" aria-expanded="false" aria-controls="side">Contents</button><div class="find"><input id="find" type="search" placeholder="Search: ДРК, АЗ-5, period…" aria-label="Search the wiki" autocomplete="off"><div id="hits" hidden></div></div>
+<nav class="top" aria-label="Main"><a href="../index.html">The game</a><a href="../wiki/index.html" aria-current="page">Wiki</a></nav>
+<nav class="langs" aria-label="Language"><a href="../wiki/simulator.html" lang="en" hreflang="en" title="English" aria-current="true">EN</a><a href="../fr/wiki/simulator.html" lang="fr" hreflang="fr" title="Français">FR</a><a href="../ru/wiki/simulator.html" lang="ru" hreflang="ru" title="Русский">RU</a></nav>
+</header>
+<div class="room"><nav id="side" aria-label="Contents"><h2>Getting started</h2><ul><li><a href="index.html">Home</a></li><li><a href="simulator.html" aria-current="page">The simulator</a></li><li><a href="launching.html">Launching the game</a></li><li><a href="controls.html">Controls and screen</a></li><li><a href="scenarios.html">Scenarios</a></li><li><a href="crew.html">The crew and the network</a></li><li><a href="time.html">Time</a></li></ul><h2>How the plant works</h2><ul><li><a href="plant.html">Overview</a></li><li><a href="reactor.html">The reactor</a></li><li><a href="rods.html">The rods</a></li><li><a href="ozr.html">ОЗР, the margin</a></li><li><a href="xenon.html">Xenon</a></li><li><a href="regulators.html">The regulators</a></li><li><a href="protections.html">The protections</a></li><li><a href="circuit.html">The main circuit</a></li><li><a href="steam.html">Steam and feedwater</a></li><li><a href="turbines.html">The turbines</a></li><li><a href="electricity.html">Electricity</a></li><li><a href="auxiliaries.html">The auxiliaries</a></li><li><a href="skala.html">SKALA</a></li><li><a href="alarms.html">Alarms</a></li></ul><h2>The room</h2><ul><li><a href="room.html">Tour of the room</a></li><li><a href="desk-a.html">Desk А</a></li><li><a href="desk-p.html">Desk П</a></li><li><a href="desk-t.html">Desk Т</a></li><li><a href="panels.html">Wall panels</a></li></ul><h2>Running the unit</h2><ul><li><a href="start-up.html">Start-up: the whole plan</a></li><li><a href="start-up-1.html">1. Restoring power</a></li><li><a href="start-up-2.html">2. Water and pumps</a></li><li><a href="start-up-3.html">3. Going critical</a></li><li><a href="start-up-4.html">4. Nuclear heat-up</a></li><li><a href="start-up-5.html">5. The first turbine</a></li><li><a href="start-up-6.html">6. Up to 50 %</a></li><li><a href="at-power.html">At power</a></li><li><a href="shutdown.html">Planned shutdown</a></li><li><a href="pump-trip.html">Loss of a main pump</a></li><li><a href="26-april-1986.html">26 April 1986</a></li><li><a href="troubleshooting.html">When something goes wrong</a></li></ul><h2>Reference</h2><ul><li><a href="needles.html">Reading the needles</a></li><li><a href="glossary.html">Glossary and alphabet</a></li><li><a href="assumptions.html">Assumptions and limits</a></li></ul></nav><main id="main"><article><h1>What is simulated, and how</h1><p class="lead">No dial is animated by hand. The needles read a plant computed ten times a second, and the controls have no effect except through it.</p><h2 id="two-programs-in-one">Two programs in one</h2>
+<p>The <strong>core</strong> computes the plant: neutrons, heat, water, steam, turbines, electrical network, protections, the SKALA computer. It knows nothing about the 3D room and can run on its own.</p>
+<p>The <strong>game</strong> draws the room, passes your actions to the core and shows what it answers. An action never moves a needle directly: it changes a setpoint or a breaker, the plant reacts, the needle follows.</p>
+<p>The core is deterministic: the same state and the same actions give the same result, to the last bit. That is what lets <a href="launching.html#saving-and-resuming">saves</a> resume exactly, and <a href="crew.html#playing-on-a-local-network">network games</a> stay in step while exchanging nothing but clicks.</p>
+<h2 id="what-the-core-computes">What the core computes</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Area</th>
+<th>What is computed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Neutrons</td>
+<td>The flux over 120 radial zones and 28 slices of 25 cm, six groups of delayed neutrons, xenon and iodine in every cell</td>
+</tr>
+<tr>
+<td>Rods</td>
+<td>The 211 rods one by one, with their absorber, water gap and graphite displacer</td>
+</tr>
+<tr>
+<td>Heat</td>
+<td>Fuel, graphite and water by zone, decay heat after shutdown, margin to the boiling crisis</td>
+</tr>
+<tr>
+<td>Circuit</td>
+<td>The eight main pumps, their valves, the drum separators, level and pressure</td>
+</tr>
+<tr>
+<td>Steam</td>
+<td>Two turbines with rotor, vibration and expansion, steam dumps, safety valves, feedwater</td>
+</tr>
+<tr>
+<td>Electricity</td>
+<td>The complete own-needs diagram: busbars, breakers, automatic transfers, diesels, battery</td>
+</tr>
+<tr>
+<td>Protections</td>
+<td>АЗ-5, АЗ-1 to АЗ-3, local protection, regulators, interlocks, 25 alarms</td>
+</tr>
+<tr>
+<td>SKALA</td>
+<td>Imperfect sensors, periodic scans, the ПРИЗМА calculation and its sheets</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="time-is-never-faked">Time is never faked</h2>
+<p>A cold start-up takes about forty hours of plant time, as in reality. The game shortens no single process: it only offers to <a href="time.html">speed time up</a>, evenly for the whole plant.</p>
+<h2 id="three-levels-of-certainty">Three levels of certainty</h2>
+<p>Public documentation on the RBMK is plentiful but full of holes. Every constant in the code therefore carries its source, or admits that it has none.</p>
+<p><strong>Sourced.</strong> Rod geometry, flows, pressures, main setpoints, electrical diagram, the 1986 timeline: the INSAG-7 report, plant manuals, publications.</p>
+<p><strong>Deduced or tuned.</strong> The value follows from another one, or was adjusted so that the plant shows a known behaviour.</p>
+<p><strong>Assumed.</strong> Nothing was found. This is common for the exact role of a key or the scale of a dial, which photographs do not let you read.</p>
+<p>The register holds 990 entries that are not directly sourced, 602 of them assumed. <a href="assumptions.html">The assumptions page</a> says which ones weigh on the game.</p>
+<h2 id="agreement-with-the-real-plant">Agreement with the real plant</h2>
+<p>At full power, with the crew at the controls:</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Real plant</th>
+<th>Simulator</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Steam produced</td>
+<td>5,600 t/h</td>
+<td>5,585 t/h</td>
+</tr>
+<tr>
+<td>Flow through the core</td>
+<td>37,500 t/h</td>
+<td>37,040 t/h</td>
+</tr>
+<tr>
+<td>Steam quality at the outlet</td>
+<td>14.5 %</td>
+<td>14.9 %</td>
+</tr>
+<tr>
+<td>Water at the core inlet</td>
+<td>270 °C</td>
+<td>267 °C</td>
+</tr>
+<tr>
+<td>Separator pressure</td>
+<td>6.77 MPa</td>
+<td>6.77 MPa</td>
+</tr>
+<tr>
+<td>Electrical power</td>
+<td>1,000 MW</td>
+<td>999 MW</td>
+</tr>
+</tbody>
+</table></div>
+<p>These figures date from the validation of the model, in November 2026.</p><nav class="near" aria-label="Neighbouring pages"><a href="index.html"><span>Previous page</span>The control room of an RBMK-1000</a><a href="launching.html"><span>Next page</span>Launching, settings and saves</a></nav></article></main></div><dialog id="big"><button>Close</button><img alt=""></dialog>
+<footer><p>Independent and unofficial, with no link to any operator, vendor or agency. Neither a training tool nor a safety reference.</p><p>Core map: <a href="https://commons.wikimedia.org/wiki/File:RBMK_Reaktor_ChNPP-4.svg">RBMK Reaktor ChNPP-4</a>, Wikimedia Commons, public domain. Events of 26 April 1986: INSAG-7, IAEA.</p></footer>
+<script>window.T={"none": "Nothing found. Try a shorter word, or the Russian name on the plate.", "untick": "Untick the whole page", "table": "Values as a table", "time": "Time", "sep": ": ", "units": {"% du nominal": "% of rated", "barres": "rods", "% de réactivité absorbée": "% of reactivity absorbed", "tr/min": "rpm"}, "names": {"Température du circuit": "Circuit temperature", "Pression des séparateurs": "Separator pressure", "Puissance du réacteur": "Reactor power", "Puissance électrique": "Electrical power", "Ouverture de la БРУ-К": "Opening of the БРУ-К", "Marge ОЗР": "ОЗР margin", "Après un arrêt depuis 100 %": "After a shutdown from 100 %", "Après une baisse de 100 à 50 %": "After a reduction from 100 to 50 %"}, "press": "{mpa} MPa, water at {t} °C, needle of 5П at {n}", "point": "Point at a rod to read its position.", "cell": "Cell {x}-{y}, {role}{pos}", "into": ", {m} m into the core", "out": ", fully withdrawn", "role": {"green": "manual, local or shutdown rod", "red": "automatic regulator rod", "yellow": "short rod, enters from below", "blue": "flux detector"}, "again": "Return to 01:22:30", "events": ["About 200 MW thermal. Four main pumps are running down with turbine 8.", "АЗ-5 pressed. Shutdown and manual rods start down.", "Emergency signals: period under 20 s, power above 530 MW.", "The run-down pumps disconnect.", "Coolant flow falls sharply. Drum pressure and level jump.", "Signal: pressure rise in the reactor space. Rod drives lose power.", "Rods stopped 2.5 to 3 m into their 7 m travel. End of record."]};</script>
+<script src="../static/data.js"></script>
+<script src="../static/search-en.js"></script>
+<script src="../static/charts.js"></script>
+<script src="../static/wiki.js"></script>
+</body>
+</html>

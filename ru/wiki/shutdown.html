@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Плановый останов, Вики ОЗР</title>
+<meta name="claude:search" content="Спуститься за три с половиной часа, затем расхолаживать сутки. Реактор останавливается одним движением, тепло — нет.">
+<meta name="description" content="Спуститься за три с половиной часа, затем расхолаживать сутки. Реактор останавливается одним движением, тепло — нет.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Плановый останов, Вики ОЗР">
+<meta property="og:description" content="Спуститься за три с половиной часа, затем расхолаживать сутки. Реактор останавливается одним движением, тепло — нет.">
+<link rel="alternate" hreflang="en" href="https://ozr-sim.github.io/ozr.github.io/wiki/shutdown.html">
+<link rel="alternate" hreflang="fr" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/shutdown.html">
+<link rel="alternate" hreflang="ru" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/shutdown.html">
+<link rel="canonical" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/shutdown.html">
+<meta property="og:image" content="https://ozr-sim.github.io/ozr.github.io/static/img/share.jpg">
+<link rel="icon" href="../../static/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../static/wiki.css">
+<link rel="stylesheet" href="../../static/site.css">
+</head>
+<body class="wiki">
+<a class="skip" href="#main">К содержимому</a>
+<header>
+<a class="sign" href="../index.html"><b>ОЗР</b></a>
+<button id="menu" aria-expanded="false" aria-controls="side">Содержание</button><div class="find"><input id="find" type="search" placeholder="Поиск: ДРК, АЗ-5, период…" aria-label="Поиск по вики" autocomplete="off"><div id="hits" hidden></div></div>
+<nav class="top" aria-label="Основное меню"><a href="../index.html">Игра</a><a href="../wiki/index.html" aria-current="page">Вики</a></nav>
+<nav class="langs" aria-label="Язык"><a href="../../wiki/shutdown.html" lang="en" hreflang="en" title="English">EN</a><a href="../../fr/wiki/shutdown.html" lang="fr" hreflang="fr" title="Français">FR</a><a href="../../ru/wiki/shutdown.html" lang="ru" hreflang="ru" title="Русский" aria-current="true">RU</a></nav>
+</header>
+<div class="room"><nav id="side" aria-label="Содержание"><h2>С чего начать</h2><ul><li><a href="index.html">Главная</a></li><li><a href="simulator.html">Симулятор</a></li><li><a href="launching.html">Запуск игры</a></li><li><a href="controls.html">Управление и экран</a></li><li><a href="scenarios.html">Сценарии</a></li><li><a href="crew.html">Смена и сеть</a></li><li><a href="time.html">Время</a></li></ul><h2>Как работает блок</h2><ul><li><a href="plant.html">Общий обзор</a></li><li><a href="reactor.html">Реактор</a></li><li><a href="rods.html">Стержни</a></li><li><a href="ozr.html">ОЗР</a></li><li><a href="xenon.html">Ксенон</a></li><li><a href="regulators.html">Регуляторы</a></li><li><a href="protections.html">Защиты</a></li><li><a href="circuit.html">Главный контур</a></li><li><a href="steam.html">Пар и питательная вода</a></li><li><a href="turbines.html">Турбины</a></li><li><a href="electricity.html">Электрика</a></li><li><a href="auxiliaries.html">Вспомогательные системы</a></li><li><a href="skala.html">СКАЛА</a></li><li><a href="alarms.html">Сигнализация</a></li></ul><h2>Помещение</h2><ul><li><a href="room.html">Обзор помещения</a></li><li><a href="desk-a.html">Пульт А</a></li><li><a href="desk-p.html">Пульт П</a></li><li><a href="desk-t.html">Пульт Т</a></li><li><a href="panels.html">Настенные панели</a></li></ul><h2>Управление блоком</h2><ul><li><a href="start-up.html">Пуск: общий план</a></li><li><a href="start-up-1.html">1. Подать напряжение</a></li><li><a href="start-up-2.html">2. Вода и насосы</a></li><li><a href="start-up-3.html">3. Критическое состояние</a></li><li><a href="start-up-4.html">4. Ядерный разогрев</a></li><li><a href="start-up-5.html">5. Первая турбина</a></li><li><a href="start-up-6.html">6. До 50 %</a></li><li><a href="at-power.html">На мощности</a></li><li><a href="shutdown.html" aria-current="page">Плановый останов</a></li><li><a href="pump-trip.html">Потеря ГЦН</a></li><li><a href="26-april-1986.html">26 апреля 1986 года</a></li><li><a href="troubleshooting.html">Если что-то пошло не так</a></li></ul><h2>Справочник</h2><ul><li><a href="needles.html">Как читать приборы</a></li><li><a href="glossary.html">Глоссарий</a></li><li><a href="assumptions.html">Допущения и ограничения</a></li></ul></nav><main id="main"><article><h1>Плановый останов</h1><p class="lead">Спуститься за три с половиной часа, затем расхолаживать сутки. Реактор останавливается одним движением, тепло — нет.</p><h2 id="marhrut">Маршрут</h2>
+<div class="chart" data-chart="arret"></div>
+
+<p>Останов, выполненный моделируемой сменой, от 100 % до кнопки АЗ-5.</p>
+<p>ОЗР уменьшается с тридцати стержней примерно до двадцати: весь спуск растёт ксенон. Поэтому медлить не стоит.</p>
+<h2 id="spustitsa-do-20">Спуститься до 20 %</h2>
+<ul>
+<li><label><input type="checkbox" id="k-arret-0"><span>3А: снижайте «ЗдМ» примерно на 0,45 % в минуту.</span></label></li>
+<li><label><input type="checkbox" id="k-arret-1"><span>Около 58 %: 5П, ключ «УРОВЕНЬ» повернуть, в положение «малая мощность».</span></label></li>
+<li><label><input type="checkbox" id="k-arret-2"><span>Останавливайте лишние ПЭН, по одному на каждые потерянные 25 %.</span></label></li>
+<li><label><input type="checkbox" id="k-arret-3"><span>Перемещайте стержни из окна L.</span></label></li>
+</ul>
+<p>Первая задача на 50 %. Если ОЗР упал до 16, не упорствуйте: сразу нажимайте АЗ-5. Сценарий засчитает неудачу, если турбины ещё в сети, но так предписано действовать.</p>
+<h2 id="perevesti-sobstvennye-nuzhdy-na-rezerv">Перевести собственные нужды на резерв</h2>
+<p>Генераторы ещё питают насосы. Если остановить их без подготовки, все четыре секции погаснут вместе и сразу сработает АЗ-5.</p>
+<ul>
+<li><label><input type="checkbox" id="k-arret-4"><span>Около 20 %, электрический щит: включите «Р-7РА», <strong>затем</strong> отключите «Т-7РА».</span></label></li>
+<li><label><input type="checkbox" id="k-arret-5"><span>Так же Р-7РБ и Т-7РБ, Р-8РА и Т-8РА, Р-8РБ и Т-8РБ.</span></label></li>
+</ul>
+<aside class="note"><strong>Ловушка</strong><div><p>Сначала резерв, потом рабочее питание. В обратном порядке секция проходит через ноль.</p></div></aside>
+
+<ul>
+<li><label><input type="checkbox" id="k-arret-6"><span>Ниже 16 %: 3А, перейдите с «ЛАР» на «АР».</span></label></li>
+</ul>
+<h2 id="otklyuchit-turbiny-ot-seti">Отключить турбины от сети</h2>
+<ul>
+<li><label><input type="checkbox" id="k-arret-7"><span>На 10 %: 5П, поверните «АЗ ТГ». Без этого отключение обеих турбин вызовет АЗ-5.</span></label></li>
+<li><label><input type="checkbox" id="k-arret-8"><span>1П: уставка «БРУ-К» на 69 кгс/см². Он примет пар.</span></label></li>
+<li><label><input type="checkbox" id="k-arret-9"><span>1Т и 5Т: «АБ».</span></label></li>
+<li><label><input type="checkbox" id="k-arret-10"><span>Роторы остановились: «ВПУ» на обоих агрегатах.</span></label></li>
+</ul>
+<p>Вторая задача: ни одного агрегата в сети.</p>
+<h2 id="zagluhit-reaktor">Заглушить реактор</h2>
+<ul>
+<li><label><input type="checkbox" id="k-arret-11"><span>На 5 %: 4А, поднимите колпачок, кнопка АЗ-5.</span></label></li>
+<li><label><input type="checkbox" id="k-arret-12"><span>2П: остановите ГЦН-3 и ГЦН-7.</span></label></li>
+</ul>
+<p>Третья задача засчитывается, если нажали <strong>вы</strong>, а не сработала защита.</p>
+<h2 id="rasholodit">Расхолодить</h2>
+<p>Предел прежний, 10 °C в час. Стремитесь к 7–8.</p>
+<ul>
+<li><label><input type="checkbox" id="k-arret-13"><span>1П: понемногу снижайте уставку «БРУ-К». Вода следует за давлением. Между движениями ×30.</span></label></li>
+</ul>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Уставка</th>
+<th>Температура</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>69 кгс/см²</td>
+<td>284 °C</td>
+</tr>
+<tr>
+<td>60</td>
+<td>275 °C</td>
+</tr>
+<tr>
+<td>50</td>
+<td>263 °C</td>
+</tr>
+<tr>
+<td>40</td>
+<td>249 °C</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><label><input type="checkbox" id="k-arret-14"><span>На 40 кгс/см² ключ на упоре. 3П: оба насоса «НР», затем «РАСХОЛ.».</span></label></li>
+<li><label><input type="checkbox" id="k-arret-15"><span>3П: ключ расхода, начиная <strong>примерно с 10 %</strong>. Затем подбирайте так, чтобы не превышать трёх делений в час.</span></label></li>
+<li><label><input type="checkbox" id="k-arret-16"><span>1П: уставку «БРУ-К» снова на 71.</span></label></li>
+<li><label><input type="checkbox" id="k-arret-17"><span>На 180 °C: 2П, остановите ГЦН-2 и ГЦН-6. Четвёртая задача.</span></label></li>
+<li><label><input type="checkbox" id="k-arret-18"><span>На 100 °C: остановите ГЦН-1 и ГЦН-5. Достаточно естественной циркуляции.</span></label></li>
+<li><label><input type="checkbox" id="k-arret-19"><span>На 80 °C, стрелка на 27: блок холодный. Последняя задача.</span></label></li>
+</ul>
+<aside class="note"><strong>Проверено</strong><div><p>Симуляция показывает: при «РАСХОЛ.» на 100 % с 249 °C контур теряет 54 °C за первый час, впятеро больше предела. Моделируемая смена спускается до 180 °C на одном БРУ-К: её уставка не ограничена 40 кгс/см², как ключ на пульте.</p></div></aside><nav class="near" aria-label="Соседние страницы"><a href="at-power.html"><span>Предыдущая страница</span>Держать блок и поднимать мощность</a><a href="pump-trip.html"><span>Следующая страница</span>Потеря ГЦН</a></nav></article></main></div><dialog id="big"><button>Закрыть</button><img alt=""></dialog>
+<footer><p>Независимый неофициальный проект, не связанный с эксплуатирующими организациями, производителями и ведомствами. Не тренажёр и не справочник по безопасности.</p><p>Карта зоны: <a href="https://commons.wikimedia.org/wiki/File:RBMK_Reaktor_ChNPP-4.svg">RBMK Reaktor ChNPP-4</a>, Wikimedia Commons, общественное достояние. События 26 апреля 1986 года: ИНСАГ-7, МАГАТЭ.</p></footer>
+<script>window.T={"none": "Ничего не найдено. Попробуйте слово короче или надпись с таблички.", "untick": "Снять все отметки", "table": "Значения таблицей", "time": "Время", "sep": ": ", "units": {"% du nominal": "% номинала", "barres": "стержней", "% de réactivité absorbée": "% поглощённой реактивности", "tr/min": "об/мин", "kgf/cm²": "кгс/см²", "MPa": "МПа", "MW": "МВт", "h": "ч", "s": "с", "m³/h": "м³/ч"}, "names": {"Température du circuit": "Температура контура", "Pression des séparateurs": "Давление в сепараторах", "Puissance du réacteur": "Мощность реактора", "Puissance électrique": "Электрическая мощность", "Ouverture de la БРУ-К": "Открытие БРУ-К", "Marge ОЗР": "ОЗР", "Après un arrêt depuis 100 %": "После останова со 100 %", "Après une baisse de 100 à 50 %": "После снижения со 100 до 50 %"}, "press": "{mpa} МПа, вода {t} °C, стрелка 5П на {n}", "point": "Наведите курсор на стержень, чтобы узнать его положение.", "cell": "Ячейка {x}-{y}, {role}{pos}", "into": ", погружён на {m} м", "out": ", полностью извлечён", "role": {"green": "стержень РР, ЛАР или АЗ", "red": "стержень автоматического регулятора", "yellow": "укороченный стержень, вводится снизу", "blue": "датчик потока"}, "again": "Вернуться к 01:22:30", "events": ["Около 200 МВт тепловых. Четыре ГЦН на выбеге вместе с ТГ-8.", "Нажата АЗ-5. Стержни АЗ и РР пошли вниз.", "Аварийные сигналы: период меньше 20 с, мощность выше 530 МВт.", "ГЦН выбега отключаются.", "Резкое падение расхода. Скачок давления и уровня в БС.", "Сигнал: повышение давления в реакторном пространстве. Муфты сервоприводов обесточены.", "Стержни остановились на 2,5–3 м из 7 м хода. Конец записи."]};</script>
+<script src="../../static/data.js"></script>
+<script src="../../static/search-ru.js"></script>
+<script src="../../static/charts.js"></script>
+<script src="../../static/wiki.js"></script>
+</body>
+</html>

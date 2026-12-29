@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The auxiliaries, ОЗР wiki</title>
+<meta name="claude:search" content="Hundreds of small keys on the desks and panels control secondary pumps and valves. None is there for decoration.">
+<meta name="description" content="Hundreds of small keys on the desks and panels control secondary pumps and valves. None is there for decoration.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="The auxiliaries, ОЗР wiki">
+<meta property="og:description" content="Hundreds of small keys on the desks and panels control secondary pumps and valves. None is there for decoration.">
+<link rel="alternate" hreflang="en" href="https://ozr-sim.github.io/ozr.github.io/wiki/auxiliaries.html">
+<link rel="alternate" hreflang="fr" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/auxiliaries.html">
+<link rel="alternate" hreflang="ru" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/auxiliaries.html">
+<link rel="canonical" href="https://ozr-sim.github.io/ozr.github.io/wiki/auxiliaries.html">
+<meta property="og:image" content="https://ozr-sim.github.io/ozr.github.io/static/img/share.jpg">
+<link rel="icon" href="../static/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../static/wiki.css">
+<link rel="stylesheet" href="../static/site.css">
+</head>
+<body class="wiki">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="sign" href="../index.html"><b>ОЗР</b></a>
+<button id="menu" aria-expanded="false" aria-controls="side">Contents</button><div class="find"><input id="find" type="search" placeholder="Search: ДРК, АЗ-5, period…" aria-label="Search the wiki" autocomplete="off"><div id="hits" hidden></div></div>
+<nav class="top" aria-label="Main"><a href="../index.html">The game</a><a href="../wiki/index.html" aria-current="page">Wiki</a></nav>
+<nav class="langs" aria-label="Language"><a href="../wiki/auxiliaries.html" lang="en" hreflang="en" title="English" aria-current="true">EN</a><a href="../fr/wiki/auxiliaries.html" lang="fr" hreflang="fr" title="Français">FR</a><a href="../ru/wiki/auxiliaries.html" lang="ru" hreflang="ru" title="Русский">RU</a></nav>
+</header>
+<div class="room"><nav id="side" aria-label="Contents"><h2>Getting started</h2><ul><li><a href="index.html">Home</a></li><li><a href="simulator.html">The simulator</a></li><li><a href="launching.html">Launching the game</a></li><li><a href="controls.html">Controls and screen</a></li><li><a href="scenarios.html">Scenarios</a></li><li><a href="crew.html">The crew and the network</a></li><li><a href="time.html">Time</a></li></ul><h2>How the plant works</h2><ul><li><a href="plant.html">Overview</a></li><li><a href="reactor.html">The reactor</a></li><li><a href="rods.html">The rods</a></li><li><a href="ozr.html">ОЗР, the margin</a></li><li><a href="xenon.html">Xenon</a></li><li><a href="regulators.html">The regulators</a></li><li><a href="protections.html">The protections</a></li><li><a href="circuit.html">The main circuit</a></li><li><a href="steam.html">Steam and feedwater</a></li><li><a href="turbines.html">The turbines</a></li><li><a href="electricity.html">Electricity</a></li><li><a href="auxiliaries.html" aria-current="page">The auxiliaries</a></li><li><a href="skala.html">SKALA</a></li><li><a href="alarms.html">Alarms</a></li></ul><h2>The room</h2><ul><li><a href="room.html">Tour of the room</a></li><li><a href="desk-a.html">Desk А</a></li><li><a href="desk-p.html">Desk П</a></li><li><a href="desk-t.html">Desk Т</a></li><li><a href="panels.html">Wall panels</a></li></ul><h2>Running the unit</h2><ul><li><a href="start-up.html">Start-up: the whole plan</a></li><li><a href="start-up-1.html">1. Restoring power</a></li><li><a href="start-up-2.html">2. Water and pumps</a></li><li><a href="start-up-3.html">3. Going critical</a></li><li><a href="start-up-4.html">4. Nuclear heat-up</a></li><li><a href="start-up-5.html">5. The first turbine</a></li><li><a href="start-up-6.html">6. Up to 50 %</a></li><li><a href="at-power.html">At power</a></li><li><a href="shutdown.html">Planned shutdown</a></li><li><a href="pump-trip.html">Loss of a main pump</a></li><li><a href="26-april-1986.html">26 April 1986</a></li><li><a href="troubleshooting.html">When something goes wrong</a></li></ul><h2>Reference</h2><ul><li><a href="needles.html">Reading the needles</a></li><li><a href="glossary.html">Glossary and alphabet</a></li><li><a href="assumptions.html">Assumptions and limits</a></li></ul></nav><main id="main"><article><h1>The auxiliaries</h1><p class="lead">Hundreds of small keys on the desks and panels control secondary pumps and valves. None is there for decoration.</p><p>A vertical key is open or running, a horizontal key is closed or stopped. Point at a key: its tooltip gives the state in plain words, then what it does. A valve takes a minute to travel, a pump a few seconds.</p>
+<p>In normal running you have nothing to touch: all the auxiliaries are already where they should be. This page helps you understand a degradation, or cause one.</p>
+<h2 id="what-costs-dearly-if-you-cut-it">What costs dearly if you cut it</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Equipment</th>
+<th>Consequence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Oil or seal water of a ГЦН</td>
+<td>The pump trips after 10 s</td>
+</tr>
+<tr>
+<td>Suction or discharge valve of a ГЦН</td>
+<td>It turns without delivering anything</td>
+</tr>
+<tr>
+<td>Rod cooling pumps (СУЗ)</td>
+<td>АЗ-5 after 3 min with none</td>
+</tr>
+<tr>
+<td>Oil pumps of a turbine</td>
+<td>Trip if none is left</td>
+</tr>
+<tr>
+<td>Stator water</td>
+<td>Trip after 2 min</td>
+</tr>
+<tr>
+<td>Generator hydrogen</td>
+<td>Trip after 5 min at speed</td>
+</tr>
+<tr>
+<td>Condensate КН, circulating water ЦН, ejectors</td>
+<td>Vacuum degrades, the turbine loses power then trips</td>
+</tr>
+<tr>
+<td>Branches of the СУЗ cooling</td>
+<td>More than a quarter closed: the emergency tank empties, then АЗ-5</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-degrades-slowly">What degrades slowly</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Equipment</th>
+<th>Consequence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Open blowdowns and drains</td>
+<td>Water leaves the circuit, the level falls, the feedwater makes up</td>
+</tr>
+<tr>
+<td>РГК valves</td>
+<td>Throttle the flow in one half of the core</td>
+</tr>
+<tr>
+<td>Feedwater valves</td>
+<td>Limit the flow if several are closed</td>
+</tr>
+<tr>
+<td>Heating steam of the deaerators</td>
+<td>The feedwater cools, and so does the core inlet</td>
+</tr>
+<tr>
+<td>Helium to the graphite, КЦТК sets</td>
+<td>The graphite runs hotter</td>
+</tr>
+<tr>
+<td>ПНД heaters, СПП dryers, turbine drains</td>
+<td>A few megawatts lost</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="valves-without-a-name">Valves without a name</h2>
+<p>The photographs show far more keys than the documentation names. The game gives them a plausible line and a measured effect. <strong>These assignments are assumed</strong>: the line is documented, the fact that this particular key controls it is not.</p><nav class="near" aria-label="Neighbouring pages"><a href="electricity.html"><span>Previous page</span>The unit's electricity</a><a href="skala.html"><span>Next page</span>SKALA, the computer</a></nav></article></main></div><dialog id="big"><button>Close</button><img alt=""></dialog>
+<footer><p>Independent and unofficial, with no link to any operator, vendor or agency. Neither a training tool nor a safety reference.</p><p>Core map: <a href="https://commons.wikimedia.org/wiki/File:RBMK_Reaktor_ChNPP-4.svg">RBMK Reaktor ChNPP-4</a>, Wikimedia Commons, public domain. Events of 26 April 1986: INSAG-7, IAEA.</p></footer>
+<script>window.T={"none": "Nothing found. Try a shorter word, or the Russian name on the plate.", "untick": "Untick the whole page", "table": "Values as a table", "time": "Time", "sep": ": ", "units": {"% du nominal": "% of rated", "barres": "rods", "% de réactivité absorbée": "% of reactivity absorbed", "tr/min": "rpm"}, "names": {"Température du circuit": "Circuit temperature", "Pression des séparateurs": "Separator pressure", "Puissance du réacteur": "Reactor power", "Puissance électrique": "Electrical power", "Ouverture de la БРУ-К": "Opening of the БРУ-К", "Marge ОЗР": "ОЗР margin", "Après un arrêt depuis 100 %": "After a shutdown from 100 %", "Après une baisse de 100 à 50 %": "After a reduction from 100 to 50 %"}, "press": "{mpa} MPa, water at {t} °C, needle of 5П at {n}", "point": "Point at a rod to read its position.", "cell": "Cell {x}-{y}, {role}{pos}", "into": ", {m} m into the core", "out": ", fully withdrawn", "role": {"green": "manual, local or shutdown rod", "red": "automatic regulator rod", "yellow": "short rod, enters from below", "blue": "flux detector"}, "again": "Return to 01:22:30", "events": ["About 200 MW thermal. Four main pumps are running down with turbine 8.", "АЗ-5 pressed. Shutdown and manual rods start down.", "Emergency signals: period under 20 s, power above 530 MW.", "The run-down pumps disconnect.", "Coolant flow falls sharply. Drum pressure and level jump.", "Signal: pressure rise in the reactor space. Rod drives lose power.", "Rods stopped 2.5 to 3 m into their 7 m travel. End of record."]};</script>
+<script src="../static/data.js"></script>
+<script src="../static/search-en.js"></script>
+<script src="../static/charts.js"></script>
+<script src="../static/wiki.js"></script>
+</body>
+</html>

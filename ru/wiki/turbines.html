@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Турбины, Вики ОЗР</title>
+<meta name="claude:search" content="Два агрегата по 500 МВт, 3000 об/мин. Их медленно будят, включают в сеть в нужный миг, а потом доверяют им давление.">
+<meta name="description" content="Два агрегата по 500 МВт, 3000 об/мин. Их медленно будят, включают в сеть в нужный миг, а потом доверяют им давление.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Турбины, Вики ОЗР">
+<meta property="og:description" content="Два агрегата по 500 МВт, 3000 об/мин. Их медленно будят, включают в сеть в нужный миг, а потом доверяют им давление.">
+<link rel="alternate" hreflang="en" href="https://ozr-sim.github.io/ozr.github.io/wiki/turbines.html">
+<link rel="alternate" hreflang="fr" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/turbines.html">
+<link rel="alternate" hreflang="ru" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/turbines.html">
+<link rel="canonical" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/turbines.html">
+<meta property="og:image" content="https://ozr-sim.github.io/ozr.github.io/static/img/share.jpg">
+<link rel="icon" href="../../static/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../static/wiki.css">
+<link rel="stylesheet" href="../../static/site.css">
+</head>
+<body class="wiki">
+<a class="skip" href="#main">К содержимому</a>
+<header>
+<a class="sign" href="../index.html"><b>ОЗР</b></a>
+<button id="menu" aria-expanded="false" aria-controls="side">Содержание</button><div class="find"><input id="find" type="search" placeholder="Поиск: ДРК, АЗ-5, период…" aria-label="Поиск по вики" autocomplete="off"><div id="hits" hidden></div></div>
+<nav class="top" aria-label="Основное меню"><a href="../index.html">Игра</a><a href="../wiki/index.html" aria-current="page">Вики</a></nav>
+<nav class="langs" aria-label="Язык"><a href="../../wiki/turbines.html" lang="en" hreflang="en" title="English">EN</a><a href="../../fr/wiki/turbines.html" lang="fr" hreflang="fr" title="Français">FR</a><a href="../../ru/wiki/turbines.html" lang="ru" hreflang="ru" title="Русский" aria-current="true">RU</a></nav>
+</header>
+<div class="room"><nav id="side" aria-label="Содержание"><h2>С чего начать</h2><ul><li><a href="index.html">Главная</a></li><li><a href="simulator.html">Симулятор</a></li><li><a href="launching.html">Запуск игры</a></li><li><a href="controls.html">Управление и экран</a></li><li><a href="scenarios.html">Сценарии</a></li><li><a href="crew.html">Смена и сеть</a></li><li><a href="time.html">Время</a></li></ul><h2>Как работает блок</h2><ul><li><a href="plant.html">Общий обзор</a></li><li><a href="reactor.html">Реактор</a></li><li><a href="rods.html">Стержни</a></li><li><a href="ozr.html">ОЗР</a></li><li><a href="xenon.html">Ксенон</a></li><li><a href="regulators.html">Регуляторы</a></li><li><a href="protections.html">Защиты</a></li><li><a href="circuit.html">Главный контур</a></li><li><a href="steam.html">Пар и питательная вода</a></li><li><a href="turbines.html" aria-current="page">Турбины</a></li><li><a href="electricity.html">Электрика</a></li><li><a href="auxiliaries.html">Вспомогательные системы</a></li><li><a href="skala.html">СКАЛА</a></li><li><a href="alarms.html">Сигнализация</a></li></ul><h2>Помещение</h2><ul><li><a href="room.html">Обзор помещения</a></li><li><a href="desk-a.html">Пульт А</a></li><li><a href="desk-p.html">Пульт П</a></li><li><a href="desk-t.html">Пульт Т</a></li><li><a href="panels.html">Настенные панели</a></li></ul><h2>Управление блоком</h2><ul><li><a href="start-up.html">Пуск: общий план</a></li><li><a href="start-up-1.html">1. Подать напряжение</a></li><li><a href="start-up-2.html">2. Вода и насосы</a></li><li><a href="start-up-3.html">3. Критическое состояние</a></li><li><a href="start-up-4.html">4. Ядерный разогрев</a></li><li><a href="start-up-5.html">5. Первая турбина</a></li><li><a href="start-up-6.html">6. До 50 %</a></li><li><a href="at-power.html">На мощности</a></li><li><a href="shutdown.html">Плановый останов</a></li><li><a href="pump-trip.html">Потеря ГЦН</a></li><li><a href="26-april-1986.html">26 апреля 1986 года</a></li><li><a href="troubleshooting.html">Если что-то пошло не так</a></li></ul><h2>Справочник</h2><ul><li><a href="needles.html">Как читать приборы</a></li><li><a href="glossary.html">Глоссарий</a></li><li><a href="assumptions.html">Допущения и ограничения</a></li></ul></nav><main id="main"><article><h1>Турбины</h1><p class="lead">Два агрегата по 500 МВт, 3000 об/мин. Их медленно будят, включают в сеть в нужный миг, а потом доверяют им давление.</p><figure><img src="../../static/img/d5T.webp" alt="Панель 5Т: ключи ТГ-8" loading="lazy" width="1600" height="900"></figure>
+
+<h2 id="sem-klyuchei-agregata">Семь ключей агрегата</h2>
+<p>ТГ-7 управляется с 1Т, ТГ-8 — с 5Т.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Ключ</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>«АБ»</td>
+<td>Отключает турбину или взводит защиту. Повёрнут: отключена</td>
+</tr>
+<tr>
+<td>«ОБОР.»</td>
+<td>Уставка оборотов, пока агрегат не в сети</td>
+</tr>
+<tr>
+<td>«ВОЗБ.»</td>
+<td>Возбуждение генератора, даёт ему напряжение</td>
+</tr>
+<tr>
+<td>«ВЫКЛ.»</td>
+<td>Выключатель генератора. Включается только при синхронизме</td>
+</tr>
+<tr>
+<td>«НАГР.»</td>
+<td>Уставка нагрузки после включения в сеть</td>
+</tr>
+<tr>
+<td>«РД»</td>
+<td>Регулятор давления: турбина держит давление в сепараторах</td>
+</tr>
+<tr>
+<td>«ВПУ»</td>
+<td>Валоповорот: вращает остановленный ротор со скоростью 3,4 об/мин</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="snachala-progret-potom-razvorachivat">Сначала прогреть, потом разворачивать</h2>
+<p>Холодный ротор прогибается и вибрирует. Держите его на <strong>500 об/мин</strong>, пока расширение не покажет 90, это добрые четверть часа, затем разворачивайте без остановок.</p>
+<p>Критических скоростей две: <strong>950 и 2400 об/мин</strong> (26 и 67 по шкале). На прогретом роторе вибрация там поднимается до 6–7 мм/с, затем спадает.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Вибрация</th>
+<th>Действие</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2 мм/с</td>
+<td>норма при 3000 об/мин</td>
+</tr>
+<tr>
+<td>7,1</td>
+<td>сигнал</td>
+</tr>
+<tr>
+<td>11,2</td>
+<td>отключение</td>
+</tr>
+</tbody>
+</table></div>
+<p>Никогда не останавливайтесь между 770 и 1130 и между 2220 и 2580 об/мин.</p>
+<p>Горячая турбина без валоповорота прогибается за полчаса. Включайте «ВПУ», как только ротор остановится.</p>
+<h2 id="vklyuchenie-v-set">Включение в сеть</h2>
+<p>Выключатель включится, только если оба напряжения совпадают:</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Условие</th>
+<th>Допуск</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Напряжение</td>
+<td>10 %</td>
+</tr>
+<tr>
+<td>Частота</td>
+<td>0,2 Гц, то есть 12 об/мин</td>
+</tr>
+<tr>
+<td>Фаза</td>
+<td>10° в обе стороны</td>
+</tr>
+</tbody>
+</table></div>
+<p>Разность фаз показывает синхроноскоп. При 3001 об/мин его стрелка делает оборот в минуту. Щёлкайте, когда она подойдёт к верхней точке. Отказ ничем не вредит.</p>
+<p>После включения обороты задаёт сеть. «ОБОР.» больше не действует, его сменяет «НАГР.».</p>
+<h2 id="nagruzka-ili-davlenie">Нагрузка или давление</h2>
+<p><strong>«НАГР.»</strong>: турбина стремится выдать заданную мощность со скоростью 10 МВт в минуту, что бы ни делал реактор. Если пара не хватает, давление проваливается.</p>
+<p><strong>«РД»</strong>: турбина держит давление и берёт только тот пар, который вырабатывается. Реактор ведёт, турбина следует. Это обычный режим.</p>
+<p>Когда на «РД» оба агрегата, они делят пар между собой.</p>
+<h2 id="chto-ee-otklyuchaet">Что её отключает</h2>
+<p>Вибрация, разгон до 111 %, обратная мощность, ни одного маслонасоса, две минуты без воды на статоре, потеря вакуума в конденсаторе. Пар тогда принимает БРУ-К, а АЗ-2 снижает реактор до 50 %.</p>
+<div class="chart" data-chart="trip8"></div>
+
+<p>Здесь ТГ-8 отключается на полной мощности. Реактор за полторы минуты спускается до 50 %, БРУ-К открывается и снова закрывается, вторая турбина сохраняет нагрузку.</p><nav class="near" aria-label="Соседние страницы"><a href="steam.html"><span>Предыдущая страница</span>Пар и питательная вода</a><a href="electricity.html"><span>Следующая страница</span>Электроснабжение блока</a></nav></article></main></div><dialog id="big"><button>Закрыть</button><img alt=""></dialog>
+<footer><p>Независимый неофициальный проект, не связанный с эксплуатирующими организациями, производителями и ведомствами. Не тренажёр и не справочник по безопасности.</p><p>Карта зоны: <a href="https://commons.wikimedia.org/wiki/File:RBMK_Reaktor_ChNPP-4.svg">RBMK Reaktor ChNPP-4</a>, Wikimedia Commons, общественное достояние. События 26 апреля 1986 года: ИНСАГ-7, МАГАТЭ.</p></footer>
+<script>window.T={"none": "Ничего не найдено. Попробуйте слово короче или надпись с таблички.", "untick": "Снять все отметки", "table": "Значения таблицей", "time": "Время", "sep": ": ", "units": {"% du nominal": "% номинала", "barres": "стержней", "% de réactivité absorbée": "% поглощённой реактивности", "tr/min": "об/мин", "kgf/cm²": "кгс/см²", "MPa": "МПа", "MW": "МВт", "h": "ч", "s": "с", "m³/h": "м³/ч"}, "names": {"Température du circuit": "Температура контура", "Pression des séparateurs": "Давление в сепараторах", "Puissance du réacteur": "Мощность реактора", "Puissance électrique": "Электрическая мощность", "Ouverture de la БРУ-К": "Открытие БРУ-К", "Marge ОЗР": "ОЗР", "Après un arrêt depuis 100 %": "После останова со 100 %", "Après une baisse de 100 à 50 %": "После снижения со 100 до 50 %"}, "press": "{mpa} МПа, вода {t} °C, стрелка 5П на {n}", "point": "Наведите курсор на стержень, чтобы узнать его положение.", "cell": "Ячейка {x}-{y}, {role}{pos}", "into": ", погружён на {m} м", "out": ", полностью извлечён", "role": {"green": "стержень РР, ЛАР или АЗ", "red": "стержень автоматического регулятора", "yellow": "укороченный стержень, вводится снизу", "blue": "датчик потока"}, "again": "Вернуться к 01:22:30", "events": ["Около 200 МВт тепловых. Четыре ГЦН на выбеге вместе с ТГ-8.", "Нажата АЗ-5. Стержни АЗ и РР пошли вниз.", "Аварийные сигналы: период меньше 20 с, мощность выше 530 МВт.", "ГЦН выбега отключаются.", "Резкое падение расхода. Скачок давления и уровня в БС.", "Сигнал: повышение давления в реакторном пространстве. Муфты сервоприводов обесточены.", "Стержни остановились на 2,5–3 м из 7 м хода. Конец записи."]};</script>
+<script src="../../static/data.js"></script>
+<script src="../../static/search-ru.js"></script>
+<script src="../../static/charts.js"></script>
+<script src="../../static/wiki.js"></script>
+</body>
+</html>

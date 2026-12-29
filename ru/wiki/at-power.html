@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Держать блок и поднимать мощность, Вики ОЗР</title>
+<meta name="claude:search" content="Устойчивый блок ещё не спокойный: ксенон и графит уводят его часами.">
+<meta name="description" content="Устойчивый блок ещё не спокойный: ксенон и графит уводят его часами.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Держать блок и поднимать мощность, Вики ОЗР">
+<meta property="og:description" content="Устойчивый блок ещё не спокойный: ксенон и графит уводят его часами.">
+<link rel="alternate" hreflang="en" href="https://ozr-sim.github.io/ozr.github.io/wiki/at-power.html">
+<link rel="alternate" hreflang="fr" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/at-power.html">
+<link rel="alternate" hreflang="ru" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/at-power.html">
+<link rel="canonical" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/at-power.html">
+<meta property="og:image" content="https://ozr-sim.github.io/ozr.github.io/static/img/share.jpg">
+<link rel="icon" href="../../static/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../static/wiki.css">
+<link rel="stylesheet" href="../../static/site.css">
+</head>
+<body class="wiki">
+<a class="skip" href="#main">К содержимому</a>
+<header>
+<a class="sign" href="../index.html"><b>ОЗР</b></a>
+<button id="menu" aria-expanded="false" aria-controls="side">Содержание</button><div class="find"><input id="find" type="search" placeholder="Поиск: ДРК, АЗ-5, период…" aria-label="Поиск по вики" autocomplete="off"><div id="hits" hidden></div></div>
+<nav class="top" aria-label="Основное меню"><a href="../index.html">Игра</a><a href="../wiki/index.html" aria-current="page">Вики</a></nav>
+<nav class="langs" aria-label="Язык"><a href="../../wiki/at-power.html" lang="en" hreflang="en" title="English">EN</a><a href="../../fr/wiki/at-power.html" lang="fr" hreflang="fr" title="Français">FR</a><a href="../../ru/wiki/at-power.html" lang="ru" hreflang="ru" title="Русский" aria-current="true">RU</a></nav>
+</header>
+<div class="room"><nav id="side" aria-label="Содержание"><h2>С чего начать</h2><ul><li><a href="index.html">Главная</a></li><li><a href="simulator.html">Симулятор</a></li><li><a href="launching.html">Запуск игры</a></li><li><a href="controls.html">Управление и экран</a></li><li><a href="scenarios.html">Сценарии</a></li><li><a href="crew.html">Смена и сеть</a></li><li><a href="time.html">Время</a></li></ul><h2>Как работает блок</h2><ul><li><a href="plant.html">Общий обзор</a></li><li><a href="reactor.html">Реактор</a></li><li><a href="rods.html">Стержни</a></li><li><a href="ozr.html">ОЗР</a></li><li><a href="xenon.html">Ксенон</a></li><li><a href="regulators.html">Регуляторы</a></li><li><a href="protections.html">Защиты</a></li><li><a href="circuit.html">Главный контур</a></li><li><a href="steam.html">Пар и питательная вода</a></li><li><a href="turbines.html">Турбины</a></li><li><a href="electricity.html">Электрика</a></li><li><a href="auxiliaries.html">Вспомогательные системы</a></li><li><a href="skala.html">СКАЛА</a></li><li><a href="alarms.html">Сигнализация</a></li></ul><h2>Помещение</h2><ul><li><a href="room.html">Обзор помещения</a></li><li><a href="desk-a.html">Пульт А</a></li><li><a href="desk-p.html">Пульт П</a></li><li><a href="desk-t.html">Пульт Т</a></li><li><a href="panels.html">Настенные панели</a></li></ul><h2>Управление блоком</h2><ul><li><a href="start-up.html">Пуск: общий план</a></li><li><a href="start-up-1.html">1. Подать напряжение</a></li><li><a href="start-up-2.html">2. Вода и насосы</a></li><li><a href="start-up-3.html">3. Критическое состояние</a></li><li><a href="start-up-4.html">4. Ядерный разогрев</a></li><li><a href="start-up-5.html">5. Первая турбина</a></li><li><a href="start-up-6.html">6. До 50 %</a></li><li><a href="at-power.html" aria-current="page">На мощности</a></li><li><a href="shutdown.html">Плановый останов</a></li><li><a href="pump-trip.html">Потеря ГЦН</a></li><li><a href="26-april-1986.html">26 апреля 1986 года</a></li><li><a href="troubleshooting.html">Если что-то пошло не так</a></li></ul><h2>Справочник</h2><ul><li><a href="needles.html">Как читать приборы</a></li><li><a href="glossary.html">Глоссарий</a></li><li><a href="assumptions.html">Допущения и ограничения</a></li></ul></nav><main id="main"><article><h1>Держать блок и поднимать мощность</h1><p class="lead">Устойчивый блок ещё не спокойный: ксенон и графит уводят его часами.</p><h2 id="obhod">Обход</h2>
+<p>Каждые полчаса:</p>
+<ul>
+<li><label><input type="checkbox" id="k-puissance-0"><span>3А: мощность на уставке, рассогласование около середины.</span></label></li>
+<li><label><input type="checkbox" id="k-puissance-1"><span>1П: 69 кгс/см², БРУ-К закрыт.</span></label></li>
+<li><label><input type="checkbox" id="k-puissance-2"><span>4П: уровень около 0, один ПЭН на каждые 25 %.</span></label></li>
+<li><label><input type="checkbox" id="k-puissance-3"><span>2П: шесть близких расходов.</span></label></li>
+<li><label><input type="checkbox" id="k-puissance-4"><span>СКАЛА: ОЗР больше 15, запас до кризиса больше 1.</span></label></li>
+<li><label><input type="checkbox" id="k-puissance-5"><span>Окно L: стержни, которые оно называет.</span></label></li>
+</ul>
+<h2 id="ot-50-do-100">От 50 до 100 %</h2>
+<p>Темп тот же, что и при подъёме: +0,4 %, минута. По дороге три порога:</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Мощность</th>
+<th>Действие</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>62 %</td>
+<td>5П: ключ «УРОВЕНЬ» прямо, в положение «мощность»</td>
+</tr>
+<tr>
+<td>70 %</td>
+<td>4П: «ПЭН-4»</td>
+</tr>
+<tr>
+<td>100 %</td>
+<td>Два агрегата по 500 МВт, шесть ГЦН</td>
+</tr>
+</tbody>
+</table></div>
+<p>До 62 % падение уровня до −600 мм вызывает АЗ-5. После — только снижение до 60 %.</p>
+<p>Не рассчитывайте дойти до 100 % сразу после <a href="xenon.html#iodnaa-ama-posle-snizhenia">снижения</a>: несколько часов этому мешает ксенон.</p>
+<h2 id="pochemu-on-dreifuet">Почему он дрейфует</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Причина</th>
+<th>Запаздывание</th>
+<th>Действие</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Графит</td>
+<td>десятки минут</td>
+<td>После каждого подъёма догревается и добавляет реактивность</td>
+</tr>
+<tr>
+<td>Ксенон</td>
+<td>часы</td>
+<td>Растёт после снижения, выгорает после подъёма</td>
+</tr>
+<tr>
+<td>Распределение</td>
+<td>от часов до суток</td>
+<td>Одна зона может расти, пока другая падает</td>
+</tr>
+</tbody>
+</table></div>
+<p>Оставленный без присмотра на 100 %, блок в симуляции останавливается защитой через два-три часа.</p>
+<h2 id="vybrat-sterzhen-bez-okna-l">Выбрать стержень без окна L</h2>
+<p>Окно L следует простому правилу, которое можно применять на глаз:</p>
+<ul>
+<li>там, где каналы дают <strong>слишком много</strong>, погрузите соседний стержень;</li>
+<li>там, где <strong>мало</strong>, извлеките;</li>
+<li>парами, один внутрь, один наружу, чтобы не менять полную мощность;</li>
+<li>никогда не доводя ОЗР ниже 15.</li>
+</ul>
+<p>Где действовать, показывают приборы зон на 5А и подпрограмма 1 машины <a href="skala.html#raskrasit-kartogrammy">СКАЛА</a>.</p><nav class="near" aria-label="Соседние страницы"><a href="start-up-6.html"><span>Предыдущая страница</span>6. До 50 %</a><a href="shutdown.html"><span>Следующая страница</span>Плановый останов</a></nav></article></main></div><dialog id="big"><button>Закрыть</button><img alt=""></dialog>
+<footer><p>Независимый неофициальный проект, не связанный с эксплуатирующими организациями, производителями и ведомствами. Не тренажёр и не справочник по безопасности.</p><p>Карта зоны: <a href="https://commons.wikimedia.org/wiki/File:RBMK_Reaktor_ChNPP-4.svg">RBMK Reaktor ChNPP-4</a>, Wikimedia Commons, общественное достояние. События 26 апреля 1986 года: ИНСАГ-7, МАГАТЭ.</p></footer>
+<script>window.T={"none": "Ничего не найдено. Попробуйте слово короче или надпись с таблички.", "untick": "Снять все отметки", "table": "Значения таблицей", "time": "Время", "sep": ": ", "units": {"% du nominal": "% номинала", "barres": "стержней", "% de réactivité absorbée": "% поглощённой реактивности", "tr/min": "об/мин", "kgf/cm²": "кгс/см²", "MPa": "МПа", "MW": "МВт", "h": "ч", "s": "с", "m³/h": "м³/ч"}, "names": {"Température du circuit": "Температура контура", "Pression des séparateurs": "Давление в сепараторах", "Puissance du réacteur": "Мощность реактора", "Puissance électrique": "Электрическая мощность", "Ouverture de la БРУ-К": "Открытие БРУ-К", "Marge ОЗР": "ОЗР", "Après un arrêt depuis 100 %": "После останова со 100 %", "Après une baisse de 100 à 50 %": "После снижения со 100 до 50 %"}, "press": "{mpa} МПа, вода {t} °C, стрелка 5П на {n}", "point": "Наведите курсор на стержень, чтобы узнать его положение.", "cell": "Ячейка {x}-{y}, {role}{pos}", "into": ", погружён на {m} м", "out": ", полностью извлечён", "role": {"green": "стержень РР, ЛАР или АЗ", "red": "стержень автоматического регулятора", "yellow": "укороченный стержень, вводится снизу", "blue": "датчик потока"}, "again": "Вернуться к 01:22:30", "events": ["Около 200 МВт тепловых. Четыре ГЦН на выбеге вместе с ТГ-8.", "Нажата АЗ-5. Стержни АЗ и РР пошли вниз.", "Аварийные сигналы: период меньше 20 с, мощность выше 530 МВт.", "ГЦН выбега отключаются.", "Резкое падение расхода. Скачок давления и уровня в БС.", "Сигнал: повышение давления в реакторном пространстве. Муфты сервоприводов обесточены.", "Стержни остановились на 2,5–3 м из 7 м хода. Конец записи."]};</script>
+<script src="../../static/data.js"></script>
+<script src="../../static/search-ru.js"></script>
+<script src="../../static/charts.js"></script>
+<script src="../../static/wiki.js"></script>
+</body>
+</html>

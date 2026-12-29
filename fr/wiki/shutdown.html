@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>L&#x27;arrêt programmé, Wiki ОЗР</title>
+<meta name="claude:search" content="Descendre en trois heures et demie, puis refroidir en une journée. Le réacteur s&#x27;arrête en un geste, la chaleur non.">
+<meta name="description" content="Descendre en trois heures et demie, puis refroidir en une journée. Le réacteur s&#x27;arrête en un geste, la chaleur non.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="L&#x27;arrêt programmé, Wiki ОЗР">
+<meta property="og:description" content="Descendre en trois heures et demie, puis refroidir en une journée. Le réacteur s&#x27;arrête en un geste, la chaleur non.">
+<link rel="alternate" hreflang="en" href="https://ozr-sim.github.io/ozr.github.io/wiki/shutdown.html">
+<link rel="alternate" hreflang="fr" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/shutdown.html">
+<link rel="alternate" hreflang="ru" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/shutdown.html">
+<link rel="canonical" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/shutdown.html">
+<meta property="og:image" content="https://ozr-sim.github.io/ozr.github.io/static/img/share.jpg">
+<link rel="icon" href="../../static/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../static/wiki.css">
+<link rel="stylesheet" href="../../static/site.css">
+</head>
+<body class="wiki">
+<a class="skip" href="#main">Aller au contenu</a>
+<header>
+<a class="sign" href="../index.html"><b>ОЗР</b></a>
+<button id="menu" aria-expanded="false" aria-controls="side">Sommaire</button><div class="find"><input id="find" type="search" placeholder="Chercher : ДРК, АЗ-5, période…" aria-label="Chercher dans le wiki" autocomplete="off"><div id="hits" hidden></div></div>
+<nav class="top" aria-label="Principale"><a href="../index.html">Le jeu</a><a href="../wiki/index.html" aria-current="page">Wiki</a></nav>
+<nav class="langs" aria-label="Langue"><a href="../../wiki/shutdown.html" lang="en" hreflang="en" title="English">EN</a><a href="../../fr/wiki/shutdown.html" lang="fr" hreflang="fr" title="Français" aria-current="true">FR</a><a href="../../ru/wiki/shutdown.html" lang="ru" hreflang="ru" title="Русский">RU</a></nav>
+</header>
+<div class="room"><nav id="side" aria-label="Sommaire"><h2>Commencer</h2><ul><li><a href="index.html">Accueil</a></li><li><a href="simulator.html">Le simulateur</a></li><li><a href="launching.html">Lancer le jeu</a></li><li><a href="controls.html">Commandes et écran</a></li><li><a href="scenarios.html">Scénarios</a></li><li><a href="crew.html">L'équipe et le réseau</a></li><li><a href="time.html">Le temps</a></li></ul><h2>Comment marche la centrale</h2><ul><li><a href="plant.html">Vue d'ensemble</a></li><li><a href="reactor.html">Le réacteur</a></li><li><a href="rods.html">Les barres</a></li><li><a href="ozr.html">ОЗР, la marge</a></li><li><a href="xenon.html">Le xénon</a></li><li><a href="regulators.html">Les régulateurs</a></li><li><a href="protections.html">Les protections</a></li><li><a href="circuit.html">Le circuit principal</a></li><li><a href="steam.html">Vapeur et eau alimentaire</a></li><li><a href="turbines.html">Les turbines</a></li><li><a href="electricity.html">L'électricité</a></li><li><a href="auxiliaries.html">Les auxiliaires</a></li><li><a href="skala.html">SKALA</a></li><li><a href="alarms.html">Les alarmes</a></li></ul><h2>La salle</h2><ul><li><a href="room.html">Tour de la salle</a></li><li><a href="desk-a.html">Pupitre А</a></li><li><a href="desk-p.html">Pupitre П</a></li><li><a href="desk-t.html">Pupitre Т</a></li><li><a href="panels.html">Panneaux muraux</a></li></ul><h2>Conduire</h2><ul><li><a href="start-up.html">Démarrage : plan d'ensemble</a></li><li><a href="start-up-1.html">1. Remettre sous tension</a></li><li><a href="start-up-2.html">2. L'eau et les pompes</a></li><li><a href="start-up-3.html">3. La divergence</a></li><li><a href="start-up-4.html">4. La chauffe nucléaire</a></li><li><a href="start-up-5.html">5. Le premier groupe</a></li><li><a href="start-up-6.html">6. Jusqu'à 50 %</a></li><li><a href="at-power.html">En puissance</a></li><li><a href="shutdown.html" aria-current="page">L'arrêt programmé</a></li><li><a href="pump-trip.html">Perte d'une pompe principale</a></li><li><a href="26-april-1986.html">26 avril 1986</a></li><li><a href="troubleshooting.html">Quand ça ne va pas</a></li></ul><h2>Référence</h2><ul><li><a href="needles.html">Lire les aiguilles</a></li><li><a href="glossary.html">Glossaire et alphabet</a></li><li><a href="assumptions.html">Hypothèses et limites</a></li></ul></nav><main id="main"><article><h1>L'arrêt programmé</h1><p class="lead">Descendre en trois heures et demie, puis refroidir en une journée. Le réacteur s'arrête en un geste, la chaleur non.</p><h2 id="le-trajet">Le trajet</h2>
+<div class="chart" data-chart="arret"></div>
+
+<p>Arrêt conduit par l'équipe simulée, de 100 % au bouton АЗ-5.</p>
+<p>La marge ОЗР passe d'une trentaine de barres à une vingtaine : le xénon monte pendant toute la descente. C'est la raison de ne pas traîner.</p>
+<h2 id="descendre-a-20">Descendre à 20 %</h2>
+<ul>
+<li><label><input type="checkbox" id="k-arret-0"><span>3А : baissez «ЗдМ» d'environ 0,45 % par minute.</span></label></li>
+<li><label><input type="checkbox" id="k-arret-1"><span>Vers 58 % : 5П, clé «УРОВЕНЬ» tournée, sur «faible puissance».</span></label></li>
+<li><label><input type="checkbox" id="k-arret-2"><span>Arrêtez les ПЭН en surnombre, une par tranche de 25 % perdue.</span></label></li>
+<li><label><input type="checkbox" id="k-arret-3"><span>Manœuvrez les barres de la fenêtre L.</span></label></li>
+</ul>
+<p>Premier objectif à 50 %. Si l'ОЗР tombe à 16, n'insistez pas : passez directement au bouton АЗ-5. Le scénario comptera un échec si les turbines sont encore sur le réseau, mais c'est la conduite prescrite.</p>
+<h2 id="passer-les-auxiliaires-sur-la-reserve">Passer les auxiliaires sur la réserve</h2>
+<p>Les alternateurs alimentent encore les pompes. Si vous les arrêtez sans précaution, les quatre sections meurent ensemble et l'АЗ-5 part aussitôt.</p>
+<ul>
+<li><label><input type="checkbox" id="k-arret-4"><span>Vers 20 %, tableau électrique : fermez «Р-7РА», <strong>puis</strong> ouvrez «Т-7РА».</span></label></li>
+<li><label><input type="checkbox" id="k-arret-5"><span>De même Р-7РБ et Т-7РБ, Р-8РА et Т-8РА, Р-8РБ et Т-8РБ.</span></label></li>
+</ul>
+<aside class="note"><strong>Piège</strong><div><p>Réserve d'abord, normale ensuite. Dans l'autre ordre, la section passe par zéro.</p></div></aside>
+
+<ul>
+<li><label><input type="checkbox" id="k-arret-6"><span>Sous 16 % : 3А, passez du «ЛАР» à l'«АР».</span></label></li>
+</ul>
+<h2 id="decoupler-les-turbines">Découpler les turbines</h2>
+<ul>
+<li><label><input type="checkbox" id="k-arret-7"><span>À 10 % : 5П, tournez «АЗ ТГ». Sans cela, arrêter les deux turbines provoque l'АЗ-5.</span></label></li>
+<li><label><input type="checkbox" id="k-arret-8"><span>1П : consigne de la «БРУ-К» à 69 kgf/cm². Elle va prendre la vapeur.</span></label></li>
+<li><label><input type="checkbox" id="k-arret-9"><span>1Т et 5Т : «АБ».</span></label></li>
+<li><label><input type="checkbox" id="k-arret-10"><span>Rotors arrêtés : «ВПУ» sur les deux groupes.</span></label></li>
+</ul>
+<p>Deuxième objectif : plus aucun groupe sur le réseau.</p>
+<h2 id="arreter-le-reacteur">Arrêter le réacteur</h2>
+<ul>
+<li><label><input type="checkbox" id="k-arret-11"><span>À 5 % : 4А, soulevez le capot, bouton АЗ-5.</span></label></li>
+<li><label><input type="checkbox" id="k-arret-12"><span>2П : arrêtez ГЦН-3 et ГЦН-7.</span></label></li>
+</ul>
+<p>Troisième objectif, à condition que ce soit <strong>vous</strong> qui ayez appuyé, et pas une protection.</p>
+<h2 id="refroidir">Refroidir</h2>
+<p>La limite reste de 10 °C par heure. Visez 7 à 8.</p>
+<ul>
+<li><label><input type="checkbox" id="k-arret-13"><span>1П : baissez la consigne de la «БРУ-К» petit à petit. L'eau suit la pression. ×30 entre deux touches.</span></label></li>
+</ul>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Consigne</th>
+<th>Température</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>69 kgf/cm²</td>
+<td>284 °C</td>
+</tr>
+<tr>
+<td>60</td>
+<td>275 °C</td>
+</tr>
+<tr>
+<td>50</td>
+<td>263 °C</td>
+</tr>
+<tr>
+<td>40</td>
+<td>249 °C</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><label><input type="checkbox" id="k-arret-14"><span>À 40 kgf/cm², la clé est en butée. 3П : les deux pompes «НР», puis «РАСХОЛ.».</span></label></li>
+<li><label><input type="checkbox" id="k-arret-15"><span>3П : clé de débit, en commençant <strong>vers 10 %</strong>. Réglez ensuite pour ne pas dépasser trois graduations par heure.</span></label></li>
+<li><label><input type="checkbox" id="k-arret-16"><span>1П : consigne de la «БРУ-К» remontée à 71.</span></label></li>
+<li><label><input type="checkbox" id="k-arret-17"><span>À 180 °C : 2П, arrêtez ГЦН-2 et ГЦН-6. Quatrième objectif.</span></label></li>
+<li><label><input type="checkbox" id="k-arret-18"><span>À 100 °C : arrêtez ГЦН-1 et ГЦН-5. La circulation naturelle suffit.</span></label></li>
+<li><label><input type="checkbox" id="k-arret-19"><span>À 80 °C, aiguille à 27 : tranche froide. Dernier objectif.</span></label></li>
+</ul>
+<aside class="note"><strong>Vérifié</strong><div><p>La simulation montre qu'avec la «РАСХОЛ.» à 100 % dès 249 °C, le circuit perd 54 °C dans la première heure, cinq fois la limite. L'équipe simulée, elle, descend à 180 °C avec la seule БРУ-К : sa consigne n'est pas bornée à 40 kgf/cm² comme la clé du pupitre.</p></div></aside><nav class="near" aria-label="Pages voisines"><a href="at-power.html"><span>Page précédente</span>Tenir et monter en puissance</a><a href="pump-trip.html"><span>Page suivante</span>Perte d'une pompe principale</a></nav></article></main></div><dialog id="big"><button>Fermer</button><img alt=""></dialog>
+<footer><p>Projet indépendant et non officiel, sans lien avec un exploitant, un constructeur ou un organisme. Ni outil de formation, ni référence de sûreté.</p><p>Carte du cœur : <a href="https://commons.wikimedia.org/wiki/File:RBMK_Reaktor_ChNPP-4.svg">RBMK Reaktor ChNPP-4</a>, Wikimedia Commons, domaine public. Événements du 26 avril 1986 : INSAG-7, AIEA.</p></footer>
+<script>window.T={"none": "Rien trouvé. Essayez un mot plus court, ou le nom russe de la plaque.", "untick": "Décocher toute la page", "table": "Valeurs en tableau", "time": "Temps", "sep": " : ", "units": {}, "names": {}, "press": "{mpa} MPa, eau à {t} °C, aiguille du 5П à {n}", "point": "Pointez une barre pour lire sa position.", "cell": "Cellule {x}-{y}, {role}{pos}", "into": ", insérée de {m} m", "out": ", entièrement sortie", "role": {"green": "barre manuelle, locale ou d'arrêt", "red": "barre de régulateur automatique", "yellow": "barre courte, entre par le bas", "blue": "détecteur de flux"}, "again": "Revenir à 01:22:30", "events": ["Environ 200 MW thermiques. Quatre pompes principales ralentissent avec la turbine 8.", "АЗ-5 pressé. Les barres d'arrêt et les barres manuelles descendent.", "Signaux d'urgence : période sous 20 s, puissance au-dessus de 530 MW.", "Les pompes en ralentissement sont déconnectées.", "Le débit chute brutalement. Pression et niveau des ballons bondissent.", "Signal : hausse de pression dans l'espace réacteur. Les mécanismes des barres perdent leur alimentation.", "Barres arrêtées à 2,5 ou 3 m sur leurs 7 m de course. Fin de l'enregistrement."]};</script>
+<script src="../../static/data.js"></script>
+<script src="../../static/search-fr.js"></script>
+<script src="../../static/charts.js"></script>
+<script src="../../static/wiki.js"></script>
+</body>
+</html>

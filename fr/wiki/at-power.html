@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Tenir et monter en puissance, Wiki ОЗР</title>
+<meta name="claude:search" content="Une tranche stable n&#x27;est pas une tranche tranquille : le xénon et le graphite la font dériver pendant des heures.">
+<meta name="description" content="Une tranche stable n&#x27;est pas une tranche tranquille : le xénon et le graphite la font dériver pendant des heures.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Tenir et monter en puissance, Wiki ОЗР">
+<meta property="og:description" content="Une tranche stable n&#x27;est pas une tranche tranquille : le xénon et le graphite la font dériver pendant des heures.">
+<link rel="alternate" hreflang="en" href="https://ozr-sim.github.io/ozr.github.io/wiki/at-power.html">
+<link rel="alternate" hreflang="fr" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/at-power.html">
+<link rel="alternate" hreflang="ru" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/at-power.html">
+<link rel="canonical" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/at-power.html">
+<meta property="og:image" content="https://ozr-sim.github.io/ozr.github.io/static/img/share.jpg">
+<link rel="icon" href="../../static/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../static/wiki.css">
+<link rel="stylesheet" href="../../static/site.css">
+</head>
+<body class="wiki">
+<a class="skip" href="#main">Aller au contenu</a>
+<header>
+<a class="sign" href="../index.html"><b>ОЗР</b></a>
+<button id="menu" aria-expanded="false" aria-controls="side">Sommaire</button><div class="find"><input id="find" type="search" placeholder="Chercher : ДРК, АЗ-5, période…" aria-label="Chercher dans le wiki" autocomplete="off"><div id="hits" hidden></div></div>
+<nav class="top" aria-label="Principale"><a href="../index.html">Le jeu</a><a href="../wiki/index.html" aria-current="page">Wiki</a></nav>
+<nav class="langs" aria-label="Langue"><a href="../../wiki/at-power.html" lang="en" hreflang="en" title="English">EN</a><a href="../../fr/wiki/at-power.html" lang="fr" hreflang="fr" title="Français" aria-current="true">FR</a><a href="../../ru/wiki/at-power.html" lang="ru" hreflang="ru" title="Русский">RU</a></nav>
+</header>
+<div class="room"><nav id="side" aria-label="Sommaire"><h2>Commencer</h2><ul><li><a href="index.html">Accueil</a></li><li><a href="simulator.html">Le simulateur</a></li><li><a href="launching.html">Lancer le jeu</a></li><li><a href="controls.html">Commandes et écran</a></li><li><a href="scenarios.html">Scénarios</a></li><li><a href="crew.html">L'équipe et le réseau</a></li><li><a href="time.html">Le temps</a></li></ul><h2>Comment marche la centrale</h2><ul><li><a href="plant.html">Vue d'ensemble</a></li><li><a href="reactor.html">Le réacteur</a></li><li><a href="rods.html">Les barres</a></li><li><a href="ozr.html">ОЗР, la marge</a></li><li><a href="xenon.html">Le xénon</a></li><li><a href="regulators.html">Les régulateurs</a></li><li><a href="protections.html">Les protections</a></li><li><a href="circuit.html">Le circuit principal</a></li><li><a href="steam.html">Vapeur et eau alimentaire</a></li><li><a href="turbines.html">Les turbines</a></li><li><a href="electricity.html">L'électricité</a></li><li><a href="auxiliaries.html">Les auxiliaires</a></li><li><a href="skala.html">SKALA</a></li><li><a href="alarms.html">Les alarmes</a></li></ul><h2>La salle</h2><ul><li><a href="room.html">Tour de la salle</a></li><li><a href="desk-a.html">Pupitre А</a></li><li><a href="desk-p.html">Pupitre П</a></li><li><a href="desk-t.html">Pupitre Т</a></li><li><a href="panels.html">Panneaux muraux</a></li></ul><h2>Conduire</h2><ul><li><a href="start-up.html">Démarrage : plan d'ensemble</a></li><li><a href="start-up-1.html">1. Remettre sous tension</a></li><li><a href="start-up-2.html">2. L'eau et les pompes</a></li><li><a href="start-up-3.html">3. La divergence</a></li><li><a href="start-up-4.html">4. La chauffe nucléaire</a></li><li><a href="start-up-5.html">5. Le premier groupe</a></li><li><a href="start-up-6.html">6. Jusqu'à 50 %</a></li><li><a href="at-power.html" aria-current="page">En puissance</a></li><li><a href="shutdown.html">L'arrêt programmé</a></li><li><a href="pump-trip.html">Perte d'une pompe principale</a></li><li><a href="26-april-1986.html">26 avril 1986</a></li><li><a href="troubleshooting.html">Quand ça ne va pas</a></li></ul><h2>Référence</h2><ul><li><a href="needles.html">Lire les aiguilles</a></li><li><a href="glossary.html">Glossaire et alphabet</a></li><li><a href="assumptions.html">Hypothèses et limites</a></li></ul></nav><main id="main"><article><h1>Tenir et monter en puissance</h1><p class="lead">Une tranche stable n'est pas une tranche tranquille : le xénon et le graphite la font dériver pendant des heures.</p><h2 id="la-ronde">La ronde</h2>
+<p>Toutes les demi-heures :</p>
+<ul>
+<li><label><input type="checkbox" id="k-puissance-0"><span>3А : puissance sur sa consigne, écart vers le milieu.</span></label></li>
+<li><label><input type="checkbox" id="k-puissance-1"><span>1П : 69 kgf/cm², БРУ-К fermée.</span></label></li>
+<li><label><input type="checkbox" id="k-puissance-2"><span>4П : niveau vers 0, une ПЭН par tranche de 25 %.</span></label></li>
+<li><label><input type="checkbox" id="k-puissance-3"><span>2П : six débits proches.</span></label></li>
+<li><label><input type="checkbox" id="k-puissance-4"><span>SKALA : ОЗР au-dessus de 15, marge à la crise au-dessus de 1.</span></label></li>
+<li><label><input type="checkbox" id="k-puissance-5"><span>Fenêtre L : les barres qu'elle nomme.</span></label></li>
+</ul>
+<h2 id="de-50-a-100">De 50 à 100 %</h2>
+<p>La même allure que pendant la montée : +0,4 %, une minute. Trois seuils en chemin :</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Puissance</th>
+<th>Geste</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>62 %</td>
+<td>5П : clé «УРОВЕНЬ» droite, sur «puissance»</td>
+</tr>
+<tr>
+<td>70 %</td>
+<td>4П : «ПЭН-4»</td>
+</tr>
+<tr>
+<td>100 %</td>
+<td>Deux groupes à 500 MW, six pompes principales</td>
+</tr>
+</tbody>
+</table></div>
+<p>Avant 62 %, une baisse de niveau à −600 mm provoque un АЗ-5. Après, seulement une réduction à 60 %.</p>
+<p>Ne comptez pas atteindre 100 % juste après une <a href="xenon.html#le-creux-apres-une-baisse">réduction</a> : le xénon s'y oppose pendant plusieurs heures.</p>
+<h2 id="pourquoi-elle-derive">Pourquoi elle dérive</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Cause</th>
+<th>Délai</th>
+<th>Effet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Graphite</td>
+<td>dizaines de minutes</td>
+<td>Il finit de chauffer après chaque hausse et ajoute de la réactivité</td>
+</tr>
+<tr>
+<td>Xénon</td>
+<td>heures</td>
+<td>Monte après une baisse, brûle après une hausse</td>
+</tr>
+<tr>
+<td>Répartition</td>
+<td>heures à un jour</td>
+<td>Une zone peut monter pendant qu'une autre descend</td>
+</tr>
+</tbody>
+</table></div>
+<p>Laissée seule à 100 %, la simulation déclenche au bout de deux à trois heures.</p>
+<h2 id="choisir-une-barre-sans-la-fenetre-l">Choisir une barre sans la fenêtre L</h2>
+<p>La fenêtre L applique une règle simple que vous pouvez suivre à l'œil :</p>
+<ul>
+<li>là où les canaux donnent <strong>trop</strong>, enfoncez une barre voisine ;</li>
+<li>là où ils ne donnent <strong>pas assez</strong>, sortez-en une ;</li>
+<li>par paires, une dedans et une dehors, pour ne pas changer la puissance totale ;</li>
+<li>jamais au point de faire passer l'ОЗР sous 15.</li>
+</ul>
+<p>Les cadrans de zone du 5А et le sous-programme 1 de <a href="skala.html#colorer-les-cartogrammes">SKALA</a> montrent où agir.</p><nav class="near" aria-label="Pages voisines"><a href="start-up-6.html"><span>Page précédente</span>6. Jusqu'à 50 %</a><a href="shutdown.html"><span>Page suivante</span>L'arrêt programmé</a></nav></article></main></div><dialog id="big"><button>Fermer</button><img alt=""></dialog>
+<footer><p>Projet indépendant et non officiel, sans lien avec un exploitant, un constructeur ou un organisme. Ni outil de formation, ni référence de sûreté.</p><p>Carte du cœur : <a href="https://commons.wikimedia.org/wiki/File:RBMK_Reaktor_ChNPP-4.svg">RBMK Reaktor ChNPP-4</a>, Wikimedia Commons, domaine public. Événements du 26 avril 1986 : INSAG-7, AIEA.</p></footer>
+<script>window.T={"none": "Rien trouvé. Essayez un mot plus court, ou le nom russe de la plaque.", "untick": "Décocher toute la page", "table": "Valeurs en tableau", "time": "Temps", "sep": " : ", "units": {}, "names": {}, "press": "{mpa} MPa, eau à {t} °C, aiguille du 5П à {n}", "point": "Pointez une barre pour lire sa position.", "cell": "Cellule {x}-{y}, {role}{pos}", "into": ", insérée de {m} m", "out": ", entièrement sortie", "role": {"green": "barre manuelle, locale ou d'arrêt", "red": "barre de régulateur automatique", "yellow": "barre courte, entre par le bas", "blue": "détecteur de flux"}, "again": "Revenir à 01:22:30", "events": ["Environ 200 MW thermiques. Quatre pompes principales ralentissent avec la turbine 8.", "АЗ-5 pressé. Les barres d'arrêt et les barres manuelles descendent.", "Signaux d'urgence : période sous 20 s, puissance au-dessus de 530 MW.", "Les pompes en ralentissement sont déconnectées.", "Le débit chute brutalement. Pression et niveau des ballons bondissent.", "Signal : hausse de pression dans l'espace réacteur. Les mécanismes des barres perdent leur alimentation.", "Barres arrêtées à 2,5 ou 3 m sur leurs 7 m de course. Fin de l'enregistrement."]};</script>
+<script src="../../static/data.js"></script>
+<script src="../../static/search-fr.js"></script>
+<script src="../../static/charts.js"></script>
+<script src="../../static/wiki.js"></script>
+</body>
+</html>

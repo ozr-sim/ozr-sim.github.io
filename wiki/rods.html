@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The 211 rods, ОЗР wiki</title>
+<meta name="claude:search" content="They set the power, flatten the field and stop the reactor. Their 1986 design has a flaw that the simulator reproduces.">
+<meta name="description" content="They set the power, flatten the field and stop the reactor. Their 1986 design has a flaw that the simulator reproduces.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="The 211 rods, ОЗР wiki">
+<meta property="og:description" content="They set the power, flatten the field and stop the reactor. Their 1986 design has a flaw that the simulator reproduces.">
+<link rel="alternate" hreflang="en" href="https://ozr-sim.github.io/ozr.github.io/wiki/rods.html">
+<link rel="alternate" hreflang="fr" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/rods.html">
+<link rel="alternate" hreflang="ru" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/rods.html">
+<link rel="canonical" href="https://ozr-sim.github.io/ozr.github.io/wiki/rods.html">
+<meta property="og:image" content="https://ozr-sim.github.io/ozr.github.io/static/img/share.jpg">
+<link rel="icon" href="../static/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../static/wiki.css">
+<link rel="stylesheet" href="../static/site.css">
+</head>
+<body class="wiki">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="sign" href="../index.html"><b>ОЗР</b></a>
+<button id="menu" aria-expanded="false" aria-controls="side">Contents</button><div class="find"><input id="find" type="search" placeholder="Search: ДРК, АЗ-5, period…" aria-label="Search the wiki" autocomplete="off"><div id="hits" hidden></div></div>
+<nav class="top" aria-label="Main"><a href="../index.html">The game</a><a href="../wiki/index.html" aria-current="page">Wiki</a></nav>
+<nav class="langs" aria-label="Language"><a href="../wiki/rods.html" lang="en" hreflang="en" title="English" aria-current="true">EN</a><a href="../fr/wiki/rods.html" lang="fr" hreflang="fr" title="Français">FR</a><a href="../ru/wiki/rods.html" lang="ru" hreflang="ru" title="Русский">RU</a></nav>
+</header>
+<div class="room"><nav id="side" aria-label="Contents"><h2>Getting started</h2><ul><li><a href="index.html">Home</a></li><li><a href="simulator.html">The simulator</a></li><li><a href="launching.html">Launching the game</a></li><li><a href="controls.html">Controls and screen</a></li><li><a href="scenarios.html">Scenarios</a></li><li><a href="crew.html">The crew and the network</a></li><li><a href="time.html">Time</a></li></ul><h2>How the plant works</h2><ul><li><a href="plant.html">Overview</a></li><li><a href="reactor.html">The reactor</a></li><li><a href="rods.html" aria-current="page">The rods</a></li><li><a href="ozr.html">ОЗР, the margin</a></li><li><a href="xenon.html">Xenon</a></li><li><a href="regulators.html">The regulators</a></li><li><a href="protections.html">The protections</a></li><li><a href="circuit.html">The main circuit</a></li><li><a href="steam.html">Steam and feedwater</a></li><li><a href="turbines.html">The turbines</a></li><li><a href="electricity.html">Electricity</a></li><li><a href="auxiliaries.html">The auxiliaries</a></li><li><a href="skala.html">SKALA</a></li><li><a href="alarms.html">Alarms</a></li></ul><h2>The room</h2><ul><li><a href="room.html">Tour of the room</a></li><li><a href="desk-a.html">Desk А</a></li><li><a href="desk-p.html">Desk П</a></li><li><a href="desk-t.html">Desk Т</a></li><li><a href="panels.html">Wall panels</a></li></ul><h2>Running the unit</h2><ul><li><a href="start-up.html">Start-up: the whole plan</a></li><li><a href="start-up-1.html">1. Restoring power</a></li><li><a href="start-up-2.html">2. Water and pumps</a></li><li><a href="start-up-3.html">3. Going critical</a></li><li><a href="start-up-4.html">4. Nuclear heat-up</a></li><li><a href="start-up-5.html">5. The first turbine</a></li><li><a href="start-up-6.html">6. Up to 50 %</a></li><li><a href="at-power.html">At power</a></li><li><a href="shutdown.html">Planned shutdown</a></li><li><a href="pump-trip.html">Loss of a main pump</a></li><li><a href="26-april-1986.html">26 April 1986</a></li><li><a href="troubleshooting.html">When something goes wrong</a></li></ul><h2>Reference</h2><ul><li><a href="needles.html">Reading the needles</a></li><li><a href="glossary.html">Glossary and alphabet</a></li><li><a href="assumptions.html">Assumptions and limits</a></li></ul></nav><main id="main"><article><h1>The 211 rods</h1><p class="lead">They set the power, flatten the field and stop the reactor. Their 1986 design has a flaw that the simulator reproduces.</p><h2 id="the-families">The families</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Family</th>
+<th>Number</th>
+<th>Cap on 4А</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>РР, manual</td>
+<td>139</td>
+<td>white</td>
+<td>Make up for slow changes, flatten the field</td>
+</tr>
+<tr>
+<td>АЗ, protection</td>
+<td>24</td>
+<td>red</td>
+<td>Stay out of the core, ready to drop</td>
+</tr>
+<tr>
+<td>АР, regulator</td>
+<td>12</td>
+<td>turquoise</td>
+<td>Hold the power, driven by the АР or the АРМ</td>
+</tr>
+<tr>
+<td>ЛАР, local regulator</td>
+<td>12</td>
+<td>dark blue</td>
+<td>Hold the power of twelve zones</td>
+</tr>
+<tr>
+<td>УСП, short</td>
+<td>24</td>
+<td>yellow</td>
+<td>Enter from <strong>below</strong>, correct the vertical distribution</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="reading-a-depth">Reading a depth</h2>
+<p>Depth is counted from the top. <strong>0 m: rod fully withdrawn. 6.2 m: fully inserted.</strong> Withdrawing a rod therefore lowers its reading. The short УСП rods have a travel of 3.5 m.</p>
+<p>The depth is read in the L window or on the rod's <a href="panels.html#the-selsyn-boards">selsyn dial</a>.</p>
+<h2 id="the-graphite-displacer">The graphite displacer</h2>
+<figure class="wide-svg"><svg viewBox="0 0 900 400" role="img" aria-label="Three positions of a manual rod: withdrawn, going down, inserted"><g fill="var(--plate)" stroke="var(--rule)"><rect x="60" y="110" width="760" height="210"/></g><text class="svg-s" x="68" y="130">core, 7 m</text><g transform="translate(200 0)"><rect x="-14" y="0" width="28" height="104" fill="var(--ink)"/><rect x="-14" y="147" width="28" height="135" fill="var(--steam)"/></g><g transform="translate(430 0)"><rect x="-14" y="0" width="28" height="150" fill="var(--ink)"/><rect x="-14" y="187" width="28" height="133" fill="var(--steam)"/></g><g transform="translate(660 0)"><rect x="-14" y="116" width="28" height="186" fill="var(--ink)"/><rect x="-14" y="340" width="28" height="60" fill="var(--steam)"/></g><g fill="none" stroke="var(--pipe)" stroke-width="2" stroke-dasharray="4 4"><rect x="186" y="104" width="28" height="43"/><rect x="186" y="282" width="28" height="38"/><rect x="416" y="150" width="28" height="37"/><rect x="646" y="302" width="28" height="38"/></g><path d="M424 304H436" stroke="var(--red)" stroke-width="3"/><g class="svg-t"><text x="226" y="60">absorber</text><text x="226" y="220">graphite displacer</text><text x="226" y="306">1.25 m of water</text><text x="456" y="60">going down</text><text x="456" y="300" fill="var(--red)">the graphite has pushed out</text><text x="456" y="318" fill="var(--red)">the water at the bottom</text><text x="686" y="200">inserted: the absorber</text><text x="686" y="218">covers the core</text><text x="100" y="60">withdrawn</text></g></svg><figcaption>Light grey: graphite. Black: absorber. Dashed: water. Heights are to scale, within a few centimetres.</figcaption></figure>
+
+<p>A manual rod does not hold only absorber. Below the absorber hang a 1.25 m column of water, then a graphite <strong>displacer</strong> 4.5 m long. When the rod is withdrawn, the displacer fills the middle of the channel to push out the water, which would absorb neutrons for nothing.</p>
+<p>But it is shorter than the core. With the rod withdrawn, 1.25 m of water remains at the bottom of the channel. As the rod comes down, the graphite pushes that water out before the absorber arrives: for a few seconds the bottom of the core <strong>gains</strong> reactivity.</p>
+<p>With many rods partly inserted, the effect cannot be seen. With almost all the rods withdrawn, it adds up over the whole core. This is how the emergency shutdown could make power rise on 26 April 1986.</p>
+<h2 id="speed">Speed</h2>
+<p>When manoeuvring, 20 cm per second: 31 s for a full travel. In an emergency shutdown, 40 cm per second: about 16 s in the simulator.</p>
+<h2 id="selecting-and-moving">Selecting and moving</h2>
+<figure><img src="../static/img/d4A.webp" alt="Desk 4А: on the left the sealed boxes and the lever, in the centre the field of rod keys" loading="lazy" width="1600" height="900"></figure>
+
+<ol>
+<li>«СБРОС» clears the selection.</li>
+<li>Click the key of each rod you want. The keys are laid out like the rods in the core. A selected key lights up.</li>
+<li>Pull the lever up to withdraw, down to insert, for as long as you hold it.</li>
+<li>«СБРОС» again. A rod forgotten in the selection will move at the next pull of the lever.</li>
+</ol>
+<p>A coordinate such as 40-37 gives the row, then the column, in base eight: the digits 8 and 9 do not exist.</p>
+<h2 id="the-eight-seconds">The eight seconds</h2>
+<p>A rod withdrawn for more than <strong>8 seconds</strong> in a row is stopped and the rod selection is cancelled: «ВЫЗОВ СУСП» lights up. This is the силовая блокировка, which prevents continuous withdrawal. The delay becomes 16 s with the ЛАР in service.</p>
+<p>So withdraw in steps. Seven seconds make 1.4 m, and five steps are enough for a full travel. Insertion is never limited.</p>
+<p>Withdrawal is also refused when the period falls below 60 s, and as long as the АЗ-5 is latched.</p><nav class="near" aria-label="Neighbouring pages"><a href="reactor.html"><span>Previous page</span>The reactor and the chain reaction</a><a href="ozr.html"><span>Next page</span>ОЗР, the reactivity margin</a></nav></article></main></div><dialog id="big"><button>Close</button><img alt=""></dialog>
+<footer><p>Independent and unofficial, with no link to any operator, vendor or agency. Neither a training tool nor a safety reference.</p><p>Core map: <a href="https://commons.wikimedia.org/wiki/File:RBMK_Reaktor_ChNPP-4.svg">RBMK Reaktor ChNPP-4</a>, Wikimedia Commons, public domain. Events of 26 April 1986: INSAG-7, IAEA.</p></footer>
+<script>window.T={"none": "Nothing found. Try a shorter word, or the Russian name on the plate.", "untick": "Untick the whole page", "table": "Values as a table", "time": "Time", "sep": ": ", "units": {"% du nominal": "% of rated", "barres": "rods", "% de réactivité absorbée": "% of reactivity absorbed", "tr/min": "rpm"}, "names": {"Température du circuit": "Circuit temperature", "Pression des séparateurs": "Separator pressure", "Puissance du réacteur": "Reactor power", "Puissance électrique": "Electrical power", "Ouverture de la БРУ-К": "Opening of the БРУ-К", "Marge ОЗР": "ОЗР margin", "Après un arrêt depuis 100 %": "After a shutdown from 100 %", "Après une baisse de 100 à 50 %": "After a reduction from 100 to 50 %"}, "press": "{mpa} MPa, water at {t} °C, needle of 5П at {n}", "point": "Point at a rod to read its position.", "cell": "Cell {x}-{y}, {role}{pos}", "into": ", {m} m into the core", "out": ", fully withdrawn", "role": {"green": "manual, local or shutdown rod", "red": "automatic regulator rod", "yellow": "short rod, enters from below", "blue": "flux detector"}, "again": "Return to 01:22:30", "events": ["About 200 MW thermal. Four main pumps are running down with turbine 8.", "АЗ-5 pressed. Shutdown and manual rods start down.", "Emergency signals: period under 20 s, power above 530 MW.", "The run-down pumps disconnect.", "Coolant flow falls sharply. Drum pressure and level jump.", "Signal: pressure rise in the reactor space. Rod drives lose power.", "Rods stopped 2.5 to 3 m into their 7 m travel. End of record."]};</script>
+<script src="../static/data.js"></script>
+<script src="../static/search-en.js"></script>
+<script src="../static/charts.js"></script>
+<script src="../static/wiki.js"></script>
+</body>
+</html>

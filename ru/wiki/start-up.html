@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Пуск из холодного состояния, Вики ОЗР</title>
+<meta name="claude:search" content="От обесточенного блока до 50 % мощности, обе турбины в сети. Шесть страниц, около сорока часов времени блока.">
+<meta name="description" content="От обесточенного блока до 50 % мощности, обе турбины в сети. Шесть страниц, около сорока часов времени блока.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Пуск из холодного состояния, Вики ОЗР">
+<meta property="og:description" content="От обесточенного блока до 50 % мощности, обе турбины в сети. Шесть страниц, около сорока часов времени блока.">
+<link rel="alternate" hreflang="en" href="https://ozr-sim.github.io/ozr.github.io/wiki/start-up.html">
+<link rel="alternate" hreflang="fr" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/start-up.html">
+<link rel="alternate" hreflang="ru" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/start-up.html">
+<link rel="canonical" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/start-up.html">
+<meta property="og:image" content="https://ozr-sim.github.io/ozr.github.io/static/img/share.jpg">
+<link rel="icon" href="../../static/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../static/wiki.css">
+<link rel="stylesheet" href="../../static/site.css">
+</head>
+<body class="wiki">
+<a class="skip" href="#main">К содержимому</a>
+<header>
+<a class="sign" href="../index.html"><b>ОЗР</b></a>
+<button id="menu" aria-expanded="false" aria-controls="side">Содержание</button><div class="find"><input id="find" type="search" placeholder="Поиск: ДРК, АЗ-5, период…" aria-label="Поиск по вики" autocomplete="off"><div id="hits" hidden></div></div>
+<nav class="top" aria-label="Основное меню"><a href="../index.html">Игра</a><a href="../wiki/index.html" aria-current="page">Вики</a></nav>
+<nav class="langs" aria-label="Язык"><a href="../../wiki/start-up.html" lang="en" hreflang="en" title="English">EN</a><a href="../../fr/wiki/start-up.html" lang="fr" hreflang="fr" title="Français">FR</a><a href="../../ru/wiki/start-up.html" lang="ru" hreflang="ru" title="Русский" aria-current="true">RU</a></nav>
+</header>
+<div class="room"><nav id="side" aria-label="Содержание"><h2>С чего начать</h2><ul><li><a href="index.html">Главная</a></li><li><a href="simulator.html">Симулятор</a></li><li><a href="launching.html">Запуск игры</a></li><li><a href="controls.html">Управление и экран</a></li><li><a href="scenarios.html">Сценарии</a></li><li><a href="crew.html">Смена и сеть</a></li><li><a href="time.html">Время</a></li></ul><h2>Как работает блок</h2><ul><li><a href="plant.html">Общий обзор</a></li><li><a href="reactor.html">Реактор</a></li><li><a href="rods.html">Стержни</a></li><li><a href="ozr.html">ОЗР</a></li><li><a href="xenon.html">Ксенон</a></li><li><a href="regulators.html">Регуляторы</a></li><li><a href="protections.html">Защиты</a></li><li><a href="circuit.html">Главный контур</a></li><li><a href="steam.html">Пар и питательная вода</a></li><li><a href="turbines.html">Турбины</a></li><li><a href="electricity.html">Электрика</a></li><li><a href="auxiliaries.html">Вспомогательные системы</a></li><li><a href="skala.html">СКАЛА</a></li><li><a href="alarms.html">Сигнализация</a></li></ul><h2>Помещение</h2><ul><li><a href="room.html">Обзор помещения</a></li><li><a href="desk-a.html">Пульт А</a></li><li><a href="desk-p.html">Пульт П</a></li><li><a href="desk-t.html">Пульт Т</a></li><li><a href="panels.html">Настенные панели</a></li></ul><h2>Управление блоком</h2><ul><li><a href="start-up.html" aria-current="page">Пуск: общий план</a></li><li><a href="start-up-1.html">1. Подать напряжение</a></li><li><a href="start-up-2.html">2. Вода и насосы</a></li><li><a href="start-up-3.html">3. Критическое состояние</a></li><li><a href="start-up-4.html">4. Ядерный разогрев</a></li><li><a href="start-up-5.html">5. Первая турбина</a></li><li><a href="start-up-6.html">6. До 50 %</a></li><li><a href="at-power.html">На мощности</a></li><li><a href="shutdown.html">Плановый останов</a></li><li><a href="pump-trip.html">Потеря ГЦН</a></li><li><a href="26-april-1986.html">26 апреля 1986 года</a></li><li><a href="troubleshooting.html">Если что-то пошло не так</a></li></ul><h2>Справочник</h2><ul><li><a href="needles.html">Как читать приборы</a></li><li><a href="glossary.html">Глоссарий</a></li><li><a href="assumptions.html">Допущения и ограничения</a></li></ul></nav><main id="main"><article><h1>Пуск из холодного состояния</h1><p class="lead">От обесточенного блока до 50 % мощности, обе турбины в сети. Шесть страниц, около сорока часов времени блока.</p><h2 id="marhrut">Маршрут</h2>
+<div class="chart" data-chart="demarrage"></div>
+
+<p>Пуск, выполненный моделируемой сменой и рассчитанный ядром игры. Насосами она разогревает контур за 12 часов, потому что понемногу открывает ДРК. С задвижками, оставленными на 30 %, рассчитывайте на 14 часов: это время и стоит в таблице. Проведите курсором по кривым, чтобы увидеть значения.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Время</th>
+<th>Этап</th>
+<th>Скорость</th>
+<th>Страница</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 ч 00</td>
+<td>Помещение, сигналы, собственные нужды, снятие АЗ-5</td>
+<td>×1</td>
+<td><a href="start-up-1.html">1. Подать напряжение</a></td>
+</tr>
+<tr>
+<td>0 ч 10</td>
+<td>Питательная вода, ДРК, четыре насоса</td>
+<td>×1</td>
+<td><a href="start-up-2.html">2. Вода и насосы</a></td>
+</tr>
+<tr>
+<td>0 ч 15</td>
+<td>Разогрев насосами, 14 часов</td>
+<td>×100</td>
+<td><a href="start-up-2.html#razogrev-nasosami">2. Вода и насосы</a></td>
+</tr>
+<tr>
+<td>14 ч</td>
+<td>Защита взведена, подход, критичность</td>
+<td>×1–×5</td>
+<td><a href="start-up-3.html">3. Выход в критическое состояние</a></td>
+</tr>
+<tr>
+<td>16 ч 30</td>
+<td>Ядерный разогрев, 19 часов</td>
+<td>×30</td>
+<td><a href="start-up-4.html">4. Ядерный разогрев</a></td>
+</tr>
+<tr>
+<td>36 ч</td>
+<td>Шесть насосов, 12 %, турбина, сеть</td>
+<td>×1–×10</td>
+<td><a href="start-up-5.html">5. Первая турбина</a></td>
+</tr>
+<tr>
+<td>38 ч</td>
+<td>Подъём, вторая турбина, 50 %</td>
+<td>×1–×5</td>
+<td><a href="start-up-6.html">6. До 50 %</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>Время указано для пуска без заминок. Часы на щите начинают с 08:00.</p>
+<h2 id="logika-v-hesti-frazah">Логика в шести фразах</h2>
+<p>Насосам нужно электричество, поэтому начинают с электрического щита. Холодный контур нужно греть медленно, меньше 10 °C в час, чтобы не утомлять металл. До 120 °C с этим справляются одни насосы, без реактора. Затем эстафету принимает реактор, менее чем на 0,5 % мощности. Когда пар достигает 64 кгс/см², он может вращать турбину. Когда турбине поручено держать давление, остаётся только подниматься.</p>
+<h2 id="prezhde-chem-nachat">Прежде чем начать</h2>
+<p><strong>Научитесь читать три стрелки.</strong> Большинство приборов показывают процент шкалы, а не значение. На странице <a href="needles.html">Как читать приборы</a> есть таблица и конвертер.</p>
+<p><strong>Держите под рукой два окна.</strong> L, программа стержней, говорит, какой стержень двигать и когда. M, руководство: после закрытия органы управления страницы остаются обведены жёлтым.</p>
+<p><strong>Сохраняйтесь.</strong> F5 после каждой успешной проверки.</p>
+<h2 id="kak-chitat-hagi">Как читать шаги</h2>
+<dl>
+<dt>До начала</dt>
+<dd>Требуемое состояние. Если его нет, вернитесь к шагу, который его создаёт.</dd>
+<dt>Где</dt>
+<dd>Пульт и таблички.</dd>
+<dt>Проверка</dt>
+<dd>Что должны показать приборы. Пока они этого не показывают, шаг не закончен.</dd>
+</dl>
+<p>Действие закончено, когда виден его результат, а не когда повёрнут ключ.</p><nav class="near" aria-label="Соседние страницы"><a href="panels.html"><span>Предыдущая страница</span>Настенные панели</a><a href="start-up-1.html"><span>Следующая страница</span>1. Подать напряжение</a></nav></article></main></div><dialog id="big"><button>Закрыть</button><img alt=""></dialog>
+<footer><p>Независимый неофициальный проект, не связанный с эксплуатирующими организациями, производителями и ведомствами. Не тренажёр и не справочник по безопасности.</p><p>Карта зоны: <a href="https://commons.wikimedia.org/wiki/File:RBMK_Reaktor_ChNPP-4.svg">RBMK Reaktor ChNPP-4</a>, Wikimedia Commons, общественное достояние. События 26 апреля 1986 года: ИНСАГ-7, МАГАТЭ.</p></footer>
+<script>window.T={"none": "Ничего не найдено. Попробуйте слово короче или надпись с таблички.", "untick": "Снять все отметки", "table": "Значения таблицей", "time": "Время", "sep": ": ", "units": {"% du nominal": "% номинала", "barres": "стержней", "% de réactivité absorbée": "% поглощённой реактивности", "tr/min": "об/мин", "kgf/cm²": "кгс/см²", "MPa": "МПа", "MW": "МВт", "h": "ч", "s": "с", "m³/h": "м³/ч"}, "names": {"Température du circuit": "Температура контура", "Pression des séparateurs": "Давление в сепараторах", "Puissance du réacteur": "Мощность реактора", "Puissance électrique": "Электрическая мощность", "Ouverture de la БРУ-К": "Открытие БРУ-К", "Marge ОЗР": "ОЗР", "Après un arrêt depuis 100 %": "После останова со 100 %", "Après une baisse de 100 à 50 %": "После снижения со 100 до 50 %"}, "press": "{mpa} МПа, вода {t} °C, стрелка 5П на {n}", "point": "Наведите курсор на стержень, чтобы узнать его положение.", "cell": "Ячейка {x}-{y}, {role}{pos}", "into": ", погружён на {m} м", "out": ", полностью извлечён", "role": {"green": "стержень РР, ЛАР или АЗ", "red": "стержень автоматического регулятора", "yellow": "укороченный стержень, вводится снизу", "blue": "датчик потока"}, "again": "Вернуться к 01:22:30", "events": ["Около 200 МВт тепловых. Четыре ГЦН на выбеге вместе с ТГ-8.", "Нажата АЗ-5. Стержни АЗ и РР пошли вниз.", "Аварийные сигналы: период меньше 20 с, мощность выше 530 МВт.", "ГЦН выбега отключаются.", "Резкое падение расхода. Скачок давления и уровня в БС.", "Сигнал: повышение давления в реакторном пространстве. Муфты сервоприводов обесточены.", "Стержни остановились на 2,5–3 м из 7 м хода. Конец записи."]};</script>
+<script src="../../static/data.js"></script>
+<script src="../../static/search-ru.js"></script>
+<script src="../../static/charts.js"></script>
+<script src="../../static/wiki.js"></script>
+</body>
+</html>

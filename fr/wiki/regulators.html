@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Les régulateurs de puissance, Wiki ОЗР</title>
+<meta name="claude:search" content="Vous donnez une consigne, ils déplacent leurs barres. Trois régulateurs se partagent la gamme de puissance, un seul travaille à la fois.">
+<meta name="description" content="Vous donnez une consigne, ils déplacent leurs barres. Trois régulateurs se partagent la gamme de puissance, un seul travaille à la fois.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Les régulateurs de puissance, Wiki ОЗР">
+<meta property="og:description" content="Vous donnez une consigne, ils déplacent leurs barres. Trois régulateurs se partagent la gamme de puissance, un seul travaille à la fois.">
+<link rel="alternate" hreflang="en" href="https://ozr-sim.github.io/ozr.github.io/wiki/regulators.html">
+<link rel="alternate" hreflang="fr" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/regulators.html">
+<link rel="alternate" hreflang="ru" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/regulators.html">
+<link rel="canonical" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/regulators.html">
+<meta property="og:image" content="https://ozr-sim.github.io/ozr.github.io/static/img/share.jpg">
+<link rel="icon" href="../../static/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../static/wiki.css">
+<link rel="stylesheet" href="../../static/site.css">
+</head>
+<body class="wiki">
+<a class="skip" href="#main">Aller au contenu</a>
+<header>
+<a class="sign" href="../index.html"><b>ОЗР</b></a>
+<button id="menu" aria-expanded="false" aria-controls="side">Sommaire</button><div class="find"><input id="find" type="search" placeholder="Chercher : ДРК, АЗ-5, période…" aria-label="Chercher dans le wiki" autocomplete="off"><div id="hits" hidden></div></div>
+<nav class="top" aria-label="Principale"><a href="../index.html">Le jeu</a><a href="../wiki/index.html" aria-current="page">Wiki</a></nav>
+<nav class="langs" aria-label="Langue"><a href="../../wiki/regulators.html" lang="en" hreflang="en" title="English">EN</a><a href="../../fr/wiki/regulators.html" lang="fr" hreflang="fr" title="Français" aria-current="true">FR</a><a href="../../ru/wiki/regulators.html" lang="ru" hreflang="ru" title="Русский">RU</a></nav>
+</header>
+<div class="room"><nav id="side" aria-label="Sommaire"><h2>Commencer</h2><ul><li><a href="index.html">Accueil</a></li><li><a href="simulator.html">Le simulateur</a></li><li><a href="launching.html">Lancer le jeu</a></li><li><a href="controls.html">Commandes et écran</a></li><li><a href="scenarios.html">Scénarios</a></li><li><a href="crew.html">L'équipe et le réseau</a></li><li><a href="time.html">Le temps</a></li></ul><h2>Comment marche la centrale</h2><ul><li><a href="plant.html">Vue d'ensemble</a></li><li><a href="reactor.html">Le réacteur</a></li><li><a href="rods.html">Les barres</a></li><li><a href="ozr.html">ОЗР, la marge</a></li><li><a href="xenon.html">Le xénon</a></li><li><a href="regulators.html" aria-current="page">Les régulateurs</a></li><li><a href="protections.html">Les protections</a></li><li><a href="circuit.html">Le circuit principal</a></li><li><a href="steam.html">Vapeur et eau alimentaire</a></li><li><a href="turbines.html">Les turbines</a></li><li><a href="electricity.html">L'électricité</a></li><li><a href="auxiliaries.html">Les auxiliaires</a></li><li><a href="skala.html">SKALA</a></li><li><a href="alarms.html">Les alarmes</a></li></ul><h2>La salle</h2><ul><li><a href="room.html">Tour de la salle</a></li><li><a href="desk-a.html">Pupitre А</a></li><li><a href="desk-p.html">Pupitre П</a></li><li><a href="desk-t.html">Pupitre Т</a></li><li><a href="panels.html">Panneaux muraux</a></li></ul><h2>Conduire</h2><ul><li><a href="start-up.html">Démarrage : plan d'ensemble</a></li><li><a href="start-up-1.html">1. Remettre sous tension</a></li><li><a href="start-up-2.html">2. L'eau et les pompes</a></li><li><a href="start-up-3.html">3. La divergence</a></li><li><a href="start-up-4.html">4. La chauffe nucléaire</a></li><li><a href="start-up-5.html">5. Le premier groupe</a></li><li><a href="start-up-6.html">6. Jusqu'à 50 %</a></li><li><a href="at-power.html">En puissance</a></li><li><a href="shutdown.html">L'arrêt programmé</a></li><li><a href="pump-trip.html">Perte d'une pompe principale</a></li><li><a href="26-april-1986.html">26 avril 1986</a></li><li><a href="troubleshooting.html">Quand ça ne va pas</a></li></ul><h2>Référence</h2><ul><li><a href="needles.html">Lire les aiguilles</a></li><li><a href="glossary.html">Glossaire et alphabet</a></li><li><a href="assumptions.html">Hypothèses et limites</a></li></ul></nav><main id="main"><article><h1>Les régulateurs de puissance</h1><p class="lead">Vous donnez une consigne, ils déplacent leurs barres. Trois régulateurs se partagent la gamme de puissance, un seul travaille à la fois.</p><div class="spans"><div>АРМ<i><b style="left:0;width:24%">0,25 à 6 %</b></i></div><div>АР<i><b style="left:22%;width:78%">5 à 100 %</b></i></div><div>ЛАР<i><b style="left:34%;width:66%">10 à 105 %, mis en service vers 16 %</b></i></div></div>
+
+<figure><img src="../../static/img/d3A.webp" alt="Pupitre 3А : clés des régulateurs, consigne ЗдМ, bouton rouge УСМ" loading="lazy" width="1600" height="900"></figure>
+
+<h2 id="la-consigne-zdm">La consigne ЗдМ</h2>
+<p>Tous les trois obéissent à la même consigne, <strong>ЗдМ</strong>. Maintenez sa clé et glissez. Pour une montée tranquille : +0,4 %, attendre une minute, recommencer.</p>
+<p>Le petit bouton crème <strong>«4»</strong> met la consigne sur la puissance du moment.</p>
+<aside class="note"><strong>Piège</strong><div><p>Appuyez toujours sur «4» <strong>avant</strong> de mettre un régulateur en service. Avec une consigne à 0, il enfoncerait toutes ses barres pour y arriver.</p></div></aside>
+
+<h2 id="arm-la-petite-puissance">АРМ, la petite puissance</h2>
+<p>De 0,25 à 6 %. Il tient le réacteur après la divergence et pendant toute la chauffe nucléaire. Hors de cette plage il décroche et une alarme le dit.</p>
+<h2 id="ar-le-regulateur-principal">АР, le régulateur principal</h2>
+<p>De 5 à 100 %. Comme l'АРМ, il pousse ensemble les barres du groupe АР, d'après la puissance totale. Le passage de l'un à l'autre se fait vers 5,3 %, là où leurs plages se recouvrent.</p>
+<h2 id="lar-la-puissance-zone-par-zone">ЛАР, la puissance zone par zone</h2>
+<p>Douze barres, chacune avec ses quatre chambres de mesure. Il tient la puissance totale <strong>et</strong> la répartition qu'il a trouvée au moment de sa mise en service. Mettez-le donc en service sur un champ correct : quand la fenêtre L le demande.</p>
+<p>Une zone dont l'écart dépasse 10 % se déconnecte : «Зона ЛАР отключена». «ДЕБЛОКИРОВКА», sur le 5А, la libère. Si elle retombe aussitôt, coupez et remettez le ЛАР : il reprendra la répartition présente comme référence.</p>
+<h2 id="quand-il-arrive-en-butee">Quand il arrive en butée</h2>
+<p>Un régulateur ne dispose que de ses douze barres. S'il doit les sortir ou les rentrer toutes, il n'a plus de prise. Les barres manuelles servent à l'en éloigner.</p>
+<p>Gardez ses barres <strong>entre 1 et 5 m</strong>. Au-delà, laissez ЗдМ tranquille et manœuvrez d'abord les barres que nomme la fenêtre L.</p>
+<h2 id="usm-la-reduction-rapide">УСМ, la réduction rapide</h2>
+<p>Le bouton rouge du 3А abaisse la consigne de 2 % par seconde tant qu'il est appuyé, jusqu'à 20 %.</p>
+<h2 id="le-regime-pk">Le régime ПК</h2>
+<p>Après une réduction rapide, le régulateur peut réclamer plus d'absorbant qu'il n'en a. Le «режим ПК» se verrouille alors, et 24 barres de protection entrent pour l'aider si nécessaire. Une fois la puissance stable, libérez-le par <strong>«ОТМЕНА ПК»</strong> au 5А.</p>
+<h2 id="sans-regulateur">Sans régulateur</h2>
+<p>À puissance stable et sans régulateur, le réacteur dérive avec le graphite et le xénon. Au-dessus de 6 %, sans АР ni ЛАР, la protection sur la période est en plus hors service. Remettez-en un en service sans attendre.</p><nav class="near" aria-label="Pages voisines"><a href="xenon.html"><span>Page précédente</span>Le xénon</a><a href="protections.html"><span>Page suivante</span>Les protections</a></nav></article></main></div><dialog id="big"><button>Fermer</button><img alt=""></dialog>
+<footer><p>Projet indépendant et non officiel, sans lien avec un exploitant, un constructeur ou un organisme. Ni outil de formation, ni référence de sûreté.</p><p>Carte du cœur : <a href="https://commons.wikimedia.org/wiki/File:RBMK_Reaktor_ChNPP-4.svg">RBMK Reaktor ChNPP-4</a>, Wikimedia Commons, domaine public. Événements du 26 avril 1986 : INSAG-7, AIEA.</p></footer>
+<script>window.T={"none": "Rien trouvé. Essayez un mot plus court, ou le nom russe de la plaque.", "untick": "Décocher toute la page", "table": "Valeurs en tableau", "time": "Temps", "sep": " : ", "units": {}, "names": {}, "press": "{mpa} MPa, eau à {t} °C, aiguille du 5П à {n}", "point": "Pointez une barre pour lire sa position.", "cell": "Cellule {x}-{y}, {role}{pos}", "into": ", insérée de {m} m", "out": ", entièrement sortie", "role": {"green": "barre manuelle, locale ou d'arrêt", "red": "barre de régulateur automatique", "yellow": "barre courte, entre par le bas", "blue": "détecteur de flux"}, "again": "Revenir à 01:22:30", "events": ["Environ 200 MW thermiques. Quatre pompes principales ralentissent avec la turbine 8.", "АЗ-5 pressé. Les barres d'arrêt et les barres manuelles descendent.", "Signaux d'urgence : période sous 20 s, puissance au-dessus de 530 MW.", "Les pompes en ralentissement sont déconnectées.", "Le débit chute brutalement. Pression et niveau des ballons bondissent.", "Signal : hausse de pression dans l'espace réacteur. Les mécanismes des barres perdent leur alimentation.", "Barres arrêtées à 2,5 ou 3 m sur leurs 7 m de course. Fin de l'enregistrement."]};</script>
+<script src="../../static/data.js"></script>
+<script src="../../static/search-fr.js"></script>
+<script src="../../static/charts.js"></script>
+<script src="../../static/wiki.js"></script>
+</body>
+</html>

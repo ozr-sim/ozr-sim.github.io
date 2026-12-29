@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Управление и экран, Вики ОЗР</title>
+<meta name="claude:search" content="Всё на пультах делается мышью. Клавиатура нужна, чтобы ходить и открывать окна.">
+<meta name="description" content="Всё на пультах делается мышью. Клавиатура нужна, чтобы ходить и открывать окна.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Управление и экран, Вики ОЗР">
+<meta property="og:description" content="Всё на пультах делается мышью. Клавиатура нужна, чтобы ходить и открывать окна.">
+<link rel="alternate" hreflang="en" href="https://ozr-sim.github.io/ozr.github.io/wiki/controls.html">
+<link rel="alternate" hreflang="fr" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/controls.html">
+<link rel="alternate" hreflang="ru" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/controls.html">
+<link rel="canonical" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/controls.html">
+<meta property="og:image" content="https://ozr-sim.github.io/ozr.github.io/static/img/share.jpg">
+<link rel="icon" href="../../static/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../static/wiki.css">
+<link rel="stylesheet" href="../../static/site.css">
+</head>
+<body class="wiki">
+<a class="skip" href="#main">К содержимому</a>
+<header>
+<a class="sign" href="../index.html"><b>ОЗР</b></a>
+<button id="menu" aria-expanded="false" aria-controls="side">Содержание</button><div class="find"><input id="find" type="search" placeholder="Поиск: ДРК, АЗ-5, период…" aria-label="Поиск по вики" autocomplete="off"><div id="hits" hidden></div></div>
+<nav class="top" aria-label="Основное меню"><a href="../index.html">Игра</a><a href="../wiki/index.html" aria-current="page">Вики</a></nav>
+<nav class="langs" aria-label="Язык"><a href="../../wiki/controls.html" lang="en" hreflang="en" title="English">EN</a><a href="../../fr/wiki/controls.html" lang="fr" hreflang="fr" title="Français">FR</a><a href="../../ru/wiki/controls.html" lang="ru" hreflang="ru" title="Русский" aria-current="true">RU</a></nav>
+</header>
+<div class="room"><nav id="side" aria-label="Содержание"><h2>С чего начать</h2><ul><li><a href="index.html">Главная</a></li><li><a href="simulator.html">Симулятор</a></li><li><a href="launching.html">Запуск игры</a></li><li><a href="controls.html" aria-current="page">Управление и экран</a></li><li><a href="scenarios.html">Сценарии</a></li><li><a href="crew.html">Смена и сеть</a></li><li><a href="time.html">Время</a></li></ul><h2>Как работает блок</h2><ul><li><a href="plant.html">Общий обзор</a></li><li><a href="reactor.html">Реактор</a></li><li><a href="rods.html">Стержни</a></li><li><a href="ozr.html">ОЗР</a></li><li><a href="xenon.html">Ксенон</a></li><li><a href="regulators.html">Регуляторы</a></li><li><a href="protections.html">Защиты</a></li><li><a href="circuit.html">Главный контур</a></li><li><a href="steam.html">Пар и питательная вода</a></li><li><a href="turbines.html">Турбины</a></li><li><a href="electricity.html">Электрика</a></li><li><a href="auxiliaries.html">Вспомогательные системы</a></li><li><a href="skala.html">СКАЛА</a></li><li><a href="alarms.html">Сигнализация</a></li></ul><h2>Помещение</h2><ul><li><a href="room.html">Обзор помещения</a></li><li><a href="desk-a.html">Пульт А</a></li><li><a href="desk-p.html">Пульт П</a></li><li><a href="desk-t.html">Пульт Т</a></li><li><a href="panels.html">Настенные панели</a></li></ul><h2>Управление блоком</h2><ul><li><a href="start-up.html">Пуск: общий план</a></li><li><a href="start-up-1.html">1. Подать напряжение</a></li><li><a href="start-up-2.html">2. Вода и насосы</a></li><li><a href="start-up-3.html">3. Критическое состояние</a></li><li><a href="start-up-4.html">4. Ядерный разогрев</a></li><li><a href="start-up-5.html">5. Первая турбина</a></li><li><a href="start-up-6.html">6. До 50 %</a></li><li><a href="at-power.html">На мощности</a></li><li><a href="shutdown.html">Плановый останов</a></li><li><a href="pump-trip.html">Потеря ГЦН</a></li><li><a href="26-april-1986.html">26 апреля 1986 года</a></li><li><a href="troubleshooting.html">Если что-то пошло не так</a></li></ul><h2>Справочник</h2><ul><li><a href="needles.html">Как читать приборы</a></li><li><a href="glossary.html">Глоссарий</a></li><li><a href="assumptions.html">Допущения и ограничения</a></li></ul></nav><main id="main"><article><h1>Управление и экран</h1><p class="lead">Всё на пультах делается мышью. Клавиатура нужна, чтобы ходить и открывать окна.</p><h2 id="klaviatura">Клавиатура</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Клавиша</th>
+<th>Действие</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>W A S D</td>
+<td>Ходьба</td>
+</tr>
+<tr>
+<td>Shift</td>
+<td>Ускорить шаг</td>
+</tr>
+<tr>
+<td>M</td>
+<td>Руководство. После закрытия органы управления с открытой страницы остаются обведены жёлтым</td>
+</tr>
+<tr>
+<td>O</td>
+<td>Список задач сценария</td>
+</tr>
+<tr>
+<td>L</td>
+<td>Программа стержней: какие двигать, до какой отметки, когда</td>
+</tr>
+<tr>
+<td>K</td>
+<td>Квитировать сигналы всех трёх пультов сразу</td>
+</tr>
+<tr>
+<td>J</td>
+<td>Передать блок смене или забрать его</td>
+</tr>
+<tr>
+<td>+ и −</td>
+<td>Скорость времени, от ×1 до ×1000</td>
+</tr>
+<tr>
+<td>F5, F6</td>
+<td>Сохранить, загрузить</td>
+</tr>
+<tr>
+<td>F8</td>
+<td>Выключить или включить звук</td>
+</tr>
+<tr>
+<td>F9</td>
+<td>Сменить язык</td>
+</tr>
+<tr>
+<td>F10</td>
+<td>Настройки</td>
+</tr>
+<tr>
+<td>Esc</td>
+<td>Меню</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="myh">Мышь</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Действие</th>
+<th>Результат</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Левая кнопка</td>
+<td>Действует на указанный орган управления</td>
+</tr>
+<tr>
+<td>Левая кнопка с удержанием и протяжкой</td>
+<td>Ключ регулирования, управление задвижкой, рычаг стержней</td>
+</tr>
+<tr>
+<td>Правая кнопка</td>
+<td>Наклониться к пульту или панели, выпрямиться</td>
+</tr>
+<tr>
+<td>Средняя кнопка</td>
+<td>Освободить курсор или вернуться к обзору</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Сначала наклонитесь, потом действуйте.</strong> На пультах сотни ключей: стоя легко попасть по соседнему.</p>
+<h2 id="tri-vida-organov-upravlenia">Три вида органов управления</h2>
+<p><strong>Двухпозиционный ключ.</strong> Щелчок поворачивает его, ещё один возвращает. Обычно повёрнутый ключ означает «в работе», и это подтверждает лампа.</p>
+<p><strong>Ключ регулирования.</strong> Удерживайте кнопку и тяните: вправо — больше или открыть, влево — меньше или закрыть. Чем дальше тянете, тем быстрее. Отпущенный ключ сам возвращается в нейтраль, а значение остаётся. Подсказка показывает его: «Set to…».</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Ключ</th>
+<th>Наибольшая скорость</th>
+<th>Диапазон</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>«ЗдМ», мощность</td>
+<td>0,1 % в секунду</td>
+<td>0–100 %</td>
+</tr>
+<tr>
+<td>«БРУ-К», уставка давления</td>
+<td>0,5 кгс/см² в секунду</td>
+<td>40–75 кгс/см²</td>
+</tr>
+<tr>
+<td>«УСТ», уровень в БС</td>
+<td>20 мм в секунду</td>
+<td>от −300 до +100 мм</td>
+</tr>
+<tr>
+<td>«ОБОР.», обороты турбины</td>
+<td>50 об/мин в секунду, около 3000 — 1</td>
+<td>0–3150 об/мин</td>
+</tr>
+<tr>
+<td>«НАГР.», нагрузка турбины</td>
+<td>2 МВт в секунду</td>
+<td>0–500 МВт</td>
+</tr>
+<tr>
+<td>«РД», давление, которое держит турбина</td>
+<td>0,1 кгс/см² в секунду</td>
+<td>40–72 кгс/см²</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Рычаг стержней.</strong> На панели 4А: вверх — извлекать, вниз — погружать. См. <a href="rods.html">Стержни</a>.</p>
+<p>Некоторые красные кнопки закрыты колпачком: первый щелчок его поднимает.</p>
+<h2 id="na-ekrane">На экране</h2>
+<figure><img src="../../static/img/en/goals_ui.webp" alt="Открытый список задач в левом верхнем углу" loading="lazy" width="1600" height="900"></figure>
+
+<p>Табличка в левом верхнем углу показывает время блока, скорость времени и кто управляет. Если компьютер не успевает за заданной скоростью, впереди выводится достигнутая.</p>
+<p>Ниже — текущая задача. Неудача, например АЗ-5 в неподходящий момент, записывается там красным.</p>
+<p><strong>Подсказка — лучший источник сведений.</strong> Наведите курсор на любой прибор: она даст название, значение, шкалу, а для вспомогательного ключа — что он делает с блоком.</p><nav class="near" aria-label="Соседние страницы"><a href="launching.html"><span>Предыдущая страница</span>Запуск, настройки, сохранения</a><a href="scenarios.html"><span>Следующая страница</span>Шесть сценариев</a></nav></article></main></div><dialog id="big"><button>Закрыть</button><img alt=""></dialog>
+<footer><p>Независимый неофициальный проект, не связанный с эксплуатирующими организациями, производителями и ведомствами. Не тренажёр и не справочник по безопасности.</p><p>Карта зоны: <a href="https://commons.wikimedia.org/wiki/File:RBMK_Reaktor_ChNPP-4.svg">RBMK Reaktor ChNPP-4</a>, Wikimedia Commons, общественное достояние. События 26 апреля 1986 года: ИНСАГ-7, МАГАТЭ.</p></footer>
+<script>window.T={"none": "Ничего не найдено. Попробуйте слово короче или надпись с таблички.", "untick": "Снять все отметки", "table": "Значения таблицей", "time": "Время", "sep": ": ", "units": {"% du nominal": "% номинала", "barres": "стержней", "% de réactivité absorbée": "% поглощённой реактивности", "tr/min": "об/мин", "kgf/cm²": "кгс/см²", "MPa": "МПа", "MW": "МВт", "h": "ч", "s": "с", "m³/h": "м³/ч"}, "names": {"Température du circuit": "Температура контура", "Pression des séparateurs": "Давление в сепараторах", "Puissance du réacteur": "Мощность реактора", "Puissance électrique": "Электрическая мощность", "Ouverture de la БРУ-К": "Открытие БРУ-К", "Marge ОЗР": "ОЗР", "Après un arrêt depuis 100 %": "После останова со 100 %", "Après une baisse de 100 à 50 %": "После снижения со 100 до 50 %"}, "press": "{mpa} МПа, вода {t} °C, стрелка 5П на {n}", "point": "Наведите курсор на стержень, чтобы узнать его положение.", "cell": "Ячейка {x}-{y}, {role}{pos}", "into": ", погружён на {m} м", "out": ", полностью извлечён", "role": {"green": "стержень РР, ЛАР или АЗ", "red": "стержень автоматического регулятора", "yellow": "укороченный стержень, вводится снизу", "blue": "датчик потока"}, "again": "Вернуться к 01:22:30", "events": ["Около 200 МВт тепловых. Четыре ГЦН на выбеге вместе с ТГ-8.", "Нажата АЗ-5. Стержни АЗ и РР пошли вниз.", "Аварийные сигналы: период меньше 20 с, мощность выше 530 МВт.", "ГЦН выбега отключаются.", "Резкое падение расхода. Скачок давления и уровня в БС.", "Сигнал: повышение давления в реакторном пространстве. Муфты сервоприводов обесточены.", "Стержни остановились на 2,5–3 м из 7 м хода. Конец записи."]};</script>
+<script src="../../static/data.js"></script>
+<script src="../../static/search-ru.js"></script>
+<script src="../../static/charts.js"></script>
+<script src="../../static/wiki.js"></script>
+</body>
+</html>

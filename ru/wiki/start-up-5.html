@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>5. Первая турбина в сети, Вики ОЗР</title>
+<meta name="claude:search" content="Подняться до 12 %, развернуть ТГ-8, включить его в сеть и доверить ему давление. Самая живая часть пуска.">
+<meta name="description" content="Подняться до 12 %, развернуть ТГ-8, включить его в сеть и доверить ему давление. Самая живая часть пуска.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="5. Первая турбина в сети, Вики ОЗР">
+<meta property="og:description" content="Подняться до 12 %, развернуть ТГ-8, включить его в сеть и доверить ему давление. Самая живая часть пуска.">
+<link rel="alternate" hreflang="en" href="https://ozr-sim.github.io/ozr.github.io/wiki/start-up-5.html">
+<link rel="alternate" hreflang="fr" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/start-up-5.html">
+<link rel="alternate" hreflang="ru" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/start-up-5.html">
+<link rel="canonical" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/start-up-5.html">
+<meta property="og:image" content="https://ozr-sim.github.io/ozr.github.io/static/img/share.jpg">
+<link rel="icon" href="../../static/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../static/wiki.css">
+<link rel="stylesheet" href="../../static/site.css">
+</head>
+<body class="wiki">
+<a class="skip" href="#main">К содержимому</a>
+<header>
+<a class="sign" href="../index.html"><b>ОЗР</b></a>
+<button id="menu" aria-expanded="false" aria-controls="side">Содержание</button><div class="find"><input id="find" type="search" placeholder="Поиск: ДРК, АЗ-5, период…" aria-label="Поиск по вики" autocomplete="off"><div id="hits" hidden></div></div>
+<nav class="top" aria-label="Основное меню"><a href="../index.html">Игра</a><a href="../wiki/index.html" aria-current="page">Вики</a></nav>
+<nav class="langs" aria-label="Язык"><a href="../../wiki/start-up-5.html" lang="en" hreflang="en" title="English">EN</a><a href="../../fr/wiki/start-up-5.html" lang="fr" hreflang="fr" title="Français">FR</a><a href="../../ru/wiki/start-up-5.html" lang="ru" hreflang="ru" title="Русский" aria-current="true">RU</a></nav>
+</header>
+<div class="room"><nav id="side" aria-label="Содержание"><h2>С чего начать</h2><ul><li><a href="index.html">Главная</a></li><li><a href="simulator.html">Симулятор</a></li><li><a href="launching.html">Запуск игры</a></li><li><a href="controls.html">Управление и экран</a></li><li><a href="scenarios.html">Сценарии</a></li><li><a href="crew.html">Смена и сеть</a></li><li><a href="time.html">Время</a></li></ul><h2>Как работает блок</h2><ul><li><a href="plant.html">Общий обзор</a></li><li><a href="reactor.html">Реактор</a></li><li><a href="rods.html">Стержни</a></li><li><a href="ozr.html">ОЗР</a></li><li><a href="xenon.html">Ксенон</a></li><li><a href="regulators.html">Регуляторы</a></li><li><a href="protections.html">Защиты</a></li><li><a href="circuit.html">Главный контур</a></li><li><a href="steam.html">Пар и питательная вода</a></li><li><a href="turbines.html">Турбины</a></li><li><a href="electricity.html">Электрика</a></li><li><a href="auxiliaries.html">Вспомогательные системы</a></li><li><a href="skala.html">СКАЛА</a></li><li><a href="alarms.html">Сигнализация</a></li></ul><h2>Помещение</h2><ul><li><a href="room.html">Обзор помещения</a></li><li><a href="desk-a.html">Пульт А</a></li><li><a href="desk-p.html">Пульт П</a></li><li><a href="desk-t.html">Пульт Т</a></li><li><a href="panels.html">Настенные панели</a></li></ul><h2>Управление блоком</h2><ul><li><a href="start-up.html">Пуск: общий план</a></li><li><a href="start-up-1.html">1. Подать напряжение</a></li><li><a href="start-up-2.html">2. Вода и насосы</a></li><li><a href="start-up-3.html">3. Критическое состояние</a></li><li><a href="start-up-4.html">4. Ядерный разогрев</a></li><li><a href="start-up-5.html" aria-current="page">5. Первая турбина</a></li><li><a href="start-up-6.html">6. До 50 %</a></li><li><a href="at-power.html">На мощности</a></li><li><a href="shutdown.html">Плановый останов</a></li><li><a href="pump-trip.html">Потеря ГЦН</a></li><li><a href="26-april-1986.html">26 апреля 1986 года</a></li><li><a href="troubleshooting.html">Если что-то пошло не так</a></li></ul><h2>Справочник</h2><ul><li><a href="needles.html">Как читать приборы</a></li><li><a href="glossary.html">Глоссарий</a></li><li><a href="assumptions.html">Допущения и ограничения</a></li></ul></nav><main id="main"><article><h1>5. Первая турбина в сети</h1><p class="lead">Подняться до 12 %, развернуть ТГ-8, включить его в сеть и доверить ему давление. Самая живая часть пуска.</p><h2 id="podnatsa-do-12">Подняться до 12 %</h2>
+<dl>
+<dt>До начала</dt>
+<dd>Шесть насосов, «БРУ-К» на давлении сепараторов, окно L открыто.</dd>
+</dl>
+<p><strong>Темп всех подъёмов:</strong> «ЗдМ» на +0,4 %, это около четырёх секунд, подождать минуту, повторить.</p>
+<ul>
+<li><label><input type="checkbox" id="k-demarrage-5-0"><span>Поднимитесь до <strong>5,3 %</strong>. На приборах АРМ стрелка тогда на 88.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-5-1"><span>3А: «АР». Его лампа загорается, лампа АРМ гаснет.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-5-2"><span>4П: «ПЭН-2».</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-5-3"><span>3П, правый край столешницы: шесть ключей «РПВ … ОТКР». Основные клапаны открываются за минуту.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-5-4"><span>Поднимитесь до <strong>8 %</strong>. «БРУ-К» на 67 кгс/см².</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-5-5"><span>Поднимитесь до <strong>12 %</strong>. «БРУ-К» на 69 кгс/см².</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-5-6"><span>Держите 12 % двадцать минут, перемещая стержни из окна L.</span></label></li>
+</ul>
+<dl>
+<dt>Проверка</dt>
+<dd>12 % на 3А, 69 кгс/см², БРУ-К открыт примерно на 15, уровень около 0.</dd>
+</dl>
+<aside class="note"><strong>Ловушка</strong><div><p><strong>Забыть «РПВ» — классическая ошибка.</strong> До 9 % всё хорошо, затем уровень падает без видимой причины: пусковые клапаны открыты полностью и больше не справляются.</p></div></aside>
+
+<p>АРМ отключается на 6 %. Если вы прошли их до включения АР: «4», затем «АР».</p>
+<p>Сохранитесь.</p>
+<h2 id="razvernut-tg-8">Развернуть ТГ-8</h2>
+<dl>
+<dt>Где</dt>
+<dd>5Т. Обороты внизу левого столбца. Вибрация и расширение внизу правого.</dd>
+</dl>
+<figure><img src="../../static/img/tg8.webp" alt="Панель 5Т, ключи ТГ-8 обведены" loading="lazy" width="1600" height="900"></figure>
+
+<ul>
+<li><label><input type="checkbox" id="k-demarrage-5-7"><span>«АБ»: лампа гаснет, защита турбины взведена, стопорные клапаны открываются.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-5-8"><span>Удерживайте «ОБОР.» до <strong>500 об/мин</strong> (подсказка). Прибор останавливается на 14.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-5-9"><span>Перейдите на ×10. Ждите, пока расширение покажет <strong>90</strong>, минут пятнадцать.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-5-10"><span>«ОБОР.» до <strong>3001 об/мин</strong>. Около 3000 ключ становится точным: подводите плавно.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-5-11"><span>Десять минут разворот идёт сам, ничего не трогайте. Вибрация проходит через 6–7 на 950 и 2400 об/мин, затем спадает.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-5-12"><span>На 83 по прибору вернитесь к ×1 и дайте три минуты на стабилизацию.</span></label></li>
+</ul>
+<dl>
+<dt>Проверка</dt>
+<dd>Обороты неподвижны на 83, вибрация 2, давление 69.</dd>
+</dl>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Что видно</th>
+<th>Причина и что делать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Обороты не растут</td>
+<td>«АБ» всё ещё повёрнут</td>
+</tr>
+<tr>
+<td>Разворот остановился на полпути</td>
+<td>Не хватает пара. Ждите возвращения давления к 69</td>
+</tr>
+<tr>
+<td>Отключение при развороте, вибрация больше 11</td>
+<td>Ротор слишком холодный. «АБ», 500 об/мин, ждать 90</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="vklyuchit-tg-8-v-set">Включить ТГ-8 в сеть</h2>
+<dl>
+<dt>До начала</dt>
+<dd>ТГ-8 устойчиво на 3001 об/мин. <strong>Время ×1.</strong></dd>
+<dt>Где</dt>
+<dd>Электрический щит, напротив средней панели: слева выключатель «ВТГ-8», справа синхроноскоп и возбуждение Г-8.</dd>
+</dl>
+<figure><img src="../../static/img/sync.webp" alt="Электрический щит, органы синхронизации обведены" loading="lazy" width="1600" height="900"></figure>
+
+<ul>
+<li><label><input type="checkbox" id="k-demarrage-5-13"><span>Ключ возбуждения «ГП» генератора Г-8. Напряжение поднимается до 100.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-5-14"><span>Смотрите на синхроноскоп. Стрелка делает примерно оборот в минуту.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-5-15"><span>Наведите курсор на «ВТГ-8». Щёлкните, когда стрелка <strong>подходит</strong> к вертикали. У вас три секунды.</span></label></li>
+</ul>
+<dl>
+<dt>Проверка</dt>
+<dd>Красная лампа, стрелка неподвижна. Шестая задача отмечена.</dd>
+</dl>
+<p>Отказ ничем не вредит: ждите следующего оборота. Если стрелка делает оборот за несколько секунд, обороты неверны, вернитесь к 3001 об/мин на 5Т.</p>
+<p>Совершенно неподвижная стрелка до включения — тоже плохой признак: у вас ровно 3000, и нужная фаза никогда не наступит. Добавьте 1 об/мин.</p>
+<h2 id="nagruzit-tg-8">Нагрузить ТГ-8</h2>
+<ul>
+<li><label><input type="checkbox" id="k-demarrage-5-16"><span>5Т: «НАГР.» до <strong>150 МВт</strong> (подсказка). Оставайтесь на ×1.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-5-17"><span>1П: смотрите, как закрывается БРУ-К, минут восемь. Турбина забирает его пар.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-5-18"><span>Как только он покажет 0: 5Т, «РД».</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-5-19"><span>1П: уставку «БРУ-К» на <strong>71 кгс/см²</strong>.</span></label></li>
+</ul>
+<dl>
+<dt>Проверка</dt>
+<dd>Лампа «РД» горит, подсказка 69 кгс/см², ТГ-8 около 80 МВт и растёт, давление 69.</dd>
+</dl>
+<aside class="note"><strong>Ловушка</strong><div><p>Между «НАГР.» и «РД» ни на что не отвлекайтесь. На одном «НАГР.» турбина требует 150 МВт, а реактор даёт меньше: за двадцать минут давление провалится. «РД», включённый слишком поздно, будет держать уже низкое давление. Выход: щёлкните «РД», чтобы отключить, снизьте «НАГР.» на 30 МВт, дождитесь 69, снова включите «РД».</p></div></aside>
+
+<p>Сохранитесь. Отсюда турбина следует за реактором сама.</p><nav class="near" aria-label="Соседние страницы"><a href="start-up-4.html"><span>Предыдущая страница</span>4. Ядерный разогрев</a><a href="start-up-6.html"><span>Следующая страница</span>6. До 50 %</a></nav></article></main></div><dialog id="big"><button>Закрыть</button><img alt=""></dialog>
+<footer><p>Независимый неофициальный проект, не связанный с эксплуатирующими организациями, производителями и ведомствами. Не тренажёр и не справочник по безопасности.</p><p>Карта зоны: <a href="https://commons.wikimedia.org/wiki/File:RBMK_Reaktor_ChNPP-4.svg">RBMK Reaktor ChNPP-4</a>, Wikimedia Commons, общественное достояние. События 26 апреля 1986 года: ИНСАГ-7, МАГАТЭ.</p></footer>
+<script>window.T={"none": "Ничего не найдено. Попробуйте слово короче или надпись с таблички.", "untick": "Снять все отметки", "table": "Значения таблицей", "time": "Время", "sep": ": ", "units": {"% du nominal": "% номинала", "barres": "стержней", "% de réactivité absorbée": "% поглощённой реактивности", "tr/min": "об/мин", "kgf/cm²": "кгс/см²", "MPa": "МПа", "MW": "МВт", "h": "ч", "s": "с", "m³/h": "м³/ч"}, "names": {"Température du circuit": "Температура контура", "Pression des séparateurs": "Давление в сепараторах", "Puissance du réacteur": "Мощность реактора", "Puissance électrique": "Электрическая мощность", "Ouverture de la БРУ-К": "Открытие БРУ-К", "Marge ОЗР": "ОЗР", "Après un arrêt depuis 100 %": "После останова со 100 %", "Après une baisse de 100 à 50 %": "После снижения со 100 до 50 %"}, "press": "{mpa} МПа, вода {t} °C, стрелка 5П на {n}", "point": "Наведите курсор на стержень, чтобы узнать его положение.", "cell": "Ячейка {x}-{y}, {role}{pos}", "into": ", погружён на {m} м", "out": ", полностью извлечён", "role": {"green": "стержень РР, ЛАР или АЗ", "red": "стержень автоматического регулятора", "yellow": "укороченный стержень, вводится снизу", "blue": "датчик потока"}, "again": "Вернуться к 01:22:30", "events": ["Около 200 МВт тепловых. Четыре ГЦН на выбеге вместе с ТГ-8.", "Нажата АЗ-5. Стержни АЗ и РР пошли вниз.", "Аварийные сигналы: период меньше 20 с, мощность выше 530 МВт.", "ГЦН выбега отключаются.", "Резкое падение расхода. Скачок давления и уровня в БС.", "Сигнал: повышение давления в реакторном пространстве. Муфты сервоприводов обесточены.", "Стержни остановились на 2,5–3 м из 7 м хода. Конец записи."]};</script>
+<script src="../../static/data.js"></script>
+<script src="../../static/search-ru.js"></script>
+<script src="../../static/charts.js"></script>
+<script src="../../static/wiki.js"></script>
+</body>
+</html>

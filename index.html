@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ОЗР, an RBMK-1000 control room simulator</title>
+<meta name="claude:search" content="A first-person 3D simulator of the control room of an RBMK-1000 nuclear unit, on a plant that is computed. Soon available as open source.">
+<meta name="description" content="A first-person 3D simulator of the control room of an RBMK-1000 nuclear unit, on a plant that is computed. Soon available as open source.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="ОЗР, an RBMK-1000 control room simulator">
+<meta property="og:description" content="A first-person 3D simulator of the control room of an RBMK-1000 nuclear unit, on a plant that is computed. Soon available as open source.">
+<link rel="alternate" hreflang="en" href="https://ozr-sim.github.io/ozr.github.io/index.html">
+<link rel="alternate" hreflang="fr" href="https://ozr-sim.github.io/ozr.github.io/fr/index.html">
+<link rel="alternate" hreflang="ru" href="https://ozr-sim.github.io/ozr.github.io/ru/index.html">
+<link rel="canonical" href="https://ozr-sim.github.io/ozr.github.io/index.html">
+<meta property="og:image" content="https://ozr-sim.github.io/ozr.github.io/static/img/share.jpg">
+<link rel="icon" href="static/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="static/wiki.css">
+<link rel="stylesheet" href="static/site.css">
+</head>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="sign" href="index.html"><b>ОЗР</b></a>
+
+<nav class="top" aria-label="Main"><a href="index.html" aria-current="page">The game</a><a href="wiki/index.html">Wiki</a></nav>
+<nav class="langs" aria-label="Language"><a href="index.html" lang="en" hreflang="en" title="English" aria-current="true">EN</a><a href="fr/index.html" lang="fr" hreflang="fr" title="Français">FR</a><a href="ru/index.html" lang="ru" hreflang="ru" title="Русский">RU</a></nav>
+</header>
+<main id="main">
+<section class="hero">
+<img src="static/img/hero.webp" width="1600" height="760" alt="Two crew members in white at the desks of the control room, under lit green mimic diagrams">
+<div class="in"><div><h1>Run a nuclear unit from its control room</h1><p class="lead">ОЗР puts you at the desks of an RBMK-1000, in first person. Every key acts on a plant that is computed ten times a second, from a cold, dead unit to 1,000 megawatts on the grid.</p></div>
+<div class="soon"><h2>Soon available as open source</h2><p>The game, its simulation core and this wiki will be released together. The wiki can already be read.</p><a class="key" href="wiki/index.html">Read the wiki</a></div></div>
+</section>
+<section class="in play"><div class="say"><h2>Six shifts to choose from</h2><p>Nothing is shortened. A cold start-up takes forty hours of plant time, and you may speed all of it up at once, up to a thousand times.</p></div>
+<table><thead><tr><th>Scenario</th><th>Reactor</th><th>At the controls</th></tr></thead><tbody><tr><td><a href="wiki/scenarios.html">Power operation</a><span>The unit runs at full power. Learn the desks, try anything.</span></td><td>3,200 MW</td><td>the crew</td></tr><tr><td><a href="wiki/start-up.html">Cold start-up</a><span>Energise the plant, start the pumps, go critical, roll the turbines.</span></td><td>0</td><td>you</td></tr><tr><td><a href="wiki/crew.html">Cold start-up with the crew</a><span>The same start-up, played in front of you. Take over whenever you like.</span></td><td>0</td><td>the crew</td></tr><tr><td><a href="wiki/shutdown.html">Planned shutdown</a><span>Come down before xenon eats your margin, then cool for a day.</span></td><td>3,200 MW</td><td>you</td></tr><tr><td><a href="wiki/pump-trip.html">Main circulation pump trip</a><span>One pump of six stops at full power. Keep the unit alive.</span></td><td>3,200 MW</td><td>the crew</td></tr><tr><td><a href="wiki/26-april-1986.html">26 April 1986, 01:23</a><span>The turbine test, with almost no rods left in the core.</span></td><td>200 MW</td><td>you</td></tr></tbody></table></section>
+<section class="photo"><img src="static/img/supervisor.webp" width="1600" height="800" loading="lazy" alt="The shift supervisor at his table, facing the reactor desk and the core cartograms">
+<div class="in"><div class="say"><h2>A room rebuilt from photographs</h2><p>The reference is Chernobyl unit 3 in 1984. The plates are in Russian, as they were, and pointing at a control tells you what it does. Up to four of you can share the desks over a local network, and simulated crew members hold the empty posts.</p></div><div class="desks"><a href="wiki/desk-a.html"><img src="static/img/d4A.webp" width="1600" height="900" loading="lazy" alt=""><b>Desk А, the reactor</b><span>211 rods, three regulators, the АЗ-5 button and the SKALA computer.</span></a><a href="wiki/desk-p.html"><img src="static/img/d2P.webp" width="1600" height="900" loading="lazy" alt=""><b>Desk П, the circuit</b><span>Eight main pumps, the drum separators, feedwater and steam.</span></a><a href="wiki/desk-t.html"><img src="static/img/d5T.webp" width="1600" height="900" loading="lazy" alt=""><b>Desk Т, the turbines</b><span>Two 500 MW sets to warm, run up and synchronise by hand.</span></a></div></div></section>
+<section class="core"><div class="in"><div class="say"><h2>The last seconds of the record</h2><p>The core of unit 4, seen from above, with every rod where the computer recorded it at 01:22:30 on 26 April 1986. Press АЗ-5 to replay what the recorder noted, in real time.</p>
+<div class="scram"><button id="az5" type="button">АЗ-5</button><p id="clock">01:22:30</p></div>
+<ol id="log" aria-live="polite"></ol><p><a href="wiki/26-april-1986.html">What happened that night, and what the game makes of it</a></p></div>
+<div><canvas id="core" role="img" aria-label="Core map of unit 4: 1661 fuel channels and 211 control rods, with rod insertion at 01:22:30 on 26 April 1986"></canvas><p id="tip">&nbsp;</p>
+<ul class="legend"><li><i class="green"></i>manual, local and shutdown rods</li><li><i class="red"></i>automatic regulators</li><li><i class="yellow"></i>short rods, from below</li><li><i class="blue"></i>flux detectors</li></ul></div></div></section>
+<section class="in calc"><div class="say"><h2>The needles read a computed plant</h2><p>Neutrons in 3,360 cells, 211 rods one by one, water, steam, turbines, the whole electrical network. At full power, with the crew at the controls, this is how close it comes.</p><p><a href="wiki/assumptions.html">What is assumed, and what it cannot do</a></p></div>
+<table><thead><tr><th>Quantity</th><th>Real plant</th><th>Simulator</th></tr></thead><tbody><tr><td>Steam produced</td><td>5,600 t/h</td><td>5,585 t/h</td></tr><tr><td>Flow through the core</td><td>37,500 t/h</td><td>37,040 t/h</td></tr><tr><td>Steam quality at the outlet</td><td>14.5 %</td><td>14.9 %</td></tr><tr><td>Water at the core inlet</td><td>270 °C</td><td>267 °C</td></tr><tr><td>Separator pressure</td><td>6.77 MPa</td><td>6.77 MPa</td></tr><tr><td>Electrical power</td><td>1,000 MW</td><td>999 MW</td></tr></tbody></table></section>
+<section class="in curve"><div class="say"><h2>Forty hours, from cold to half power</h2><p>A start-up played by the simulated crew. Move over the curves to read the values.</p><p><a href="wiki/start-up.html">Do it yourself, step by step</a></p></div>
+<div class="chart" data-chart="demarrage"></div></section>
+</main>
+
+<footer><p>Independent and unofficial, with no link to any operator, vendor or agency. Neither a training tool nor a safety reference.</p><p>Core map: <a href="https://commons.wikimedia.org/wiki/File:RBMK_Reaktor_ChNPP-4.svg">RBMK Reaktor ChNPP-4</a>, Wikimedia Commons, public domain. Events of 26 April 1986: INSAG-7, IAEA.</p></footer>
+<script>window.T={"none": "Nothing found. Try a shorter word, or the Russian name on the plate.", "untick": "Untick the whole page", "table": "Values as a table", "time": "Time", "sep": ": ", "units": {"% du nominal": "% of rated", "barres": "rods", "% de réactivité absorbée": "% of reactivity absorbed", "tr/min": "rpm"}, "names": {"Température du circuit": "Circuit temperature", "Pression des séparateurs": "Separator pressure", "Puissance du réacteur": "Reactor power", "Puissance électrique": "Electrical power", "Ouverture de la БРУ-К": "Opening of the БРУ-К", "Marge ОЗР": "ОЗР margin", "Après un arrêt depuis 100 %": "After a shutdown from 100 %", "Après une baisse de 100 à 50 %": "After a reduction from 100 to 50 %"}, "press": "{mpa} MPa, water at {t} °C, needle of 5П at {n}", "point": "Point at a rod to read its position.", "cell": "Cell {x}-{y}, {role}{pos}", "into": ", {m} m into the core", "out": ", fully withdrawn", "role": {"green": "manual, local or shutdown rod", "red": "automatic regulator rod", "yellow": "short rod, enters from below", "blue": "flux detector"}, "again": "Return to 01:22:30", "events": ["About 200 MW thermal. Four main pumps are running down with turbine 8.", "АЗ-5 pressed. Shutdown and manual rods start down.", "Emergency signals: period under 20 s, power above 530 MW.", "The run-down pumps disconnect.", "Coolant flow falls sharply. Drum pressure and level jump.", "Signal: pressure rise in the reactor space. Rod drives lose power.", "Rods stopped 2.5 to 3 m into their 7 m travel. End of record."]};</script>
+<script src="static/data.js"></script>
+<script src="static/core.js"></script>
+<script src="static/charts.js"></script>
+<script src="static/home.js"></script>
+</body>
+</html>

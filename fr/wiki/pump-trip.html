@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Perte d&#x27;une pompe principale, Wiki ОЗР</title>
+<meta name="claude:search" content="Une ГЦН s&#x27;arrête à pleine puissance. La protection fait le plus gros, le plus dur vient ensuite.">
+<meta name="description" content="Une ГЦН s&#x27;arrête à pleine puissance. La protection fait le plus gros, le plus dur vient ensuite.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Perte d&#x27;une pompe principale, Wiki ОЗР">
+<meta property="og:description" content="Une ГЦН s&#x27;arrête à pleine puissance. La protection fait le plus gros, le plus dur vient ensuite.">
+<link rel="alternate" hreflang="en" href="https://ozr-sim.github.io/ozr.github.io/wiki/pump-trip.html">
+<link rel="alternate" hreflang="fr" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/pump-trip.html">
+<link rel="alternate" hreflang="ru" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/pump-trip.html">
+<link rel="canonical" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/pump-trip.html">
+<meta property="og:image" content="https://ozr-sim.github.io/ozr.github.io/static/img/share.jpg">
+<link rel="icon" href="../../static/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../static/wiki.css">
+<link rel="stylesheet" href="../../static/site.css">
+</head>
+<body class="wiki">
+<a class="skip" href="#main">Aller au contenu</a>
+<header>
+<a class="sign" href="../index.html"><b>ОЗР</b></a>
+<button id="menu" aria-expanded="false" aria-controls="side">Sommaire</button><div class="find"><input id="find" type="search" placeholder="Chercher : ДРК, АЗ-5, période…" aria-label="Chercher dans le wiki" autocomplete="off"><div id="hits" hidden></div></div>
+<nav class="top" aria-label="Principale"><a href="../index.html">Le jeu</a><a href="../wiki/index.html" aria-current="page">Wiki</a></nav>
+<nav class="langs" aria-label="Langue"><a href="../../wiki/pump-trip.html" lang="en" hreflang="en" title="English">EN</a><a href="../../fr/wiki/pump-trip.html" lang="fr" hreflang="fr" title="Français" aria-current="true">FR</a><a href="../../ru/wiki/pump-trip.html" lang="ru" hreflang="ru" title="Русский">RU</a></nav>
+</header>
+<div class="room"><nav id="side" aria-label="Sommaire"><h2>Commencer</h2><ul><li><a href="index.html">Accueil</a></li><li><a href="simulator.html">Le simulateur</a></li><li><a href="launching.html">Lancer le jeu</a></li><li><a href="controls.html">Commandes et écran</a></li><li><a href="scenarios.html">Scénarios</a></li><li><a href="crew.html">L'équipe et le réseau</a></li><li><a href="time.html">Le temps</a></li></ul><h2>Comment marche la centrale</h2><ul><li><a href="plant.html">Vue d'ensemble</a></li><li><a href="reactor.html">Le réacteur</a></li><li><a href="rods.html">Les barres</a></li><li><a href="ozr.html">ОЗР, la marge</a></li><li><a href="xenon.html">Le xénon</a></li><li><a href="regulators.html">Les régulateurs</a></li><li><a href="protections.html">Les protections</a></li><li><a href="circuit.html">Le circuit principal</a></li><li><a href="steam.html">Vapeur et eau alimentaire</a></li><li><a href="turbines.html">Les turbines</a></li><li><a href="electricity.html">L'électricité</a></li><li><a href="auxiliaries.html">Les auxiliaires</a></li><li><a href="skala.html">SKALA</a></li><li><a href="alarms.html">Les alarmes</a></li></ul><h2>La salle</h2><ul><li><a href="room.html">Tour de la salle</a></li><li><a href="desk-a.html">Pupitre А</a></li><li><a href="desk-p.html">Pupitre П</a></li><li><a href="desk-t.html">Pupitre Т</a></li><li><a href="panels.html">Panneaux muraux</a></li></ul><h2>Conduire</h2><ul><li><a href="start-up.html">Démarrage : plan d'ensemble</a></li><li><a href="start-up-1.html">1. Remettre sous tension</a></li><li><a href="start-up-2.html">2. L'eau et les pompes</a></li><li><a href="start-up-3.html">3. La divergence</a></li><li><a href="start-up-4.html">4. La chauffe nucléaire</a></li><li><a href="start-up-5.html">5. Le premier groupe</a></li><li><a href="start-up-6.html">6. Jusqu'à 50 %</a></li><li><a href="at-power.html">En puissance</a></li><li><a href="shutdown.html">L'arrêt programmé</a></li><li><a href="pump-trip.html" aria-current="page">Perte d'une pompe principale</a></li><li><a href="26-april-1986.html">26 avril 1986</a></li><li><a href="troubleshooting.html">Quand ça ne va pas</a></li></ul><h2>Référence</h2><ul><li><a href="needles.html">Lire les aiguilles</a></li><li><a href="glossary.html">Glossaire et alphabet</a></li><li><a href="assumptions.html">Hypothèses et limites</a></li></ul></nav><main id="main"><article><h1>Perte d'une pompe principale</h1><p class="lead">Une ГЦН s'arrête à pleine puissance. La protection fait le plus gros, le plus dur vient ensuite.</p><h2 id="les-deux-premieres-minutes">Les deux premières minutes</h2>
+<div class="chart" data-chart="mcp1"></div>
+
+<p>La ГЦН-13, clé «ГЦН-3» au 2П, s'arrête. Il ne reste que deux pompes dans la première boucle : l'АЗ-1 part et ramène la consigne à 60 % en vingt secondes. La pression descend à 6,64 MPa puis revient.</p>
+<p><strong>Ne faites rien pendant une minute.</strong> Le système sait le faire. Vérifiez :</p>
+<ul>
+<li><label><input type="checkbox" id="k-panne-gcn-0"><span>Le régulateur est resté en service (3А ou 5А).</span></label></li>
+<li><label><input type="checkbox" id="k-panne-gcn-1"><span>La pression revient vers 69 kgf/cm², la БРУ-К est fermée.</span></label></li>
+<li><label><input type="checkbox" id="k-panne-gcn-2"><span>Le niveau reste vers 0.</span></label></li>
+<li><label><input type="checkbox" id="k-panne-gcn-3"><span>Acquittez : K.</span></label></li>
+</ul>
+<p>Premier objectif : cinq minutes sans АЗ-5.</p>
+<h2 id="redemarrer-la-pompe">Redémarrer la pompe</h2>
+<ul>
+<li><label><input type="checkbox" id="k-panne-gcn-4"><span>1А : appelez 513, fermez la ДРК à 30, relâchez.</span></label></li>
+<li><label><input type="checkbox" id="k-panne-gcn-5"><span>2П : «ГЦН-3».</span></label></li>
+<li><label><input type="checkbox" id="k-panne-gcn-6"><span>1А : rouvrez 513 peu à peu.</span></label></li>
+<li><label><input type="checkbox" id="k-panne-gcn-7"><span>5А : «ОТМЕНА ПК». Le régime ПК est resté verrouillé depuis la réduction.</span></label></li>
+</ul>
+<aside class="note"><strong>Vérifié</strong><div><p>La simulation accepte aussi un redémarrage ДРК grande ouverte, sans déclenchement. À 30 % la marge ОЗР perd une barre au passage, contre une et demie grande ouverte.</p></div></aside>
+
+<h2 id="revenir-a-95">Revenir à 95 %</h2>
+<p>C'est là que le scénario devient difficile. La baisse de 40 % a lancé le <a href="xenon.html#le-creux-apres-une-baisse">creux xénon</a> : la marge ОЗР, de 32 barres avant la panne, tombe vers 15 en dix minutes si personne ne manœuvre.</p>
+<ul>
+<li><label><input type="checkbox" id="k-panne-gcn-8"><span>Suivez la fenêtre L sans attendre, dès la première minute.</span></label></li>
+<li><label><input type="checkbox" id="k-panne-gcn-9"><span>Commandez une feuille ПРИЗМА, ou appelez l'ОЗР sur l'afficheur, toutes les dix minutes.</span></label></li>
+<li><label><input type="checkbox" id="k-panne-gcn-10"><span>Ne remontez «ЗдМ» que lorsque la fenêtre L n'a plus de barre à donner.</span></label></li>
+</ul>
+<aside class="note"><strong>Vérifié</strong><div><p>Dans la simulation, l'équipe laissée aux commandes ramène l'ОЗР à 23 barres en une demi-heure, mais <strong>reste à 60 % pendant au moins deux heures</strong> : elle attend que le champ soit plat avant de monter. Confier la tranche à J ne suffit donc pas à atteindre vite le troisième objectif.</p></div></aside><nav class="near" aria-label="Pages voisines"><a href="shutdown.html"><span>Page précédente</span>L'arrêt programmé</a><a href="26-april-1986.html"><span>Page suivante</span>La nuit du 26 avril 1986</a></nav></article></main></div><dialog id="big"><button>Fermer</button><img alt=""></dialog>
+<footer><p>Projet indépendant et non officiel, sans lien avec un exploitant, un constructeur ou un organisme. Ni outil de formation, ni référence de sûreté.</p><p>Carte du cœur : <a href="https://commons.wikimedia.org/wiki/File:RBMK_Reaktor_ChNPP-4.svg">RBMK Reaktor ChNPP-4</a>, Wikimedia Commons, domaine public. Événements du 26 avril 1986 : INSAG-7, AIEA.</p></footer>
+<script>window.T={"none": "Rien trouvé. Essayez un mot plus court, ou le nom russe de la plaque.", "untick": "Décocher toute la page", "table": "Valeurs en tableau", "time": "Temps", "sep": " : ", "units": {}, "names": {}, "press": "{mpa} MPa, eau à {t} °C, aiguille du 5П à {n}", "point": "Pointez une barre pour lire sa position.", "cell": "Cellule {x}-{y}, {role}{pos}", "into": ", insérée de {m} m", "out": ", entièrement sortie", "role": {"green": "barre manuelle, locale ou d'arrêt", "red": "barre de régulateur automatique", "yellow": "barre courte, entre par le bas", "blue": "détecteur de flux"}, "again": "Revenir à 01:22:30", "events": ["Environ 200 MW thermiques. Quatre pompes principales ralentissent avec la turbine 8.", "АЗ-5 pressé. Les barres d'arrêt et les barres manuelles descendent.", "Signaux d'urgence : période sous 20 s, puissance au-dessus de 530 MW.", "Les pompes en ralentissement sont déconnectées.", "Le débit chute brutalement. Pression et niveau des ballons bondissent.", "Signal : hausse de pression dans l'espace réacteur. Les mécanismes des barres perdent leur alimentation.", "Barres arrêtées à 2,5 ou 3 m sur leurs 7 m de course. Fin de l'enregistrement."]};</script>
+<script src="../../static/data.js"></script>
+<script src="../../static/search-fr.js"></script>
+<script src="../../static/charts.js"></script>
+<script src="../../static/wiki.js"></script>
+</body>
+</html>

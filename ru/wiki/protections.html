@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Защиты, Вики ОЗР</title>
+<meta name="claude:search" content="Что останавливает реактор, что его замедляет и почему в снятии защиты могут отказать без объяснений.">
+<meta name="description" content="Что останавливает реактор, что его замедляет и почему в снятии защиты могут отказать без объяснений.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Защиты, Вики ОЗР">
+<meta property="og:description" content="Что останавливает реактор, что его замедляет и почему в снятии защиты могут отказать без объяснений.">
+<link rel="alternate" hreflang="en" href="https://ozr-sim.github.io/ozr.github.io/wiki/protections.html">
+<link rel="alternate" hreflang="fr" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/protections.html">
+<link rel="alternate" hreflang="ru" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/protections.html">
+<link rel="canonical" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/protections.html">
+<meta property="og:image" content="https://ozr-sim.github.io/ozr.github.io/static/img/share.jpg">
+<link rel="icon" href="../../static/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../static/wiki.css">
+<link rel="stylesheet" href="../../static/site.css">
+</head>
+<body class="wiki">
+<a class="skip" href="#main">К содержимому</a>
+<header>
+<a class="sign" href="../index.html"><b>ОЗР</b></a>
+<button id="menu" aria-expanded="false" aria-controls="side">Содержание</button><div class="find"><input id="find" type="search" placeholder="Поиск: ДРК, АЗ-5, период…" aria-label="Поиск по вики" autocomplete="off"><div id="hits" hidden></div></div>
+<nav class="top" aria-label="Основное меню"><a href="../index.html">Игра</a><a href="../wiki/index.html" aria-current="page">Вики</a></nav>
+<nav class="langs" aria-label="Язык"><a href="../../wiki/protections.html" lang="en" hreflang="en" title="English">EN</a><a href="../../fr/wiki/protections.html" lang="fr" hreflang="fr" title="Français">FR</a><a href="../../ru/wiki/protections.html" lang="ru" hreflang="ru" title="Русский" aria-current="true">RU</a></nav>
+</header>
+<div class="room"><nav id="side" aria-label="Содержание"><h2>С чего начать</h2><ul><li><a href="index.html">Главная</a></li><li><a href="simulator.html">Симулятор</a></li><li><a href="launching.html">Запуск игры</a></li><li><a href="controls.html">Управление и экран</a></li><li><a href="scenarios.html">Сценарии</a></li><li><a href="crew.html">Смена и сеть</a></li><li><a href="time.html">Время</a></li></ul><h2>Как работает блок</h2><ul><li><a href="plant.html">Общий обзор</a></li><li><a href="reactor.html">Реактор</a></li><li><a href="rods.html">Стержни</a></li><li><a href="ozr.html">ОЗР</a></li><li><a href="xenon.html">Ксенон</a></li><li><a href="regulators.html">Регуляторы</a></li><li><a href="protections.html" aria-current="page">Защиты</a></li><li><a href="circuit.html">Главный контур</a></li><li><a href="steam.html">Пар и питательная вода</a></li><li><a href="turbines.html">Турбины</a></li><li><a href="electricity.html">Электрика</a></li><li><a href="auxiliaries.html">Вспомогательные системы</a></li><li><a href="skala.html">СКАЛА</a></li><li><a href="alarms.html">Сигнализация</a></li></ul><h2>Помещение</h2><ul><li><a href="room.html">Обзор помещения</a></li><li><a href="desk-a.html">Пульт А</a></li><li><a href="desk-p.html">Пульт П</a></li><li><a href="desk-t.html">Пульт Т</a></li><li><a href="panels.html">Настенные панели</a></li></ul><h2>Управление блоком</h2><ul><li><a href="start-up.html">Пуск: общий план</a></li><li><a href="start-up-1.html">1. Подать напряжение</a></li><li><a href="start-up-2.html">2. Вода и насосы</a></li><li><a href="start-up-3.html">3. Критическое состояние</a></li><li><a href="start-up-4.html">4. Ядерный разогрев</a></li><li><a href="start-up-5.html">5. Первая турбина</a></li><li><a href="start-up-6.html">6. До 50 %</a></li><li><a href="at-power.html">На мощности</a></li><li><a href="shutdown.html">Плановый останов</a></li><li><a href="pump-trip.html">Потеря ГЦН</a></li><li><a href="26-april-1986.html">26 апреля 1986 года</a></li><li><a href="troubleshooting.html">Если что-то пошло не так</a></li></ul><h2>Справочник</h2><ul><li><a href="needles.html">Как читать приборы</a></li><li><a href="glossary.html">Глоссарий</a></li><li><a href="assumptions.html">Допущения и ограничения</a></li></ul></nav><main id="main"><article><h1>Защиты</h1><p class="lead">Что останавливает реактор, что его замедляет и почему в снятии защиты могут отказать без объяснений.</p><h2 id="az-5-avariinyi-ostanov">АЗ-5, аварийный останов</h2>
+<p>Все стержни идут вниз. АЗ-5 срабатывает от кнопки (4А, опломбированная коробка) или по одной из причин:</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Причина</th>
+<th>Уставка</th>
+<th>Введена</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Превышение мощности</td>
+<td>уставка + 10 % или 110 %</td>
+<td>всегда</td>
+</tr>
+<tr>
+<td>Малый период</td>
+<td>меньше 20 с</td>
+<td>ниже 6 % или при включённом регуляторе</td>
+</tr>
+<tr>
+<td>Уровень в БС очень низкий</td>
+<td>−1100 мм</td>
+<td>всегда</td>
+</tr>
+<tr>
+<td>Уровень низкий</td>
+<td>−600 мм</td>
+<td>ключ уровня в положении «малая мощность»</td>
+</tr>
+<tr>
+<td>ГЦН</td>
+<td>меньше 2 в работе в одной петле</td>
+<td>выше 6 %</td>
+</tr>
+<tr>
+<td>Потеря питательной воды</td>
+<td>меньше половины потребности в течение 8 с</td>
+<td>выше 60 %</td>
+</tr>
+<tr>
+<td>Потеря собственных нужд</td>
+<td>обесточены все четыре секции 6 кВ</td>
+<td>всегда</td>
+</tr>
+<tr>
+<td>Отключены обе турбины</td>
+<td>закрыты стопорные клапаны</td>
+<td>после 100 МВт, если не заблокирована ключом «АЗ ТГ»</td>
+</tr>
+<tr>
+<td>Снижение без регулятора</td>
+<td>АЗ-1 — АЗ-3 или УСМ без регулятора</td>
+<td>всегда</td>
+</tr>
+<tr>
+<td>Охлаждение СУЗ</td>
+<td>потеряно в течение 3 мин</td>
+<td>всегда</td>
+</tr>
+<tr>
+<td>Давление в помещениях</td>
+<td>кипение в барботёре</td>
+<td>всегда</td>
+</tr>
+</tbody>
+</table></div>
+<p>Причину называет табло, загоревшееся первым.</p>
+<h2 id="snatie-az-5">Снятие АЗ-5</h2>
+<p>Ключ «СЪЕМ БАЗ» на 4А (или «СЪЕМ АЗ» рядом) срабатывает, только если выполнены <strong>два</strong> условия:</p>
+<ol>
+<li>не осталось ни одной действующей причины;</li>
+<li>с момента срабатывания прошло не меньше сорока секунд.</li>
+</ol>
+<aside class="note"><strong>Ловушка</strong><div><p>Иначе ключ ничего не делает, и <strong>игра не говорит почему</strong>. При пуске из холодного состояния обычная причина — потеря собственных нужд: восемь автоматов <em>помещения</em> включены, а одиннадцать выключателей <em>электрической схемы</em> нет. См. <a href="start-up-1.html#podat-naprazhenie-na-sobstvennye-nuzhdy">Подать напряжение на собственные нужды</a>.</p></div></aside>
+
+<h2 id="az-1-az-2-az-3-snizit-ne-ostanavlivaa">АЗ-1, АЗ-2, АЗ-3: снизить, не останавливая</h2>
+<p>Уставка снижается на 2 % в секунду до заданного уровня. Регулятор должен быть включён.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Защита</th>
+<th>До уровня</th>
+<th>Причина</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>АЗ-1</td>
+<td>60 %</td>
+<td>меньше 3 ГЦН в петле, питательной воды меньше 75 % потребности, уровень −600 мм на мощности</td>
+</tr>
+<tr>
+<td>АЗ-2</td>
+<td>50 %</td>
+<td>отключена одна турбина</td>
+</tr>
+<tr>
+<td>АЗ-3</td>
+<td>20 %</td>
+<td>только своей кнопкой: другой причины в источниках не найдено</td>
+</tr>
+</tbody>
+</table></div>
+<p>Снижение происходит, только если уставка была выше этого уровня.</p>
+<h2 id="laz-lokalnaa-zashita">ЛАЗ, локальная защита</h2>
+<p>Выше 10 % мощности каждая зона ЛАР сравнивается со своей уставкой. При превышении на 10 % номинала два её стержня защиты по очереди входят, пока сигнал не снимется. <strong>Сами они не поднимаются</strong>: извлекать их придётся вам.</p>
+<p>«ЗАВЫШ. УСТ. ЛАЗ» на 4А поднимает этот порог до 20 %.</p>
+<h2 id="tri-klyucha-na-5p">Три ключа на 5П</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Ключ</th>
+<th>Обычное положение</th>
+<th>Когда менять</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>«УРОВЕНЬ»</td>
+<td>прямо на мощности, повёрнут на малой мощности</td>
+<td>около 60 %, и при подъёме, и при снижении</td>
+</tr>
+<tr>
+<td>«АЗ ТГ»</td>
+<td>прямо: защита действует</td>
+<td>повернуть перед отключением обеих турбин при плановом останове</td>
+</tr>
+<tr>
+<td>«ГАЗ»</td>
+<td>прямо: гелий с азотом</td>
+<td>повёрнут: только азот, графит горячее</td>
+</tr>
+</tbody>
+</table></div>
+<p>Ключ уровня сам не переключается. Оставленный в положении «мощность» на малой нагрузке, он лишает вас защиты по −600 мм. Так и было 26 апреля 1986 года.</p><nav class="near" aria-label="Соседние страницы"><a href="regulators.html"><span>Предыдущая страница</span>Регуляторы мощности</a><a href="circuit.html"><span>Следующая страница</span>Главный контур</a></nav></article></main></div><dialog id="big"><button>Закрыть</button><img alt=""></dialog>
+<footer><p>Независимый неофициальный проект, не связанный с эксплуатирующими организациями, производителями и ведомствами. Не тренажёр и не справочник по безопасности.</p><p>Карта зоны: <a href="https://commons.wikimedia.org/wiki/File:RBMK_Reaktor_ChNPP-4.svg">RBMK Reaktor ChNPP-4</a>, Wikimedia Commons, общественное достояние. События 26 апреля 1986 года: ИНСАГ-7, МАГАТЭ.</p></footer>
+<script>window.T={"none": "Ничего не найдено. Попробуйте слово короче или надпись с таблички.", "untick": "Снять все отметки", "table": "Значения таблицей", "time": "Время", "sep": ": ", "units": {"% du nominal": "% номинала", "barres": "стержней", "% de réactivité absorbée": "% поглощённой реактивности", "tr/min": "об/мин", "kgf/cm²": "кгс/см²", "MPa": "МПа", "MW": "МВт", "h": "ч", "s": "с", "m³/h": "м³/ч"}, "names": {"Température du circuit": "Температура контура", "Pression des séparateurs": "Давление в сепараторах", "Puissance du réacteur": "Мощность реактора", "Puissance électrique": "Электрическая мощность", "Ouverture de la БРУ-К": "Открытие БРУ-К", "Marge ОЗР": "ОЗР", "Après un arrêt depuis 100 %": "После останова со 100 %", "Après une baisse de 100 à 50 %": "После снижения со 100 до 50 %"}, "press": "{mpa} МПа, вода {t} °C, стрелка 5П на {n}", "point": "Наведите курсор на стержень, чтобы узнать его положение.", "cell": "Ячейка {x}-{y}, {role}{pos}", "into": ", погружён на {m} м", "out": ", полностью извлечён", "role": {"green": "стержень РР, ЛАР или АЗ", "red": "стержень автоматического регулятора", "yellow": "укороченный стержень, вводится снизу", "blue": "датчик потока"}, "again": "Вернуться к 01:22:30", "events": ["Около 200 МВт тепловых. Четыре ГЦН на выбеге вместе с ТГ-8.", "Нажата АЗ-5. Стержни АЗ и РР пошли вниз.", "Аварийные сигналы: период меньше 20 с, мощность выше 530 МВт.", "ГЦН выбега отключаются.", "Резкое падение расхода. Скачок давления и уровня в БС.", "Сигнал: повышение давления в реакторном пространстве. Муфты сервоприводов обесточены.", "Стержни остановились на 2,5–3 м из 7 м хода. Конец записи."]};</script>
+<script src="../../static/data.js"></script>
+<script src="../../static/search-ru.js"></script>
+<script src="../../static/charts.js"></script>
+<script src="../../static/wiki.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ОЗР, the reactivity margin, ОЗР wiki</title>
+<meta name="claude:search" content="How many rods the core still holds, expressed as whole manual rods. Below 15, the 1986 rule requires a shutdown.">
+<meta name="description" content="How many rods the core still holds, expressed as whole manual rods. Below 15, the 1986 rule requires a shutdown.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="ОЗР, the reactivity margin, ОЗР wiki">
+<meta property="og:description" content="How many rods the core still holds, expressed as whole manual rods. Below 15, the 1986 rule requires a shutdown.">
+<link rel="alternate" hreflang="en" href="https://ozr-sim.github.io/ozr.github.io/wiki/ozr.html">
+<link rel="alternate" hreflang="fr" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/ozr.html">
+<link rel="alternate" hreflang="ru" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/ozr.html">
+<link rel="canonical" href="https://ozr-sim.github.io/ozr.github.io/wiki/ozr.html">
+<meta property="og:image" content="https://ozr-sim.github.io/ozr.github.io/static/img/share.jpg">
+<link rel="icon" href="../static/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../static/wiki.css">
+<link rel="stylesheet" href="../static/site.css">
+</head>
+<body class="wiki">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="sign" href="../index.html"><b>ОЗР</b></a>
+<button id="menu" aria-expanded="false" aria-controls="side">Contents</button><div class="find"><input id="find" type="search" placeholder="Search: ДРК, АЗ-5, period…" aria-label="Search the wiki" autocomplete="off"><div id="hits" hidden></div></div>
+<nav class="top" aria-label="Main"><a href="../index.html">The game</a><a href="../wiki/index.html" aria-current="page">Wiki</a></nav>
+<nav class="langs" aria-label="Language"><a href="../wiki/ozr.html" lang="en" hreflang="en" title="English" aria-current="true">EN</a><a href="../fr/wiki/ozr.html" lang="fr" hreflang="fr" title="Français">FR</a><a href="../ru/wiki/ozr.html" lang="ru" hreflang="ru" title="Русский">RU</a></nav>
+</header>
+<div class="room"><nav id="side" aria-label="Contents"><h2>Getting started</h2><ul><li><a href="index.html">Home</a></li><li><a href="simulator.html">The simulator</a></li><li><a href="launching.html">Launching the game</a></li><li><a href="controls.html">Controls and screen</a></li><li><a href="scenarios.html">Scenarios</a></li><li><a href="crew.html">The crew and the network</a></li><li><a href="time.html">Time</a></li></ul><h2>How the plant works</h2><ul><li><a href="plant.html">Overview</a></li><li><a href="reactor.html">The reactor</a></li><li><a href="rods.html">The rods</a></li><li><a href="ozr.html" aria-current="page">ОЗР, the margin</a></li><li><a href="xenon.html">Xenon</a></li><li><a href="regulators.html">The regulators</a></li><li><a href="protections.html">The protections</a></li><li><a href="circuit.html">The main circuit</a></li><li><a href="steam.html">Steam and feedwater</a></li><li><a href="turbines.html">The turbines</a></li><li><a href="electricity.html">Electricity</a></li><li><a href="auxiliaries.html">The auxiliaries</a></li><li><a href="skala.html">SKALA</a></li><li><a href="alarms.html">Alarms</a></li></ul><h2>The room</h2><ul><li><a href="room.html">Tour of the room</a></li><li><a href="desk-a.html">Desk А</a></li><li><a href="desk-p.html">Desk П</a></li><li><a href="desk-t.html">Desk Т</a></li><li><a href="panels.html">Wall panels</a></li></ul><h2>Running the unit</h2><ul><li><a href="start-up.html">Start-up: the whole plan</a></li><li><a href="start-up-1.html">1. Restoring power</a></li><li><a href="start-up-2.html">2. Water and pumps</a></li><li><a href="start-up-3.html">3. Going critical</a></li><li><a href="start-up-4.html">4. Nuclear heat-up</a></li><li><a href="start-up-5.html">5. The first turbine</a></li><li><a href="start-up-6.html">6. Up to 50 %</a></li><li><a href="at-power.html">At power</a></li><li><a href="shutdown.html">Planned shutdown</a></li><li><a href="pump-trip.html">Loss of a main pump</a></li><li><a href="26-april-1986.html">26 April 1986</a></li><li><a href="troubleshooting.html">When something goes wrong</a></li></ul><h2>Reference</h2><ul><li><a href="needles.html">Reading the needles</a></li><li><a href="glossary.html">Glossary and alphabet</a></li><li><a href="assumptions.html">Assumptions and limits</a></li></ul></nav><main id="main"><article><h1>ОЗР, the reactivity margin</h1><p class="lead">How many rods the core still holds, expressed as whole manual rods. Below 15, the 1986 rule requires a shutdown.</p><h2 id="what-the-number-counts">What the number counts</h2>
+<p>A rod at mid-travel in the centre of the core weighs more than a rod at the edge, or one that has barely entered. The calculation weights each rod by the flux it sees and expresses the sum as an equivalent number of whole manual rods.</p>
+<p>At steady full power the ОЗР is about thirty rods. The simulator gives 32 at the start of the power scenario.</p>
+<h2 id="why-some-is-needed">Why some is needed</h2>
+<p><strong>To stop.</strong> Rods already partly inserted bite at once. Fully withdrawn, they first have to cross the region where their displacer adds reactivity.</p>
+<p><strong>To stabilise.</strong> The fewer the rods, the stronger the void coefficient. The same incident goes faster.</p>
+<p><strong>To compensate.</strong> The xenon that builds up after a power reduction is paid for with withdrawn rods. With no reserve, power collapses.</p>
+<h2 id="the-thresholds">The thresholds</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>ОЗР</th>
+<th>Conduct</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>26 to 32</td>
+<td>Normal running at full power</td>
+</tr>
+<tr>
+<td>16</td>
+<td>During the planned shutdown, the simulated crew presses the АЗ-5</td>
+</tr>
+<tr>
+<td>15</td>
+<td>1986 limit: shutdown is mandatory</td>
+</tr>
+<tr>
+<td>6 to 8</td>
+<td>Value reconstructed afterwards for 01:22:30 on 26 April 1986</td>
+</tr>
+</tbody>
+</table></div>
+<aside class="note"><strong>Pitfall</strong><div><p>The game has <strong>no alarm</strong> for a margin that is too low, just like the 1986 room. You have to go and look for it.</p></div></aside>
+
+<h2 id="where-to-read-it">Where to read it</h2>
+<p><strong>On the SKALA display</strong>: code А 0 X 00-00, then «ИЗМ». The answer comes from the last background calculation and may be five minutes old. See <a href="skala.html#useful-codes">SKALA</a>.</p>
+<p><strong>On a ПРИЗМА sheet</strong>: click the printer at the end of 1А and wait about seven minutes. Below 20 % power the sheet cannot be used.</p>
+<h2 id="what-makes-it-fall">What makes it fall</h2>
+<p>A fast power reduction is the typical case. After the loss of a pump, which brings the unit from 100 to 60 %, the simulation gives 32 rods at the start, 19 after one minute, then 15 after ten minutes if nobody acts. The first drop comes from the steam and the fuel cooling down, the rest from <a href="xenon.html">xenon</a>.</p><nav class="near" aria-label="Neighbouring pages"><a href="rods.html"><span>Previous page</span>The 211 rods</a><a href="xenon.html"><span>Next page</span>Xenon</a></nav></article></main></div><dialog id="big"><button>Close</button><img alt=""></dialog>
+<footer><p>Independent and unofficial, with no link to any operator, vendor or agency. Neither a training tool nor a safety reference.</p><p>Core map: <a href="https://commons.wikimedia.org/wiki/File:RBMK_Reaktor_ChNPP-4.svg">RBMK Reaktor ChNPP-4</a>, Wikimedia Commons, public domain. Events of 26 April 1986: INSAG-7, IAEA.</p></footer>
+<script>window.T={"none": "Nothing found. Try a shorter word, or the Russian name on the plate.", "untick": "Untick the whole page", "table": "Values as a table", "time": "Time", "sep": ": ", "units": {"% du nominal": "% of rated", "barres": "rods", "% de réactivité absorbée": "% of reactivity absorbed", "tr/min": "rpm"}, "names": {"Température du circuit": "Circuit temperature", "Pression des séparateurs": "Separator pressure", "Puissance du réacteur": "Reactor power", "Puissance électrique": "Electrical power", "Ouverture de la БРУ-К": "Opening of the БРУ-К", "Marge ОЗР": "ОЗР margin", "Après un arrêt depuis 100 %": "After a shutdown from 100 %", "Après une baisse de 100 à 50 %": "After a reduction from 100 to 50 %"}, "press": "{mpa} MPa, water at {t} °C, needle of 5П at {n}", "point": "Point at a rod to read its position.", "cell": "Cell {x}-{y}, {role}{pos}", "into": ", {m} m into the core", "out": ", fully withdrawn", "role": {"green": "manual, local or shutdown rod", "red": "automatic regulator rod", "yellow": "short rod, enters from below", "blue": "flux detector"}, "again": "Return to 01:22:30", "events": ["About 200 MW thermal. Four main pumps are running down with turbine 8.", "АЗ-5 pressed. Shutdown and manual rods start down.", "Emergency signals: period under 20 s, power above 530 MW.", "The run-down pumps disconnect.", "Coolant flow falls sharply. Drum pressure and level jump.", "Signal: pressure rise in the reactor space. Rod drives lose power.", "Rods stopped 2.5 to 3 m into their 7 m travel. End of record."]};</script>
+<script src="../static/data.js"></script>
+<script src="../static/search-en.js"></script>
+<script src="../static/charts.js"></script>
+<script src="../static/wiki.js"></script>
+</body>
+</html>

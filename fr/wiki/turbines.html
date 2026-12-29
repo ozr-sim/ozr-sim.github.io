@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Les turbines, Wiki ОЗР</title>
+<meta name="claude:search" content="Deux groupes de 500 MW à 3 000 tr/min. On les réveille lentement, on les couple au bon instant, puis on leur confie la pression.">
+<meta name="description" content="Deux groupes de 500 MW à 3 000 tr/min. On les réveille lentement, on les couple au bon instant, puis on leur confie la pression.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Les turbines, Wiki ОЗР">
+<meta property="og:description" content="Deux groupes de 500 MW à 3 000 tr/min. On les réveille lentement, on les couple au bon instant, puis on leur confie la pression.">
+<link rel="alternate" hreflang="en" href="https://ozr-sim.github.io/ozr.github.io/wiki/turbines.html">
+<link rel="alternate" hreflang="fr" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/turbines.html">
+<link rel="alternate" hreflang="ru" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/turbines.html">
+<link rel="canonical" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/turbines.html">
+<meta property="og:image" content="https://ozr-sim.github.io/ozr.github.io/static/img/share.jpg">
+<link rel="icon" href="../../static/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../static/wiki.css">
+<link rel="stylesheet" href="../../static/site.css">
+</head>
+<body class="wiki">
+<a class="skip" href="#main">Aller au contenu</a>
+<header>
+<a class="sign" href="../index.html"><b>ОЗР</b></a>
+<button id="menu" aria-expanded="false" aria-controls="side">Sommaire</button><div class="find"><input id="find" type="search" placeholder="Chercher : ДРК, АЗ-5, période…" aria-label="Chercher dans le wiki" autocomplete="off"><div id="hits" hidden></div></div>
+<nav class="top" aria-label="Principale"><a href="../index.html">Le jeu</a><a href="../wiki/index.html" aria-current="page">Wiki</a></nav>
+<nav class="langs" aria-label="Langue"><a href="../../wiki/turbines.html" lang="en" hreflang="en" title="English">EN</a><a href="../../fr/wiki/turbines.html" lang="fr" hreflang="fr" title="Français" aria-current="true">FR</a><a href="../../ru/wiki/turbines.html" lang="ru" hreflang="ru" title="Русский">RU</a></nav>
+</header>
+<div class="room"><nav id="side" aria-label="Sommaire"><h2>Commencer</h2><ul><li><a href="index.html">Accueil</a></li><li><a href="simulator.html">Le simulateur</a></li><li><a href="launching.html">Lancer le jeu</a></li><li><a href="controls.html">Commandes et écran</a></li><li><a href="scenarios.html">Scénarios</a></li><li><a href="crew.html">L'équipe et le réseau</a></li><li><a href="time.html">Le temps</a></li></ul><h2>Comment marche la centrale</h2><ul><li><a href="plant.html">Vue d'ensemble</a></li><li><a href="reactor.html">Le réacteur</a></li><li><a href="rods.html">Les barres</a></li><li><a href="ozr.html">ОЗР, la marge</a></li><li><a href="xenon.html">Le xénon</a></li><li><a href="regulators.html">Les régulateurs</a></li><li><a href="protections.html">Les protections</a></li><li><a href="circuit.html">Le circuit principal</a></li><li><a href="steam.html">Vapeur et eau alimentaire</a></li><li><a href="turbines.html" aria-current="page">Les turbines</a></li><li><a href="electricity.html">L'électricité</a></li><li><a href="auxiliaries.html">Les auxiliaires</a></li><li><a href="skala.html">SKALA</a></li><li><a href="alarms.html">Les alarmes</a></li></ul><h2>La salle</h2><ul><li><a href="room.html">Tour de la salle</a></li><li><a href="desk-a.html">Pupitre А</a></li><li><a href="desk-p.html">Pupitre П</a></li><li><a href="desk-t.html">Pupitre Т</a></li><li><a href="panels.html">Panneaux muraux</a></li></ul><h2>Conduire</h2><ul><li><a href="start-up.html">Démarrage : plan d'ensemble</a></li><li><a href="start-up-1.html">1. Remettre sous tension</a></li><li><a href="start-up-2.html">2. L'eau et les pompes</a></li><li><a href="start-up-3.html">3. La divergence</a></li><li><a href="start-up-4.html">4. La chauffe nucléaire</a></li><li><a href="start-up-5.html">5. Le premier groupe</a></li><li><a href="start-up-6.html">6. Jusqu'à 50 %</a></li><li><a href="at-power.html">En puissance</a></li><li><a href="shutdown.html">L'arrêt programmé</a></li><li><a href="pump-trip.html">Perte d'une pompe principale</a></li><li><a href="26-april-1986.html">26 avril 1986</a></li><li><a href="troubleshooting.html">Quand ça ne va pas</a></li></ul><h2>Référence</h2><ul><li><a href="needles.html">Lire les aiguilles</a></li><li><a href="glossary.html">Glossaire et alphabet</a></li><li><a href="assumptions.html">Hypothèses et limites</a></li></ul></nav><main id="main"><article><h1>Les turbines</h1><p class="lead">Deux groupes de 500 MW à 3 000 tr/min. On les réveille lentement, on les couple au bon instant, puis on leur confie la pression.</p><figure><img src="../../static/img/d5T.webp" alt="Pupitre 5Т : les clés de ТГ-8" loading="lazy" width="1600" height="900"></figure>
+
+<h2 id="les-sept-cles-d-un-groupe">Les sept clés d'un groupe</h2>
+<p>ТГ-7 se conduit au 1Т, ТГ-8 au 5Т.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Clé</th>
+<th>Rôle</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>«АБ»</td>
+<td>Déclenche la turbine, ou la réarme. Tournée : déclenchée</td>
+</tr>
+<tr>
+<td>«ОБОР.»</td>
+<td>Consigne de vitesse, tant que le groupe n'est pas sur le réseau</td>
+</tr>
+<tr>
+<td>«ВОЗБ.»</td>
+<td>Excitation de l'alternateur, pour lui donner sa tension</td>
+</tr>
+<tr>
+<td>«ВЫКЛ.»</td>
+<td>Disjoncteur de l'alternateur. Ne ferme qu'en synchronisme</td>
+</tr>
+<tr>
+<td>«НАГР.»</td>
+<td>Consigne de charge, une fois couplé</td>
+</tr>
+<tr>
+<td>«РД»</td>
+<td>Régulateur de pression : la turbine tient la pression des séparateurs</td>
+</tr>
+<tr>
+<td>«ВПУ»</td>
+<td>Vireur : fait tourner le rotor à 3,4 tr/min à l'arrêt</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="rechauffer-avant-de-monter">Réchauffer avant de monter</h2>
+<p>Un rotor froid se déforme et vibre. On le tient à <strong>500 tr/min</strong> jusqu'à ce que la dilatation lise 90, un bon quart d'heure, puis on monte sans s'arrêter.</p>
+<p>Deux vitesses sont critiques : <strong>950 et 2 400 tr/min</strong> (26 et 67 au cadran). La vibration y monte à 6 ou 7 mm/s sur un rotor chaud, puis retombe.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Vibration</th>
+<th>Effet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2 mm/s</td>
+<td>normale à 3 000 tr/min</td>
+</tr>
+<tr>
+<td>7,1</td>
+<td>alarme</td>
+</tr>
+<tr>
+<td>11,2</td>
+<td>déclenchement</td>
+</tr>
+</tbody>
+</table></div>
+<p>Ne vous arrêtez jamais entre 770 et 1 130, ni entre 2 220 et 2 580 tr/min.</p>
+<p>Une turbine chaude arrêtée sans vireur se courbe en une demi-heure. Mettez «ВПУ» en service dès l'arrêt du rotor.</p>
+<h2 id="se-coupler-au-reseau">Se coupler au réseau</h2>
+<p>Le disjoncteur n'accepte de fermer que si les deux tensions coïncident :</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Condition</th>
+<th>Tolérance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tension</td>
+<td>10 %</td>
+</tr>
+<tr>
+<td>Fréquence</td>
+<td>0,2 Hz, soit 12 tr/min</td>
+</tr>
+<tr>
+<td>Phase</td>
+<td>10° de part et d'autre</td>
+</tr>
+</tbody>
+</table></div>
+<p>Le synchronoscope montre l'écart de phase. À 3 001 tr/min, son aiguille fait un tour par minute. Cliquez quand elle arrive en haut. Un refus est sans dommage.</p>
+<p>Une fois couplé, le réseau impose la vitesse. «ОБОР.» n'agit plus, «НАГР.» prend le relais.</p>
+<h2 id="charge-ou-pression">Charge ou pression</h2>
+<p><strong>«НАГР.»</strong> : la turbine cherche à donner la puissance demandée, à raison de 10 MW par minute, quoi que fasse le réacteur. S'il n'y a pas assez de vapeur, la pression s'effondre.</p>
+<p><strong>«РД»</strong> : la turbine tient la pression et ne prend que la vapeur produite. Le réacteur mène, la turbine suit. C'est le régime normal.</p>
+<p>Quand deux groupes sont sur «РД», ils se partagent la vapeur.</p>
+<h2 id="ce-qui-la-fait-declencher">Ce qui la fait déclencher</h2>
+<p>Vibration, survitesse à 111 %, retour de puissance, plus aucune pompe à huile, plus d'eau au stator pendant deux minutes, vide perdu au condenseur. La БРУ-К prend alors la vapeur, et l'АЗ-2 ramène le réacteur à 50 %.</p>
+<div class="chart" data-chart="trip8"></div>
+
+<p>ТГ-8 déclenche ici à pleine puissance. Le réacteur descend à 50 % en une minute et demie, la БРУ-К s'ouvre puis se referme, l'autre turbine garde sa charge.</p><nav class="near" aria-label="Pages voisines"><a href="steam.html"><span>Page précédente</span>Vapeur et eau alimentaire</a><a href="electricity.html"><span>Page suivante</span>L'électricité de la tranche</a></nav></article></main></div><dialog id="big"><button>Fermer</button><img alt=""></dialog>
+<footer><p>Projet indépendant et non officiel, sans lien avec un exploitant, un constructeur ou un organisme. Ni outil de formation, ni référence de sûreté.</p><p>Carte du cœur : <a href="https://commons.wikimedia.org/wiki/File:RBMK_Reaktor_ChNPP-4.svg">RBMK Reaktor ChNPP-4</a>, Wikimedia Commons, domaine public. Événements du 26 avril 1986 : INSAG-7, AIEA.</p></footer>
+<script>window.T={"none": "Rien trouvé. Essayez un mot plus court, ou le nom russe de la plaque.", "untick": "Décocher toute la page", "table": "Valeurs en tableau", "time": "Temps", "sep": " : ", "units": {}, "names": {}, "press": "{mpa} MPa, eau à {t} °C, aiguille du 5П à {n}", "point": "Pointez une barre pour lire sa position.", "cell": "Cellule {x}-{y}, {role}{pos}", "into": ", insérée de {m} m", "out": ", entièrement sortie", "role": {"green": "barre manuelle, locale ou d'arrêt", "red": "barre de régulateur automatique", "yellow": "barre courte, entre par le bas", "blue": "détecteur de flux"}, "again": "Revenir à 01:22:30", "events": ["Environ 200 MW thermiques. Quatre pompes principales ralentissent avec la turbine 8.", "АЗ-5 pressé. Les barres d'arrêt et les barres manuelles descendent.", "Signaux d'urgence : période sous 20 s, puissance au-dessus de 530 MW.", "Les pompes en ralentissement sont déconnectées.", "Le débit chute brutalement. Pression et niveau des ballons bondissent.", "Signal : hausse de pression dans l'espace réacteur. Les mécanismes des barres perdent leur alimentation.", "Barres arrêtées à 2,5 ou 3 m sur leurs 7 m de course. Fin de l'enregistrement."]};</script>
+<script src="../../static/data.js"></script>
+<script src="../../static/search-fr.js"></script>
+<script src="../../static/charts.js"></script>
+<script src="../../static/wiki.js"></script>
+</body>
+</html>

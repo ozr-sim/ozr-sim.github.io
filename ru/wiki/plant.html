@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>От активной зоны до сети, Вики ОЗР</title>
+<meta name="claude:search" content="В РБМК вода кипит прямо в активной зоне, и этот пар идёт сразу на турбины. Всё остальное следует из этого решения.">
+<meta name="description" content="В РБМК вода кипит прямо в активной зоне, и этот пар идёт сразу на турбины. Всё остальное следует из этого решения.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="От активной зоны до сети, Вики ОЗР">
+<meta property="og:description" content="В РБМК вода кипит прямо в активной зоне, и этот пар идёт сразу на турбины. Всё остальное следует из этого решения.">
+<link rel="alternate" hreflang="en" href="https://ozr-sim.github.io/ozr.github.io/wiki/plant.html">
+<link rel="alternate" hreflang="fr" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/plant.html">
+<link rel="alternate" hreflang="ru" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/plant.html">
+<link rel="canonical" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/plant.html">
+<meta property="og:image" content="https://ozr-sim.github.io/ozr.github.io/static/img/share.jpg">
+<link rel="icon" href="../../static/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../static/wiki.css">
+<link rel="stylesheet" href="../../static/site.css">
+</head>
+<body class="wiki">
+<a class="skip" href="#main">К содержимому</a>
+<header>
+<a class="sign" href="../index.html"><b>ОЗР</b></a>
+<button id="menu" aria-expanded="false" aria-controls="side">Содержание</button><div class="find"><input id="find" type="search" placeholder="Поиск: ДРК, АЗ-5, период…" aria-label="Поиск по вики" autocomplete="off"><div id="hits" hidden></div></div>
+<nav class="top" aria-label="Основное меню"><a href="../index.html">Игра</a><a href="../wiki/index.html" aria-current="page">Вики</a></nav>
+<nav class="langs" aria-label="Язык"><a href="../../wiki/plant.html" lang="en" hreflang="en" title="English">EN</a><a href="../../fr/wiki/plant.html" lang="fr" hreflang="fr" title="Français">FR</a><a href="../../ru/wiki/plant.html" lang="ru" hreflang="ru" title="Русский" aria-current="true">RU</a></nav>
+</header>
+<div class="room"><nav id="side" aria-label="Содержание"><h2>С чего начать</h2><ul><li><a href="index.html">Главная</a></li><li><a href="simulator.html">Симулятор</a></li><li><a href="launching.html">Запуск игры</a></li><li><a href="controls.html">Управление и экран</a></li><li><a href="scenarios.html">Сценарии</a></li><li><a href="crew.html">Смена и сеть</a></li><li><a href="time.html">Время</a></li></ul><h2>Как работает блок</h2><ul><li><a href="plant.html" aria-current="page">Общий обзор</a></li><li><a href="reactor.html">Реактор</a></li><li><a href="rods.html">Стержни</a></li><li><a href="ozr.html">ОЗР</a></li><li><a href="xenon.html">Ксенон</a></li><li><a href="regulators.html">Регуляторы</a></li><li><a href="protections.html">Защиты</a></li><li><a href="circuit.html">Главный контур</a></li><li><a href="steam.html">Пар и питательная вода</a></li><li><a href="turbines.html">Турбины</a></li><li><a href="electricity.html">Электрика</a></li><li><a href="auxiliaries.html">Вспомогательные системы</a></li><li><a href="skala.html">СКАЛА</a></li><li><a href="alarms.html">Сигнализация</a></li></ul><h2>Помещение</h2><ul><li><a href="room.html">Обзор помещения</a></li><li><a href="desk-a.html">Пульт А</a></li><li><a href="desk-p.html">Пульт П</a></li><li><a href="desk-t.html">Пульт Т</a></li><li><a href="panels.html">Настенные панели</a></li></ul><h2>Управление блоком</h2><ul><li><a href="start-up.html">Пуск: общий план</a></li><li><a href="start-up-1.html">1. Подать напряжение</a></li><li><a href="start-up-2.html">2. Вода и насосы</a></li><li><a href="start-up-3.html">3. Критическое состояние</a></li><li><a href="start-up-4.html">4. Ядерный разогрев</a></li><li><a href="start-up-5.html">5. Первая турбина</a></li><li><a href="start-up-6.html">6. До 50 %</a></li><li><a href="at-power.html">На мощности</a></li><li><a href="shutdown.html">Плановый останов</a></li><li><a href="pump-trip.html">Потеря ГЦН</a></li><li><a href="26-april-1986.html">26 апреля 1986 года</a></li><li><a href="troubleshooting.html">Если что-то пошло не так</a></li></ul><h2>Справочник</h2><ul><li><a href="needles.html">Как читать приборы</a></li><li><a href="glossary.html">Глоссарий</a></li><li><a href="assumptions.html">Допущения и ограничения</a></li></ul></nav><main id="main"><article><h1>От активной зоны до сети</h1><p class="lead">В РБМК вода кипит прямо в активной зоне, и этот пар идёт сразу на турбины. Всё остальное следует из этого решения.</p><figure class="wide-svg"><svg viewBox="0 0 1000 420" role="img" aria-label="Схема контура: вода идёт от насосов в зону, затем в барабаны-сепараторы; пар идёт на турбины, в конденсатор и деаэратор и возвращается через питательные насосы"><g fill="none" stroke-linejoin="round" stroke-width="6"><path stroke="var(--pipe)" d="M330 190V330H262M198 330H130V300"/><path stroke="var(--pipe)" d="M130 120V70H268"/><path stroke="var(--steam)" d="M392 60H560M560 60V120H610M560 60H900V150"/><path stroke="var(--steam)" d="M690 150V250"/><path stroke="var(--pipe)" d="M690 300V350H592M508 350H450V95H392"/></g><g stroke="var(--ink)" stroke-width="2" fill="var(--plate)"><rect x="70" y="120" width="120" height="180"/><rect x="268" y="40" width="124" height="70" rx="35"/><circle cx="230" cy="330" r="32"/><path d="M610 100L770 70V200L610 170Z"/><rect x="620" y="250" width="140" height="50"/><circle cx="550" cy="350" r="0"/><rect x="508" y="326" width="84" height="48"/><circle cx="450" cy="230" r="26"/><circle cx="820" cy="135" r="30"/><rect x="845" y="150" width="110" height="46"/></g><path d="M330 110V190" stroke="var(--pipe)" stroke-width="6"/><path d="M770 135H790" stroke="var(--ink)" stroke-width="4"/><g stroke="var(--red)" stroke-width="4"><path d="M88 140V280M106 140V280M124 140V280M142 140V280M160 140V280"/></g><path d="M900 196V275H760" fill="none" stroke="var(--steam)" stroke-width="6"/><g class="svg-t" text-anchor="middle"><text x="130" y="322" dx="-30" dy="30">Зона, 1661 канал</text><text x="330" y="80">Сепараторы</text><text x="230" y="335">ГЦН</text><text x="690" y="142">Турбина</text><text x="690" y="280">Конденсатор</text><text x="550" y="355">Деаэратор</text><text x="450" y="235">ПЭН</text><text x="820" y="140">Г</text><text x="900" y="178">БРУ-К</text></g><g class="svg-s"><text x="410" y="48">пар, 69 кгс/см², 284 °C</text><text x="462" y="180">вода, 165 °C</text><text x="246" y="390">восемь насосов, ДРК на напоре</text><text x="800" y="96">генератор</text><text x="772" y="298">сброс в конденсатор</text><text x="150" y="58">вода и пар</text></g></svg></figure>
+
+<h2 id="put-vody">Путь воды</h2>
+<ol>
+<li>Восемь насосов, <strong>ГЦН</strong>, подают воду в 1661 вертикальный канал, проходящий сквозь графитовую кладку. В каждом канале находится топливо.</li>
+<li>Там вода нагревается и начинает кипеть. На выходе, при работе на мощности, 14,5 % массы составляет пар.</li>
+<li>Смесь поднимается в <strong>барабаны-сепараторы</strong> (БС). Вода возвращается к насосам, пар уходит.</li>
+<li>Пар с температурой 284 °C и давлением 69 кгс/см² вращает две <strong>турбины</strong>, ТГ-7 и ТГ-8, по 500 МВт каждая.</li>
+<li>Отработав, он конденсируется, проходит <strong>деаэратор</strong>, и питательные насосы <strong>ПЭН</strong> возвращают воду в барабаны при 165 °C.</li>
+</ol>
+<p>Второго контура между реактором и турбиной нет. Всё, что делает турбина, сразу чувствуется в зоне: падение давления создаёт там пар, рост давления его убирает.</p>
+<h2 id="chisla-kotorye-stoit-zapomnit">Числа, которые стоит запомнить</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Величина</th>
+<th>Значение при 100 %</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Тепловая мощность</td>
+<td>3200 МВт</td>
+</tr>
+<tr>
+<td>Электрическая мощность</td>
+<td>1000 МВт</td>
+</tr>
+<tr>
+<td>Расход через зону</td>
+<td>37 500 т/ч</td>
+</tr>
+<tr>
+<td>Пар</td>
+<td>5600 т/ч</td>
+</tr>
+<tr>
+<td>Давление в сепараторах</td>
+<td>69 кгс/см² (6,77 МПа)</td>
+</tr>
+<tr>
+<td>ГЦН</td>
+<td>6 в работе, 2 в резерве</td>
+</tr>
+<tr>
+<td>ОЗР</td>
+<td>около тридцати стержней</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="pat-velichin-kotorye-rehayut-vse">Пять величин, которые решают всё</h2>
+<p><strong>Мощность</strong> задаётся стержнями. В обычном режиме вы их не трогаете: вы задаёте уставку, а <a href="regulators.html">регулятор</a> двигает свои стержни.</p>
+<p><strong>Давление</strong> показывает, уравновешены ли выработка и расход пара. Оно растёт, когда пара слишком много, и падает, когда турбина берёт лишнее.</p>
+<p><strong>Уровень</strong> в барабанах показывает, восполняет ли питательная вода ушедший пар.</p>
+<p><strong>Период</strong> показывает, как быстро меняется мощность. При пуске следить нужно именно за ним, задолго до того, как сдвинется стрелка мощности.</p>
+<p><strong>ОЗР</strong> показывает, сколько стержней осталось, чтобы заглушить реактор или поправить режим.</p><nav class="near" aria-label="Соседние страницы"><a href="time.html"><span>Предыдущая страница</span>Ускорение времени</a><a href="reactor.html"><span>Следующая страница</span>Реактор и цепная реакция</a></nav></article></main></div><dialog id="big"><button>Закрыть</button><img alt=""></dialog>
+<footer><p>Независимый неофициальный проект, не связанный с эксплуатирующими организациями, производителями и ведомствами. Не тренажёр и не справочник по безопасности.</p><p>Карта зоны: <a href="https://commons.wikimedia.org/wiki/File:RBMK_Reaktor_ChNPP-4.svg">RBMK Reaktor ChNPP-4</a>, Wikimedia Commons, общественное достояние. События 26 апреля 1986 года: ИНСАГ-7, МАГАТЭ.</p></footer>
+<script>window.T={"none": "Ничего не найдено. Попробуйте слово короче или надпись с таблички.", "untick": "Снять все отметки", "table": "Значения таблицей", "time": "Время", "sep": ": ", "units": {"% du nominal": "% номинала", "barres": "стержней", "% de réactivité absorbée": "% поглощённой реактивности", "tr/min": "об/мин", "kgf/cm²": "кгс/см²", "MPa": "МПа", "MW": "МВт", "h": "ч", "s": "с", "m³/h": "м³/ч"}, "names": {"Température du circuit": "Температура контура", "Pression des séparateurs": "Давление в сепараторах", "Puissance du réacteur": "Мощность реактора", "Puissance électrique": "Электрическая мощность", "Ouverture de la БРУ-К": "Открытие БРУ-К", "Marge ОЗР": "ОЗР", "Après un arrêt depuis 100 %": "После останова со 100 %", "Après une baisse de 100 à 50 %": "После снижения со 100 до 50 %"}, "press": "{mpa} МПа, вода {t} °C, стрелка 5П на {n}", "point": "Наведите курсор на стержень, чтобы узнать его положение.", "cell": "Ячейка {x}-{y}, {role}{pos}", "into": ", погружён на {m} м", "out": ", полностью извлечён", "role": {"green": "стержень РР, ЛАР или АЗ", "red": "стержень автоматического регулятора", "yellow": "укороченный стержень, вводится снизу", "blue": "датчик потока"}, "again": "Вернуться к 01:22:30", "events": ["Около 200 МВт тепловых. Четыре ГЦН на выбеге вместе с ТГ-8.", "Нажата АЗ-5. Стержни АЗ и РР пошли вниз.", "Аварийные сигналы: период меньше 20 с, мощность выше 530 МВт.", "ГЦН выбега отключаются.", "Резкое падение расхода. Скачок давления и уровня в БС.", "Сигнал: повышение давления в реакторном пространстве. Муфты сервоприводов обесточены.", "Стержни остановились на 2,5–3 м из 7 м хода. Конец записи."]};</script>
+<script src="../../static/data.js"></script>
+<script src="../../static/search-ru.js"></script>
+<script src="../../static/charts.js"></script>
+<script src="../../static/wiki.js"></script>
+</body>
+</html>

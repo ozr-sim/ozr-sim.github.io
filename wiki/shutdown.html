@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Planned shutdown, ОЗР wiki</title>
+<meta name="claude:search" content="Come down in three and a half hours, then cool for a day. The reactor stops with one gesture, the heat does not.">
+<meta name="description" content="Come down in three and a half hours, then cool for a day. The reactor stops with one gesture, the heat does not.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Planned shutdown, ОЗР wiki">
+<meta property="og:description" content="Come down in three and a half hours, then cool for a day. The reactor stops with one gesture, the heat does not.">
+<link rel="alternate" hreflang="en" href="https://ozr-sim.github.io/ozr.github.io/wiki/shutdown.html">
+<link rel="alternate" hreflang="fr" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/shutdown.html">
+<link rel="alternate" hreflang="ru" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/shutdown.html">
+<link rel="canonical" href="https://ozr-sim.github.io/ozr.github.io/wiki/shutdown.html">
+<meta property="og:image" content="https://ozr-sim.github.io/ozr.github.io/static/img/share.jpg">
+<link rel="icon" href="../static/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../static/wiki.css">
+<link rel="stylesheet" href="../static/site.css">
+</head>
+<body class="wiki">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="sign" href="../index.html"><b>ОЗР</b></a>
+<button id="menu" aria-expanded="false" aria-controls="side">Contents</button><div class="find"><input id="find" type="search" placeholder="Search: ДРК, АЗ-5, period…" aria-label="Search the wiki" autocomplete="off"><div id="hits" hidden></div></div>
+<nav class="top" aria-label="Main"><a href="../index.html">The game</a><a href="../wiki/index.html" aria-current="page">Wiki</a></nav>
+<nav class="langs" aria-label="Language"><a href="../wiki/shutdown.html" lang="en" hreflang="en" title="English" aria-current="true">EN</a><a href="../fr/wiki/shutdown.html" lang="fr" hreflang="fr" title="Français">FR</a><a href="../ru/wiki/shutdown.html" lang="ru" hreflang="ru" title="Русский">RU</a></nav>
+</header>
+<div class="room"><nav id="side" aria-label="Contents"><h2>Getting started</h2><ul><li><a href="index.html">Home</a></li><li><a href="simulator.html">The simulator</a></li><li><a href="launching.html">Launching the game</a></li><li><a href="controls.html">Controls and screen</a></li><li><a href="scenarios.html">Scenarios</a></li><li><a href="crew.html">The crew and the network</a></li><li><a href="time.html">Time</a></li></ul><h2>How the plant works</h2><ul><li><a href="plant.html">Overview</a></li><li><a href="reactor.html">The reactor</a></li><li><a href="rods.html">The rods</a></li><li><a href="ozr.html">ОЗР, the margin</a></li><li><a href="xenon.html">Xenon</a></li><li><a href="regulators.html">The regulators</a></li><li><a href="protections.html">The protections</a></li><li><a href="circuit.html">The main circuit</a></li><li><a href="steam.html">Steam and feedwater</a></li><li><a href="turbines.html">The turbines</a></li><li><a href="electricity.html">Electricity</a></li><li><a href="auxiliaries.html">The auxiliaries</a></li><li><a href="skala.html">SKALA</a></li><li><a href="alarms.html">Alarms</a></li></ul><h2>The room</h2><ul><li><a href="room.html">Tour of the room</a></li><li><a href="desk-a.html">Desk А</a></li><li><a href="desk-p.html">Desk П</a></li><li><a href="desk-t.html">Desk Т</a></li><li><a href="panels.html">Wall panels</a></li></ul><h2>Running the unit</h2><ul><li><a href="start-up.html">Start-up: the whole plan</a></li><li><a href="start-up-1.html">1. Restoring power</a></li><li><a href="start-up-2.html">2. Water and pumps</a></li><li><a href="start-up-3.html">3. Going critical</a></li><li><a href="start-up-4.html">4. Nuclear heat-up</a></li><li><a href="start-up-5.html">5. The first turbine</a></li><li><a href="start-up-6.html">6. Up to 50 %</a></li><li><a href="at-power.html">At power</a></li><li><a href="shutdown.html" aria-current="page">Planned shutdown</a></li><li><a href="pump-trip.html">Loss of a main pump</a></li><li><a href="26-april-1986.html">26 April 1986</a></li><li><a href="troubleshooting.html">When something goes wrong</a></li></ul><h2>Reference</h2><ul><li><a href="needles.html">Reading the needles</a></li><li><a href="glossary.html">Glossary and alphabet</a></li><li><a href="assumptions.html">Assumptions and limits</a></li></ul></nav><main id="main"><article><h1>Planned shutdown</h1><p class="lead">Come down in three and a half hours, then cool for a day. The reactor stops with one gesture, the heat does not.</p><h2 id="the-route">The route</h2>
+<div class="chart" data-chart="arret"></div>
+
+<p>A shutdown run by the simulated crew, from 100 % to the АЗ-5 button.</p>
+<p>The ОЗР margin goes from about thirty rods to about twenty: xenon rises all the way down. That is the reason not to linger.</p>
+<h2 id="coming-down-to-20">Coming down to 20 %</h2>
+<ul>
+<li><label><input type="checkbox" id="k-arret-0"><span>3А: lower «ЗдМ» by about 0.45 % per minute.</span></label></li>
+<li><label><input type="checkbox" id="k-arret-1"><span>Around 58 %: 5П, «УРОВЕНЬ» key turned, on “low power”.</span></label></li>
+<li><label><input type="checkbox" id="k-arret-2"><span>Stop the surplus ПЭН, one for each 25 % lost.</span></label></li>
+<li><label><input type="checkbox" id="k-arret-3"><span>Move the rods of the L window.</span></label></li>
+</ul>
+<p>First objective at 50 %. If the ОЗР falls to 16, do not persist: go straight to the АЗ-5 button. The scenario will count a failure if the turbines are still on the grid, but this is the prescribed conduct.</p>
+<h2 id="moving-the-own-needs-to-the-standby-supply">Moving the own needs to the standby supply</h2>
+<p>The generators still feed the pumps. If you stop them without care, all four sections die together and the АЗ-5 trips at once.</p>
+<ul>
+<li><label><input type="checkbox" id="k-arret-4"><span>Around 20 %, electrical board: close «Р-7РА», <strong>then</strong> open «Т-7РА».</span></label></li>
+<li><label><input type="checkbox" id="k-arret-5"><span>The same for Р-7РБ and Т-7РБ, Р-8РА and Т-8РА, Р-8РБ and Т-8РБ.</span></label></li>
+</ul>
+<aside class="note"><strong>Pitfall</strong><div><p>Standby first, normal next. In the other order, the section goes through zero.</p></div></aside>
+
+<ul>
+<li><label><input type="checkbox" id="k-arret-6"><span>Below 16 %: 3А, go from «ЛАР» to «АР».</span></label></li>
+</ul>
+<h2 id="taking-the-turbines-off-the-grid">Taking the turbines off the grid</h2>
+<ul>
+<li><label><input type="checkbox" id="k-arret-7"><span>At 10 %: 5П, turn «АЗ ТГ». Without this, stopping both turbines causes the АЗ-5.</span></label></li>
+<li><label><input type="checkbox" id="k-arret-8"><span>1П: setpoint of the «БРУ-К» to 69 kgf/cm². It will take the steam.</span></label></li>
+<li><label><input type="checkbox" id="k-arret-9"><span>1Т and 5Т: «АБ».</span></label></li>
+<li><label><input type="checkbox" id="k-arret-10"><span>Rotors stopped: «ВПУ» on both sets.</span></label></li>
+</ul>
+<p>Second objective: no set left on the grid.</p>
+<h2 id="stopping-the-reactor">Stopping the reactor</h2>
+<ul>
+<li><label><input type="checkbox" id="k-arret-11"><span>At 5 %: 4А, lift the cover, АЗ-5 button.</span></label></li>
+<li><label><input type="checkbox" id="k-arret-12"><span>2П: stop ГЦН-3 and ГЦН-7.</span></label></li>
+</ul>
+<p>Third objective, provided that <strong>you</strong> pressed it and not a protection.</p>
+<h2 id="cooling-down">Cooling down</h2>
+<p>The limit is still 10 °C per hour. Aim for 7 to 8.</p>
+<ul>
+<li><label><input type="checkbox" id="k-arret-13"><span>1П: lower the setpoint of the «БРУ-К» little by little. The water follows the pressure. ×30 between two touches.</span></label></li>
+</ul>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Setpoint</th>
+<th>Temperature</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>69 kgf/cm²</td>
+<td>284 °C</td>
+</tr>
+<tr>
+<td>60</td>
+<td>275 °C</td>
+</tr>
+<tr>
+<td>50</td>
+<td>263 °C</td>
+</tr>
+<tr>
+<td>40</td>
+<td>249 °C</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><label><input type="checkbox" id="k-arret-14"><span>At 40 kgf/cm² the key is at its stop. 3П: both «НР» pumps, then «РАСХОЛ.».</span></label></li>
+<li><label><input type="checkbox" id="k-arret-15"><span>3П: flow key, starting <strong>around 10 %</strong>. Then adjust so as not to exceed three divisions per hour.</span></label></li>
+<li><label><input type="checkbox" id="k-arret-16"><span>1П: setpoint of the «БРУ-К» back up to 71.</span></label></li>
+<li><label><input type="checkbox" id="k-arret-17"><span>At 180 °C: 2П, stop ГЦН-2 and ГЦН-6. Fourth objective.</span></label></li>
+<li><label><input type="checkbox" id="k-arret-18"><span>At 100 °C: stop ГЦН-1 and ГЦН-5. Natural circulation is enough.</span></label></li>
+<li><label><input type="checkbox" id="k-arret-19"><span>At 80 °C, needle at 27: cold unit. Last objective.</span></label></li>
+</ul>
+<aside class="note"><strong>Checked</strong><div><p>The simulation shows that with the «РАСХОЛ.» at 100 % from 249 °C, the circuit loses 54 °C in the first hour, five times the limit. The simulated crew goes down to 180 °C with the БРУ-К alone: its setpoint is not bounded at 40 kgf/cm² as the key on the desk is.</p></div></aside><nav class="near" aria-label="Neighbouring pages"><a href="at-power.html"><span>Previous page</span>Holding the unit and raising power</a><a href="pump-trip.html"><span>Next page</span>Loss of a main pump</a></nav></article></main></div><dialog id="big"><button>Close</button><img alt=""></dialog>
+<footer><p>Independent and unofficial, with no link to any operator, vendor or agency. Neither a training tool nor a safety reference.</p><p>Core map: <a href="https://commons.wikimedia.org/wiki/File:RBMK_Reaktor_ChNPP-4.svg">RBMK Reaktor ChNPP-4</a>, Wikimedia Commons, public domain. Events of 26 April 1986: INSAG-7, IAEA.</p></footer>
+<script>window.T={"none": "Nothing found. Try a shorter word, or the Russian name on the plate.", "untick": "Untick the whole page", "table": "Values as a table", "time": "Time", "sep": ": ", "units": {"% du nominal": "% of rated", "barres": "rods", "% de réactivité absorbée": "% of reactivity absorbed", "tr/min": "rpm"}, "names": {"Température du circuit": "Circuit temperature", "Pression des séparateurs": "Separator pressure", "Puissance du réacteur": "Reactor power", "Puissance électrique": "Electrical power", "Ouverture de la БРУ-К": "Opening of the БРУ-К", "Marge ОЗР": "ОЗР margin", "Après un arrêt depuis 100 %": "After a shutdown from 100 %", "Après une baisse de 100 à 50 %": "After a reduction from 100 to 50 %"}, "press": "{mpa} MPa, water at {t} °C, needle of 5П at {n}", "point": "Point at a rod to read its position.", "cell": "Cell {x}-{y}, {role}{pos}", "into": ", {m} m into the core", "out": ", fully withdrawn", "role": {"green": "manual, local or shutdown rod", "red": "automatic regulator rod", "yellow": "short rod, enters from below", "blue": "flux detector"}, "again": "Return to 01:22:30", "events": ["About 200 MW thermal. Four main pumps are running down with turbine 8.", "АЗ-5 pressed. Shutdown and manual rods start down.", "Emergency signals: period under 20 s, power above 530 MW.", "The run-down pumps disconnect.", "Coolant flow falls sharply. Drum pressure and level jump.", "Signal: pressure rise in the reactor space. Rod drives lose power.", "Rods stopped 2.5 to 3 m into their 7 m travel. End of record."]};</script>
+<script src="../static/data.js"></script>
+<script src="../static/search-en.js"></script>
+<script src="../static/charts.js"></script>
+<script src="../static/wiki.js"></script>
+</body>
+</html>

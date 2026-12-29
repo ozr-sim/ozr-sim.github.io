@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>SKALA, le calculateur, Wiki ОЗР</title>
+<meta name="claude:search" content="La seule façon de connaître un canal, une barre ou la marge ОЗР en chiffres. Il est lent, périodique, et il le faut en service.">
+<meta name="description" content="La seule façon de connaître un canal, une barre ou la marge ОЗР en chiffres. Il est lent, périodique, et il le faut en service.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="SKALA, le calculateur, Wiki ОЗР">
+<meta property="og:description" content="La seule façon de connaître un canal, une barre ou la marge ОЗР en chiffres. Il est lent, périodique, et il le faut en service.">
+<link rel="alternate" hreflang="en" href="https://ozr-sim.github.io/ozr.github.io/wiki/skala.html">
+<link rel="alternate" hreflang="fr" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/skala.html">
+<link rel="alternate" hreflang="ru" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/skala.html">
+<link rel="canonical" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/skala.html">
+<meta property="og:image" content="https://ozr-sim.github.io/ozr.github.io/static/img/share.jpg">
+<link rel="icon" href="../../static/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../static/wiki.css">
+<link rel="stylesheet" href="../../static/site.css">
+</head>
+<body class="wiki">
+<a class="skip" href="#main">Aller au contenu</a>
+<header>
+<a class="sign" href="../index.html"><b>ОЗР</b></a>
+<button id="menu" aria-expanded="false" aria-controls="side">Sommaire</button><div class="find"><input id="find" type="search" placeholder="Chercher : ДРК, АЗ-5, période…" aria-label="Chercher dans le wiki" autocomplete="off"><div id="hits" hidden></div></div>
+<nav class="top" aria-label="Principale"><a href="../index.html">Le jeu</a><a href="../wiki/index.html" aria-current="page">Wiki</a></nav>
+<nav class="langs" aria-label="Langue"><a href="../../wiki/skala.html" lang="en" hreflang="en" title="English">EN</a><a href="../../fr/wiki/skala.html" lang="fr" hreflang="fr" title="Français" aria-current="true">FR</a><a href="../../ru/wiki/skala.html" lang="ru" hreflang="ru" title="Русский">RU</a></nav>
+</header>
+<div class="room"><nav id="side" aria-label="Sommaire"><h2>Commencer</h2><ul><li><a href="index.html">Accueil</a></li><li><a href="simulator.html">Le simulateur</a></li><li><a href="launching.html">Lancer le jeu</a></li><li><a href="controls.html">Commandes et écran</a></li><li><a href="scenarios.html">Scénarios</a></li><li><a href="crew.html">L'équipe et le réseau</a></li><li><a href="time.html">Le temps</a></li></ul><h2>Comment marche la centrale</h2><ul><li><a href="plant.html">Vue d'ensemble</a></li><li><a href="reactor.html">Le réacteur</a></li><li><a href="rods.html">Les barres</a></li><li><a href="ozr.html">ОЗР, la marge</a></li><li><a href="xenon.html">Le xénon</a></li><li><a href="regulators.html">Les régulateurs</a></li><li><a href="protections.html">Les protections</a></li><li><a href="circuit.html">Le circuit principal</a></li><li><a href="steam.html">Vapeur et eau alimentaire</a></li><li><a href="turbines.html">Les turbines</a></li><li><a href="electricity.html">L'électricité</a></li><li><a href="auxiliaries.html">Les auxiliaires</a></li><li><a href="skala.html" aria-current="page">SKALA</a></li><li><a href="alarms.html">Les alarmes</a></li></ul><h2>La salle</h2><ul><li><a href="room.html">Tour de la salle</a></li><li><a href="desk-a.html">Pupitre А</a></li><li><a href="desk-p.html">Pupitre П</a></li><li><a href="desk-t.html">Pupitre Т</a></li><li><a href="panels.html">Panneaux muraux</a></li></ul><h2>Conduire</h2><ul><li><a href="start-up.html">Démarrage : plan d'ensemble</a></li><li><a href="start-up-1.html">1. Remettre sous tension</a></li><li><a href="start-up-2.html">2. L'eau et les pompes</a></li><li><a href="start-up-3.html">3. La divergence</a></li><li><a href="start-up-4.html">4. La chauffe nucléaire</a></li><li><a href="start-up-5.html">5. Le premier groupe</a></li><li><a href="start-up-6.html">6. Jusqu'à 50 %</a></li><li><a href="at-power.html">En puissance</a></li><li><a href="shutdown.html">L'arrêt programmé</a></li><li><a href="pump-trip.html">Perte d'une pompe principale</a></li><li><a href="26-april-1986.html">26 avril 1986</a></li><li><a href="troubleshooting.html">Quand ça ne va pas</a></li></ul><h2>Référence</h2><ul><li><a href="needles.html">Lire les aiguilles</a></li><li><a href="glossary.html">Glossaire et alphabet</a></li><li><a href="assumptions.html">Hypothèses et limites</a></li></ul></nav><main id="main"><article><h1>SKALA, le calculateur</h1><p class="lead">La seule façon de connaître un canal, une barre ou la marge ОЗР en chiffres. Il est lent, périodique, et il le faut en service.</p><figure><img src="../../static/img/d1A.webp" alt="Pupitre 1А : à gauche l&#x27;imprimante, au centre le panneau de vannes et les deux claviers SKALA" loading="lazy" width="1600" height="900"></figure>
+
+<h2 id="ce-qu-il-sait-et-quand">Ce qu'il sait, et quand</h2>
+<p>SKALA ne lit pas la centrale simulée. Il lit des <strong>capteurs</strong>, avec leurs erreurs d'étalonnage, à intervalles fixes.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Fonction</th>
+<th>Rythme</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Débits des canaux</td>
+<td>toutes les 60 s</td>
+</tr>
+<tr>
+<td>Mesures analogiques</td>
+<td>toutes les 10 s</td>
+</tr>
+<tr>
+<td>Calcul ПРИЗМА de fond</td>
+<td>toutes les 5 min</td>
+</tr>
+<tr>
+<td>Feuille imprimée</td>
+<td>aux heures impaires, ou sur demande en 7 min environ</td>
+</tr>
+<tr>
+<td>Réponse à un appel</td>
+<td>5 s</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sans alimentation, il s'arrête. Il lui faut alors quatre minutes pour revenir, sept après un rechargement.</p>
+<h2 id="appeler-une-valeur">Appeler une valeur</h2>
+<ol>
+<li>«ВКЛ», à droite du clavier A : l'afficheur s'allume.</li>
+<li>Enfoncez <strong>une touche par colonne</strong>, sept en tout.</li>
+<li>«ИЗМ» affiche sur la première ligne, «ЗАП» sur la seconde.</li>
+</ol>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Colonne</th>
+<th>Contenu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1, système</td>
+<td>К canal, Д détecteur, П barre, А cœur, Т technologie</td>
+</tr>
+<tr>
+<td>2, section</td>
+<td>0, sauf Т et G où 1 désigne la vapeur</td>
+</tr>
+<tr>
+<td>3, paramètre</td>
+<td>G débit, K marge à la crise, N puissance, H niveau ou hauteur, P pression, X ОЗР</td>
+</tr>
+<tr>
+<td>4 à 7, coordonnée</td>
+<td>Rangée puis colonne, en chiffres de 0 à 7. 00-00 pour toute la tranche</td>
+</tr>
+</tbody>
+</table></div>
+<p>Exemple, le débit du canal 40-37 : К, 0, G, 4, 0, 3, 7, puis «ИЗМ».</p>
+<h2 id="les-codes-utiles">Les codes utiles</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Code</th>
+<th>Valeur</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>А 0 X 00-00</td>
+<td>Marge ОЗР, en barres</td>
+</tr>
+<tr>
+<td>Т 0 P 00-00</td>
+<td>Pression des séparateurs, MPa</td>
+</tr>
+<tr>
+<td>Т 0 H 00-00</td>
+<td>Niveau des séparateurs, mm</td>
+</tr>
+<tr>
+<td>Т 0 G 00-00</td>
+<td>Débit d'eau alimentaire, t/h</td>
+</tr>
+<tr>
+<td>Т 1 G 00-00</td>
+<td>Débit de vapeur, t/h</td>
+</tr>
+<tr>
+<td>П 0 H RR-CC</td>
+<td>Profondeur d'une barre, cm</td>
+</tr>
+<tr>
+<td>К 0 G RR-CC</td>
+<td>Débit d'un canal</td>
+</tr>
+<tr>
+<td>К 0 K RR-CC</td>
+<td>Marge à la crise d'un canal, limite 1,0</td>
+</tr>
+<tr>
+<td>Д 0 N RR-CC</td>
+<td>Détecteur radial</td>
+</tr>
+</tbody>
+</table></div>
+<p>«?» allumé signale un code refusé : E0001 incomplet, E0002 inconnu, E0003 point inexistant. «!» signale une valeur à plus de 10 % de sa consigne.</p>
+<h2 id="colorer-les-cartogrammes">Colorer les cartogrammes</h2>
+<figure><img src="../../static/img/s_mtk.webp" alt="Cartogramme des canaux" loading="lazy" width="1600" height="900"></figure>
+
+<p>Clavier B : une touche de 1 à 10, puis «ЗАПУСК». «ПРЕКР» arrête. Ambre : approche de la limite. Rouge : limite dépassée.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>N°</th>
+<th>Montre</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Puissance des canaux par rapport à leur limite</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Canaux nettement sous la moyenne</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Mailles hors limite dans la dernière feuille ПРИЗМА</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Débit trop faible : ambre sous 0,9 du nominal, rouge sous 0,8</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Débit trop fort</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Échauffement : puissance rapportée au débit</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Ce qui a changé depuis la feuille précédente</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Marge à la crise : ambre sous 1,1, rouge sous 1,0</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Les canaux les plus chauds</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Essai des lampes</td>
+</tr>
+</tbody>
+</table></div>
+<p>Seuls les sous-programmes 4 et 8 sont documentés. Les huit autres sont supposés.</p>
+<h2 id="les-feuilles-prizma">Les feuilles ПРИЗМА</h2>
+<p>Cliquez l'imprimante au bout du 1А pour en commander une, puis survolez-la pour la lire : heure, marge ОЗР, facteurs de forme Kr (rayon) et Kz (hauteur), marge minimale à la crise, nombre de mailles hors limite.</p>
+<aside class="note"><strong>À savoir</strong><div><p>L'heure de la <strong>scrutation</strong> compte plus que celle de l'impression. La feuille décrit le cœur tel qu'il était sept minutes plus tôt.</p></div></aside><nav class="near" aria-label="Pages voisines"><a href="auxiliaries.html"><span>Page précédente</span>Les auxiliaires</a><a href="alarms.html"><span>Page suivante</span>Voyants et alarmes</a></nav></article></main></div><dialog id="big"><button>Fermer</button><img alt=""></dialog>
+<footer><p>Projet indépendant et non officiel, sans lien avec un exploitant, un constructeur ou un organisme. Ni outil de formation, ni référence de sûreté.</p><p>Carte du cœur : <a href="https://commons.wikimedia.org/wiki/File:RBMK_Reaktor_ChNPP-4.svg">RBMK Reaktor ChNPP-4</a>, Wikimedia Commons, domaine public. Événements du 26 avril 1986 : INSAG-7, AIEA.</p></footer>
+<script>window.T={"none": "Rien trouvé. Essayez un mot plus court, ou le nom russe de la plaque.", "untick": "Décocher toute la page", "table": "Valeurs en tableau", "time": "Temps", "sep": " : ", "units": {}, "names": {}, "press": "{mpa} MPa, eau à {t} °C, aiguille du 5П à {n}", "point": "Pointez une barre pour lire sa position.", "cell": "Cellule {x}-{y}, {role}{pos}", "into": ", insérée de {m} m", "out": ", entièrement sortie", "role": {"green": "barre manuelle, locale ou d'arrêt", "red": "barre de régulateur automatique", "yellow": "barre courte, entre par le bas", "blue": "détecteur de flux"}, "again": "Revenir à 01:22:30", "events": ["Environ 200 MW thermiques. Quatre pompes principales ralentissent avec la turbine 8.", "АЗ-5 pressé. Les barres d'arrêt et les barres manuelles descendent.", "Signaux d'urgence : période sous 20 s, puissance au-dessus de 530 MW.", "Les pompes en ralentissement sont déconnectées.", "Le débit chute brutalement. Pression et niveau des ballons bondissent.", "Signal : hausse de pression dans l'espace réacteur. Les mécanismes des barres perdent leur alimentation.", "Barres arrêtées à 2,5 ou 3 m sur leurs 7 m de course. Fin de l'enregistrement."]};</script>
+<script src="../../static/data.js"></script>
+<script src="../../static/search-fr.js"></script>
+<script src="../../static/charts.js"></script>
+<script src="../../static/wiki.js"></script>
+</body>
+</html>

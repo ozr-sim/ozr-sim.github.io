@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>2. Water and pumps, ОЗР wiki</title>
+<meta name="claude:search" content="Prepare the feedwater, throttle four valves, start four pumps. Then fourteen hours in which they heat the circuit all by themselves.">
+<meta name="description" content="Prepare the feedwater, throttle four valves, start four pumps. Then fourteen hours in which they heat the circuit all by themselves.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="2. Water and pumps, ОЗР wiki">
+<meta property="og:description" content="Prepare the feedwater, throttle four valves, start four pumps. Then fourteen hours in which they heat the circuit all by themselves.">
+<link rel="alternate" hreflang="en" href="https://ozr-sim.github.io/ozr.github.io/wiki/start-up-2.html">
+<link rel="alternate" hreflang="fr" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/start-up-2.html">
+<link rel="alternate" hreflang="ru" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/start-up-2.html">
+<link rel="canonical" href="https://ozr-sim.github.io/ozr.github.io/wiki/start-up-2.html">
+<meta property="og:image" content="https://ozr-sim.github.io/ozr.github.io/static/img/share.jpg">
+<link rel="icon" href="../static/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../static/wiki.css">
+<link rel="stylesheet" href="../static/site.css">
+</head>
+<body class="wiki">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="sign" href="../index.html"><b>ОЗР</b></a>
+<button id="menu" aria-expanded="false" aria-controls="side">Contents</button><div class="find"><input id="find" type="search" placeholder="Search: ДРК, АЗ-5, period…" aria-label="Search the wiki" autocomplete="off"><div id="hits" hidden></div></div>
+<nav class="top" aria-label="Main"><a href="../index.html">The game</a><a href="../wiki/index.html" aria-current="page">Wiki</a></nav>
+<nav class="langs" aria-label="Language"><a href="../wiki/start-up-2.html" lang="en" hreflang="en" title="English" aria-current="true">EN</a><a href="../fr/wiki/start-up-2.html" lang="fr" hreflang="fr" title="Français">FR</a><a href="../ru/wiki/start-up-2.html" lang="ru" hreflang="ru" title="Русский">RU</a></nav>
+</header>
+<div class="room"><nav id="side" aria-label="Contents"><h2>Getting started</h2><ul><li><a href="index.html">Home</a></li><li><a href="simulator.html">The simulator</a></li><li><a href="launching.html">Launching the game</a></li><li><a href="controls.html">Controls and screen</a></li><li><a href="scenarios.html">Scenarios</a></li><li><a href="crew.html">The crew and the network</a></li><li><a href="time.html">Time</a></li></ul><h2>How the plant works</h2><ul><li><a href="plant.html">Overview</a></li><li><a href="reactor.html">The reactor</a></li><li><a href="rods.html">The rods</a></li><li><a href="ozr.html">ОЗР, the margin</a></li><li><a href="xenon.html">Xenon</a></li><li><a href="regulators.html">The regulators</a></li><li><a href="protections.html">The protections</a></li><li><a href="circuit.html">The main circuit</a></li><li><a href="steam.html">Steam and feedwater</a></li><li><a href="turbines.html">The turbines</a></li><li><a href="electricity.html">Electricity</a></li><li><a href="auxiliaries.html">The auxiliaries</a></li><li><a href="skala.html">SKALA</a></li><li><a href="alarms.html">Alarms</a></li></ul><h2>The room</h2><ul><li><a href="room.html">Tour of the room</a></li><li><a href="desk-a.html">Desk А</a></li><li><a href="desk-p.html">Desk П</a></li><li><a href="desk-t.html">Desk Т</a></li><li><a href="panels.html">Wall panels</a></li></ul><h2>Running the unit</h2><ul><li><a href="start-up.html">Start-up: the whole plan</a></li><li><a href="start-up-1.html">1. Restoring power</a></li><li><a href="start-up-2.html" aria-current="page">2. Water and pumps</a></li><li><a href="start-up-3.html">3. Going critical</a></li><li><a href="start-up-4.html">4. Nuclear heat-up</a></li><li><a href="start-up-5.html">5. The first turbine</a></li><li><a href="start-up-6.html">6. Up to 50 %</a></li><li><a href="at-power.html">At power</a></li><li><a href="shutdown.html">Planned shutdown</a></li><li><a href="pump-trip.html">Loss of a main pump</a></li><li><a href="26-april-1986.html">26 April 1986</a></li><li><a href="troubleshooting.html">When something goes wrong</a></li></ul><h2>Reference</h2><ul><li><a href="needles.html">Reading the needles</a></li><li><a href="glossary.html">Glossary and alphabet</a></li><li><a href="assumptions.html">Assumptions and limits</a></li></ul></nav><main id="main"><article><h1>2. Water and pumps</h1><p class="lead">Prepare the feedwater, throttle four valves, start four pumps. Then fourteen hours in which they heat the circuit all by themselves.</p><h2 id="feedwater-and-blowdown">Feedwater and blowdown</h2>
+<dl>
+<dt>Where</dt>
+<dd>4П for the pumps and the level, 3П for the blowdown.</dd>
+</dl>
+<figure><img src="../static/img/d4P.webp" alt="Desk 4П: feedwater" loading="lazy" width="1600" height="900"></figure>
+
+<ul>
+<li><label><input type="checkbox" id="k-demarrage-2-0"><span>4П, back row: «ПЭН-1». Its lamp goes from green to red.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-2-1"><span>4П, just to the right: «АВТ». The key stays turned, the level regulator works by itself.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-2-2"><span>4П: point at «УСТ». The tooltip must say 0 mm. If not, hold and drag.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-2-3"><span>4П: the four «ППВ» keys are already vertical, so open. These are the start-up valves.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-2-4"><span>3П, plate «СПиР»: «ПРОДУВКА». Its red lamp lights.</span></label></li>
+</ul>
+<dl>
+<dt>Check</dt>
+<dd>Level at 0. Feedwater flow at 0 too, and that is normal: it follows the steam, and there is none.</dd>
+</dl>
+<p><strong>Why the blowdown?</strong> Water expands as it heats. Without the «ПРОДУВКА» the level would rise throughout the heat-up.</p>
+<h2 id="setting-four-drk">Setting four ДРК</h2>
+<p>A pump started against a wide-open valve would deliver too much in a cold circuit. So you close the valves of the four pumps to 30 %, <strong>before</strong> starting them.</p>
+<dl>
+<dt>Where</dt>
+<dd>1А, blue panel with numbered keys, and the small green plate to its right.</dd>
+</dl>
+<figure><img src="../static/img/drk_zoom.webp" alt="Valve panel of 1А: the four keys to call and the control key are outlined in yellow, the two dials are on the green plate on the right" loading="lazy" width="1600" height="900"><figcaption>The four keys outlined on the left are 511, 512, 5311 and 5312. The key outlined on the right is the control. On the green plate, the upper dial is ИВ-4112, the lower one ИВ-4122.</figcaption></figure>
+
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Used to</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Keys 511, 5311, 512, 5312</td>
+<td>Call the valve of ГЦН-1, 5, 2, 6</td>
+</tr>
+<tr>
+<td>Key «ЗАКР. / ОТКР.»</td>
+<td>Close to the left, open to the right, for as long as you hold it</td>
+</tr>
+<tr>
+<td>ИВ-4112, <strong>upper</strong> dial</td>
+<td>Opening of the valve called, in %</td>
+</tr>
+<tr>
+<td>ИВ-4122, <strong>lower</strong> dial</td>
+<td>Flow of its pump</td>
+</tr>
+</tbody>
+</table></div>
+<p>For <strong>one</strong> valve:</p>
+<ul>
+<li><label><input type="checkbox" id="k-demarrage-2-5"><span>Make sure no numbered key is lit. If one is, «СБРОС».</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-2-6"><span>Click 511. It lights, ИВ-4112 rises to 100.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-2-7"><span>Hold «ЗАКР. / ОТКР.» and drag to the left. The needle comes down, it takes about forty seconds.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-2-8"><span>Release at 30. Gone too far? Drag to the right to reopen.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-2-9"><span>Click 511 again: it goes dark.</span></label></li>
+</ul>
+<p>Then the same for the other three:</p>
+<ul>
+<li><label><input type="checkbox" id="k-demarrage-2-10"><span>5311 to 30, then dark.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-2-11"><span>512 to 30, then dark.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-2-12"><span>5312 to 30, then dark.</span></label></li>
+</ul>
+<aside class="note"><strong>Pitfall</strong><div><p><strong>ИВ-4112 stays at 0 and the key does nothing?</strong> Two keys are lit, or none. The panel accepts <strong>only one valve at a time</strong>: calling all four together blocks the control and kills the dial. A small lamp says so, beside the plate «ВНИМАНИЕ! ВЫЗОВ ДВУХ И БОЛЕЕ АРМАТУР ЗАПРЕЩЕН». «СБРОС» cancels everything; start again with just one.</p></div></aside>
+
+<dl>
+<dt>Check</dt>
+<dd>Called up one by one, the four valves read 30.</dd>
+</dl>
+<p>Stay at ×1: with time sped up, the valve runs on while you are letting go.</p>
+<h2 id="starting-four-gcn">Starting four ГЦН</h2>
+<dl>
+<dt>Where</dt>
+<dd>2П, block of eight keys, a flow dial above each.</dd>
+</dl>
+<figure><img src="../static/img/mcp.webp" alt="Desk 2П, pump keys outlined" loading="lazy" width="1600" height="900"></figure>
+
+<p>You alternate the loops to keep the circuit balanced, and wait between two pumps: each start draws six times the normal current.</p>
+<ul>
+<li><label><input type="checkbox" id="k-demarrage-2-13"><span>«ГЦН-1». Red lamp, the flow settles at 43 or 44.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-2-14"><span>Thirty seconds, then «ГЦН-5».</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-2-15"><span>Thirty seconds, then «ГЦН-2».</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-2-16"><span>Thirty seconds, then «ГЦН-6».</span></label></li>
+</ul>
+<dl>
+<dt>Check</dt>
+<dd>Four flows at 43 or 44, that is 4,400 m³/h. Level at 0. Third objective ticked.</dd>
+</dl>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>You see</th>
+<th>Cause</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Flow well above 44</td>
+<td>ДРК too far open, bring it back to 30</td>
+</tr>
+<tr>
+<td>The pump stops at once</td>
+<td>Its 6 kV section is dead</td>
+</tr>
+<tr>
+<td>Flow stays at 0, red lamp</td>
+<td>ДРК fully closed, or a valve of the pump is closed</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="heating-with-the-pumps">Heating with the pumps</h2>
+<p>The friction of the churning water is enough to heat a circuit of 1,300 m³. Nothing to operate for fourteen hours.</p>
+<ul>
+<li><label><input type="checkbox" id="k-demarrage-2-17"><span>F5.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-2-18"><span>Read the temperature on 5П: 10, that is 30 °C.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-2-19"><span>Go to ×100. Count nine minutes, more if the computer cannot keep up.</span></label></li>
+</ul>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Since the pumps started</th>
+<th>Needle</th>
+<th>Temperature</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2 h</td>
+<td>15</td>
+<td>45 °C</td>
+</tr>
+<tr>
+<td>5 h</td>
+<td>22</td>
+<td>66 °C</td>
+</tr>
+<tr>
+<td>8 h</td>
+<td>29</td>
+<td>87 °C</td>
+</tr>
+<tr>
+<td>11 h</td>
+<td>35</td>
+<td>105 °C</td>
+</tr>
+<tr>
+<td>14 h</td>
+<td>40</td>
+<td>120 °C</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><label><input type="checkbox" id="k-demarrage-2-20"><span>At 40, return to ×1.</span></label></li>
+</ul>
+<dl>
+<dt>Check</dt>
+<dd>Needle at 40, pressure at 2 kgf/cm², level at 0, four pumps running.</dd>
+</dl>
+<p><strong>To save two hours (optional).</strong> The simulated crew reopens the ДРК a little as the heat-up goes on, to keep 7.4 °C per hour to the end. You can do the same if the needle gains less than two and a half divisions in an hour. It is all done with the mouse on 1А, on the <a href="start-up-2.html#setting-four-drk">valve panel</a>:</p>
+<ul>
+<li><label><input type="checkbox" id="k-demarrage-2-21"><span>Return to ×1: with time sped up, the valve runs too far.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-2-22"><span>No numbered key lit. If one is, «СБРОС».</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-2-23"><span>Click 511. ИВ-4112, upper dial, shows its opening.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-2-24"><span>Hold «ЗАКР. / ОТКР.» and drag to the <strong>right</strong>: three seconds open it by 5 %. Release at 35.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-2-25"><span>Click 511 again: it goes dark.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-2-26"><span>The same for 5311, 512 and 5312, to the same opening.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-2-27"><span>Call them up one by one: on ИВ-4122, lower dial, the four flows must stay close to each other.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-2-28"><span>Return to ×100.</span></label></li>
+</ul>
+<p>The heat-up slows as it climbs: the hot circuit loses more heat to the compartments. If you are behind the table, look for a stopped pump.</p>
+<p>Use the time: SKALA is now running. Call up a value to <a href="skala.html#calling-up-a-value">get used to its keyboard</a>.</p><nav class="near" aria-label="Neighbouring pages"><a href="start-up-1.html"><span>Previous page</span>1. Restoring power</a><a href="start-up-3.html"><span>Next page</span>3. Going critical</a></nav></article></main></div><dialog id="big"><button>Close</button><img alt=""></dialog>
+<footer><p>Independent and unofficial, with no link to any operator, vendor or agency. Neither a training tool nor a safety reference.</p><p>Core map: <a href="https://commons.wikimedia.org/wiki/File:RBMK_Reaktor_ChNPP-4.svg">RBMK Reaktor ChNPP-4</a>, Wikimedia Commons, public domain. Events of 26 April 1986: INSAG-7, IAEA.</p></footer>
+<script>window.T={"none": "Nothing found. Try a shorter word, or the Russian name on the plate.", "untick": "Untick the whole page", "table": "Values as a table", "time": "Time", "sep": ": ", "units": {"% du nominal": "% of rated", "barres": "rods", "% de réactivité absorbée": "% of reactivity absorbed", "tr/min": "rpm"}, "names": {"Température du circuit": "Circuit temperature", "Pression des séparateurs": "Separator pressure", "Puissance du réacteur": "Reactor power", "Puissance électrique": "Electrical power", "Ouverture de la БРУ-К": "Opening of the БРУ-К", "Marge ОЗР": "ОЗР margin", "Après un arrêt depuis 100 %": "After a shutdown from 100 %", "Après une baisse de 100 à 50 %": "After a reduction from 100 to 50 %"}, "press": "{mpa} MPa, water at {t} °C, needle of 5П at {n}", "point": "Point at a rod to read its position.", "cell": "Cell {x}-{y}, {role}{pos}", "into": ", {m} m into the core", "out": ", fully withdrawn", "role": {"green": "manual, local or shutdown rod", "red": "automatic regulator rod", "yellow": "short rod, enters from below", "blue": "flux detector"}, "again": "Return to 01:22:30", "events": ["About 200 MW thermal. Four main pumps are running down with turbine 8.", "АЗ-5 pressed. Shutdown and manual rods start down.", "Emergency signals: period under 20 s, power above 530 MW.", "The run-down pumps disconnect.", "Coolant flow falls sharply. Drum pressure and level jump.", "Signal: pressure rise in the reactor space. Rod drives lose power.", "Rods stopped 2.5 to 3 m into their 7 m travel. End of record."]};</script>
+<script src="../static/data.js"></script>
+<script src="../static/search-en.js"></script>
+<script src="../static/charts.js"></script>
+<script src="../static/wiki.js"></script>
+</body>
+</html>

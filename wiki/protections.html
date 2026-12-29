@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The protections, ОЗР wiki</title>
+<meta name="claude:search" content="What stops the reactor, what slows it down, and why a reset may be refused without a word.">
+<meta name="description" content="What stops the reactor, what slows it down, and why a reset may be refused without a word.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="The protections, ОЗР wiki">
+<meta property="og:description" content="What stops the reactor, what slows it down, and why a reset may be refused without a word.">
+<link rel="alternate" hreflang="en" href="https://ozr-sim.github.io/ozr.github.io/wiki/protections.html">
+<link rel="alternate" hreflang="fr" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/protections.html">
+<link rel="alternate" hreflang="ru" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/protections.html">
+<link rel="canonical" href="https://ozr-sim.github.io/ozr.github.io/wiki/protections.html">
+<meta property="og:image" content="https://ozr-sim.github.io/ozr.github.io/static/img/share.jpg">
+<link rel="icon" href="../static/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../static/wiki.css">
+<link rel="stylesheet" href="../static/site.css">
+</head>
+<body class="wiki">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="sign" href="../index.html"><b>ОЗР</b></a>
+<button id="menu" aria-expanded="false" aria-controls="side">Contents</button><div class="find"><input id="find" type="search" placeholder="Search: ДРК, АЗ-5, period…" aria-label="Search the wiki" autocomplete="off"><div id="hits" hidden></div></div>
+<nav class="top" aria-label="Main"><a href="../index.html">The game</a><a href="../wiki/index.html" aria-current="page">Wiki</a></nav>
+<nav class="langs" aria-label="Language"><a href="../wiki/protections.html" lang="en" hreflang="en" title="English" aria-current="true">EN</a><a href="../fr/wiki/protections.html" lang="fr" hreflang="fr" title="Français">FR</a><a href="../ru/wiki/protections.html" lang="ru" hreflang="ru" title="Русский">RU</a></nav>
+</header>
+<div class="room"><nav id="side" aria-label="Contents"><h2>Getting started</h2><ul><li><a href="index.html">Home</a></li><li><a href="simulator.html">The simulator</a></li><li><a href="launching.html">Launching the game</a></li><li><a href="controls.html">Controls and screen</a></li><li><a href="scenarios.html">Scenarios</a></li><li><a href="crew.html">The crew and the network</a></li><li><a href="time.html">Time</a></li></ul><h2>How the plant works</h2><ul><li><a href="plant.html">Overview</a></li><li><a href="reactor.html">The reactor</a></li><li><a href="rods.html">The rods</a></li><li><a href="ozr.html">ОЗР, the margin</a></li><li><a href="xenon.html">Xenon</a></li><li><a href="regulators.html">The regulators</a></li><li><a href="protections.html" aria-current="page">The protections</a></li><li><a href="circuit.html">The main circuit</a></li><li><a href="steam.html">Steam and feedwater</a></li><li><a href="turbines.html">The turbines</a></li><li><a href="electricity.html">Electricity</a></li><li><a href="auxiliaries.html">The auxiliaries</a></li><li><a href="skala.html">SKALA</a></li><li><a href="alarms.html">Alarms</a></li></ul><h2>The room</h2><ul><li><a href="room.html">Tour of the room</a></li><li><a href="desk-a.html">Desk А</a></li><li><a href="desk-p.html">Desk П</a></li><li><a href="desk-t.html">Desk Т</a></li><li><a href="panels.html">Wall panels</a></li></ul><h2>Running the unit</h2><ul><li><a href="start-up.html">Start-up: the whole plan</a></li><li><a href="start-up-1.html">1. Restoring power</a></li><li><a href="start-up-2.html">2. Water and pumps</a></li><li><a href="start-up-3.html">3. Going critical</a></li><li><a href="start-up-4.html">4. Nuclear heat-up</a></li><li><a href="start-up-5.html">5. The first turbine</a></li><li><a href="start-up-6.html">6. Up to 50 %</a></li><li><a href="at-power.html">At power</a></li><li><a href="shutdown.html">Planned shutdown</a></li><li><a href="pump-trip.html">Loss of a main pump</a></li><li><a href="26-april-1986.html">26 April 1986</a></li><li><a href="troubleshooting.html">When something goes wrong</a></li></ul><h2>Reference</h2><ul><li><a href="needles.html">Reading the needles</a></li><li><a href="glossary.html">Glossary and alphabet</a></li><li><a href="assumptions.html">Assumptions and limits</a></li></ul></nav><main id="main"><article><h1>The protections</h1><p class="lead">What stops the reactor, what slows it down, and why a reset may be refused without a word.</p><h2 id="az-5-the-emergency-shutdown">АЗ-5, the emergency shutdown</h2>
+<p>All the rods go down. The АЗ-5 is triggered by the button (4А, sealed box) or by one of these causes:</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Cause</th>
+<th>Setpoint</th>
+<th>Armed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Overpower</td>
+<td>setpoint + 10 %, or 110 %</td>
+<td>always</td>
+</tr>
+<tr>
+<td>Short period</td>
+<td>less than 20 s</td>
+<td>below 6 %, or with a regulator in service</td>
+</tr>
+<tr>
+<td>Drum level very low</td>
+<td>−1,100 mm</td>
+<td>always</td>
+</tr>
+<tr>
+<td>Level low</td>
+<td>−600 mm</td>
+<td>level key on “low power”</td>
+</tr>
+<tr>
+<td>Main pumps</td>
+<td>fewer than 2 running in one loop</td>
+<td>above 6 %</td>
+</tr>
+<tr>
+<td>Feedwater lost</td>
+<td>less than half the demand for 8 s</td>
+<td>above 60 %</td>
+</tr>
+<tr>
+<td>Own needs lost</td>
+<td>all four 6 kV sections dead</td>
+<td>always</td>
+</tr>
+<tr>
+<td>Both turbines tripped</td>
+<td>stop valves closed</td>
+<td>after 100 MW, unless blocked with «АЗ ТГ»</td>
+</tr>
+<tr>
+<td>Reduction without a regulator</td>
+<td>АЗ-1 to АЗ-3 or УСМ with no regulator</td>
+<td>always</td>
+</tr>
+<tr>
+<td>Rod cooling</td>
+<td>lost for 3 min</td>
+<td>always</td>
+</tr>
+<tr>
+<td>Pressure in the compartments</td>
+<td>bubbler pool boiling</td>
+<td>always</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first window to light names the cause.</p>
+<h2 id="resetting-the-az-5">Resetting the АЗ-5</h2>
+<p>The «СЪЕМ БАЗ» key on 4А (or «СЪЕМ АЗ» beside it) resets only if <strong>two</strong> conditions are met:</p>
+<ol>
+<li>no cause is still present;</li>
+<li>at least forty seconds have passed since the trip.</li>
+</ol>
+<aside class="note"><strong>Pitfall</strong><div><p>Otherwise the key does nothing, and <strong>the game does not say why</strong>. In a cold start-up, the usual cause is the loss of own needs: the eight breakers of the <em>room</em> are closed, but not the eleven breakers of the <em>electrical board</em>. See <a href="start-up-1.html#energising-the-own-needs">Energising the own needs</a>.</p></div></aside>
+
+<h2 id="az-1-az-2-az-3-reducing-without-stopping">АЗ-1, АЗ-2, АЗ-3: reducing without stopping</h2>
+<p>The setpoint falls by 2 % per second to a target. A regulator must be in service.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Protection</th>
+<th>Target</th>
+<th>Triggered by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>АЗ-1</td>
+<td>60 %</td>
+<td>fewer than 3 ГЦН in one loop, feedwater below 75 % of demand, level at −600 mm at power</td>
+</tr>
+<tr>
+<td>АЗ-2</td>
+<td>50 %</td>
+<td>one turbine tripped</td>
+</tr>
+<tr>
+<td>АЗ-3</td>
+<td>20 %</td>
+<td>its button only, for lack of a known cause in the sources</td>
+</tr>
+</tbody>
+</table></div>
+<p>A reduction takes place only if the setpoint was above the target.</p>
+<h2 id="laz-the-local-protection">ЛАЗ, the local protection</h2>
+<p>Above 10 % power, each ЛАР zone is compared with its setpoint. If it exceeds it by 10 % of rated power, its two protection rods go in one after the other until the signal clears. <strong>They do not come back out by themselves</strong>: withdrawing them is up to you.</p>
+<p>«ЗАВЫШ. УСТ. ЛАЗ» on 4А raises this threshold to 20 %.</p>
+<h2 id="the-three-keys-of-5p">The three keys of 5П</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Normal position</th>
+<th>Change it when</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>«УРОВЕНЬ»</td>
+<td>straight at power, turned at low power</td>
+<td>around 60 %, on the way up and on the way down</td>
+</tr>
+<tr>
+<td>«АЗ ТГ»</td>
+<td>straight: protection active</td>
+<td>turned before tripping both turbines in the planned shutdown</td>
+</tr>
+<tr>
+<td>«ГАЗ»</td>
+<td>straight: helium and nitrogen</td>
+<td>turned: nitrogen alone, the graphite runs hotter</td>
+</tr>
+</tbody>
+</table></div>
+<p>The level key does not change by itself. Left on “power” at low load, it deprives you of the −600 mm protection. That is what happened on 26 April 1986.</p><nav class="near" aria-label="Neighbouring pages"><a href="regulators.html"><span>Previous page</span>The power regulators</a><a href="circuit.html"><span>Next page</span>The main circuit</a></nav></article></main></div><dialog id="big"><button>Close</button><img alt=""></dialog>
+<footer><p>Independent and unofficial, with no link to any operator, vendor or agency. Neither a training tool nor a safety reference.</p><p>Core map: <a href="https://commons.wikimedia.org/wiki/File:RBMK_Reaktor_ChNPP-4.svg">RBMK Reaktor ChNPP-4</a>, Wikimedia Commons, public domain. Events of 26 April 1986: INSAG-7, IAEA.</p></footer>
+<script>window.T={"none": "Nothing found. Try a shorter word, or the Russian name on the plate.", "untick": "Untick the whole page", "table": "Values as a table", "time": "Time", "sep": ": ", "units": {"% du nominal": "% of rated", "barres": "rods", "% de réactivité absorbée": "% of reactivity absorbed", "tr/min": "rpm"}, "names": {"Température du circuit": "Circuit temperature", "Pression des séparateurs": "Separator pressure", "Puissance du réacteur": "Reactor power", "Puissance électrique": "Electrical power", "Ouverture de la БРУ-К": "Opening of the БРУ-К", "Marge ОЗР": "ОЗР margin", "Après un arrêt depuis 100 %": "After a shutdown from 100 %", "Après une baisse de 100 à 50 %": "After a reduction from 100 to 50 %"}, "press": "{mpa} MPa, water at {t} °C, needle of 5П at {n}", "point": "Point at a rod to read its position.", "cell": "Cell {x}-{y}, {role}{pos}", "into": ", {m} m into the core", "out": ", fully withdrawn", "role": {"green": "manual, local or shutdown rod", "red": "automatic regulator rod", "yellow": "short rod, enters from below", "blue": "flux detector"}, "again": "Return to 01:22:30", "events": ["About 200 MW thermal. Four main pumps are running down with turbine 8.", "АЗ-5 pressed. Shutdown and manual rods start down.", "Emergency signals: period under 20 s, power above 530 MW.", "The run-down pumps disconnect.", "Coolant flow falls sharply. Drum pressure and level jump.", "Signal: pressure rise in the reactor space. Rod drives lose power.", "Rods stopped 2.5 to 3 m into their 7 m travel. End of record."]};</script>
+<script src="../static/data.js"></script>
+<script src="../static/search-en.js"></script>
+<script src="../static/charts.js"></script>
+<script src="../static/wiki.js"></script>
+</body>
+</html>

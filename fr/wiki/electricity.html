@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>L&#x27;électricité de la tranche, Wiki ОЗР</title>
+<meta name="claude:search" content="La centrale consomme plusieurs dizaines de mégawatts pour elle-même. Sans eux, plus de pompes, donc plus de réacteur.">
+<meta name="description" content="La centrale consomme plusieurs dizaines de mégawatts pour elle-même. Sans eux, plus de pompes, donc plus de réacteur.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="L&#x27;électricité de la tranche, Wiki ОЗР">
+<meta property="og:description" content="La centrale consomme plusieurs dizaines de mégawatts pour elle-même. Sans eux, plus de pompes, donc plus de réacteur.">
+<link rel="alternate" hreflang="en" href="https://ozr-sim.github.io/ozr.github.io/wiki/electricity.html">
+<link rel="alternate" hreflang="fr" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/electricity.html">
+<link rel="alternate" hreflang="ru" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/electricity.html">
+<link rel="canonical" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/electricity.html">
+<meta property="og:image" content="https://ozr-sim.github.io/ozr.github.io/static/img/share.jpg">
+<link rel="icon" href="../../static/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../static/wiki.css">
+<link rel="stylesheet" href="../../static/site.css">
+</head>
+<body class="wiki">
+<a class="skip" href="#main">Aller au contenu</a>
+<header>
+<a class="sign" href="../index.html"><b>ОЗР</b></a>
+<button id="menu" aria-expanded="false" aria-controls="side">Sommaire</button><div class="find"><input id="find" type="search" placeholder="Chercher : ДРК, АЗ-5, période…" aria-label="Chercher dans le wiki" autocomplete="off"><div id="hits" hidden></div></div>
+<nav class="top" aria-label="Principale"><a href="../index.html">Le jeu</a><a href="../wiki/index.html" aria-current="page">Wiki</a></nav>
+<nav class="langs" aria-label="Langue"><a href="../../wiki/electricity.html" lang="en" hreflang="en" title="English">EN</a><a href="../../fr/wiki/electricity.html" lang="fr" hreflang="fr" title="Français" aria-current="true">FR</a><a href="../../ru/wiki/electricity.html" lang="ru" hreflang="ru" title="Русский">RU</a></nav>
+</header>
+<div class="room"><nav id="side" aria-label="Sommaire"><h2>Commencer</h2><ul><li><a href="index.html">Accueil</a></li><li><a href="simulator.html">Le simulateur</a></li><li><a href="launching.html">Lancer le jeu</a></li><li><a href="controls.html">Commandes et écran</a></li><li><a href="scenarios.html">Scénarios</a></li><li><a href="crew.html">L'équipe et le réseau</a></li><li><a href="time.html">Le temps</a></li></ul><h2>Comment marche la centrale</h2><ul><li><a href="plant.html">Vue d'ensemble</a></li><li><a href="reactor.html">Le réacteur</a></li><li><a href="rods.html">Les barres</a></li><li><a href="ozr.html">ОЗР, la marge</a></li><li><a href="xenon.html">Le xénon</a></li><li><a href="regulators.html">Les régulateurs</a></li><li><a href="protections.html">Les protections</a></li><li><a href="circuit.html">Le circuit principal</a></li><li><a href="steam.html">Vapeur et eau alimentaire</a></li><li><a href="turbines.html">Les turbines</a></li><li><a href="electricity.html" aria-current="page">L'électricité</a></li><li><a href="auxiliaries.html">Les auxiliaires</a></li><li><a href="skala.html">SKALA</a></li><li><a href="alarms.html">Les alarmes</a></li></ul><h2>La salle</h2><ul><li><a href="room.html">Tour de la salle</a></li><li><a href="desk-a.html">Pupitre А</a></li><li><a href="desk-p.html">Pupitre П</a></li><li><a href="desk-t.html">Pupitre Т</a></li><li><a href="panels.html">Panneaux muraux</a></li></ul><h2>Conduire</h2><ul><li><a href="start-up.html">Démarrage : plan d'ensemble</a></li><li><a href="start-up-1.html">1. Remettre sous tension</a></li><li><a href="start-up-2.html">2. L'eau et les pompes</a></li><li><a href="start-up-3.html">3. La divergence</a></li><li><a href="start-up-4.html">4. La chauffe nucléaire</a></li><li><a href="start-up-5.html">5. Le premier groupe</a></li><li><a href="start-up-6.html">6. Jusqu'à 50 %</a></li><li><a href="at-power.html">En puissance</a></li><li><a href="shutdown.html">L'arrêt programmé</a></li><li><a href="pump-trip.html">Perte d'une pompe principale</a></li><li><a href="26-april-1986.html">26 avril 1986</a></li><li><a href="troubleshooting.html">Quand ça ne va pas</a></li></ul><h2>Référence</h2><ul><li><a href="needles.html">Lire les aiguilles</a></li><li><a href="glossary.html">Glossaire et alphabet</a></li><li><a href="assumptions.html">Hypothèses et limites</a></li></ul></nav><main id="main"><article><h1>L'électricité de la tranche</h1><p class="lead">La centrale consomme plusieurs dizaines de mégawatts pour elle-même. Sans eux, plus de pompes, donc plus de réacteur.</p><figure class="wide-svg"><svg viewBox="0 0 1000 440" role="img" aria-label="Schéma unifilaire simplifié : alternateurs et réserve vers les quatre sections 6 kV, puis les trois sections secourues, le 0,4 kV et la batterie"><g stroke-width="6" stroke="var(--pipe)"><path d="M60 40H560M760 40H940"/><path d="M90 200H230M270 200H410M450 200H590M630 200H770"/><path d="M90 300H230M270 300H410M450 300H590"/><path d="M90 380H230M450 380H590M700 380H860"/><path d="M700 130H940"/></g><g stroke="var(--ink)" stroke-width="2" fill="none"><path d="M170 40V70M170 110V150M170 150H120V200M170 150H300V200M480 40V70M480 110V150M480 150H480V200M480 150H660V200"/><path d="M860 40V130"/><path d="M160 300V200M340 300V200M520 300V200M160 380V300M520 380V300M230 380H270V412H690V380H700"/></g><g stroke="var(--steam)" stroke-width="2" stroke-dasharray="6 5" fill="none"><path d="M720 130V168H200V200M740 130V174H380V200M760 130V180H560V200M780 130V186H740V200"/></g><g fill="var(--plate)" stroke="var(--ink)" stroke-width="2"><circle cx="170" cy="90" r="20"/><circle cx="480" cy="90" r="20"/><circle cx="215" cy="330" r="15"/><circle cx="395" cy="330" r="15"/><circle cx="575" cy="330" r="15"/></g><path d="M215 315V300M395 315V300M575 315V300" stroke="var(--ink)" stroke-width="2"/><g class="svg-t"><text x="60" y="28">Réseau 750 kV</text><text x="760" y="28">Réseau 330 kV</text><text x="200" y="96">Г-7, ТГ-7</text><text x="510" y="96">Г-8, ТГ-8</text><text x="872" y="92">РТСН</text><text x="874" y="122">МР-6</text><text x="90" y="222">7РА</text><text x="270" y="222">7РБ</text><text x="450" y="222">8РА</text><text x="630" y="222">8РБ</text><text x="90" y="322">7РНА</text><text x="270" y="322">7РНБ</text><text x="450" y="322">8РНА</text><text x="90" y="402">0,4 kV, 0,4-7</text><text x="450" y="402">0,4-8</text><text x="704" y="402">Continu 220 V, batterie</text></g><g class="svg-s"><text x="236" y="340">ДГ-1</text><text x="416" y="340">ДГ-3</text><text x="596" y="340">ДГ-2</text><text x="790" y="205">sections de travail, 6 kV</text><text x="640" y="305">sections secourues, 6 kV</text><text x="300" y="428">chargeur ЗУ</text></g></svg><figcaption>Trait plein : arrivées normales. Pointillé : arrivées de réserve, seules utilisées au démarrage à froid.</figcaption></figure>
+
+<h2 id="trois-sources">Trois sources</h2>
+<p><strong>Les alternateurs.</strong> En marche, chaque groupe alimente ses deux sections de travail par les disjoncteurs Т-7РА, Т-7РБ, Т-8РА, Т-8РБ.</p>
+<p><strong>Le réseau 330 kV.</strong> Le transformateur de secours РТСН alimente la barre МР-6, puis les sections par les disjoncteurs Р-7РА, Р-7РБ, Р-8РА, Р-8РБ. C'est la source du démarrage à froid.</p>
+<p><strong>Les diesels</strong> ДГ-1 à ДГ-3 pour les trois sections secourues, prêts en 45 s. Et une <strong>batterie</strong> qui tient le tableau continu une demi-heure.</p>
+<h2 id="le-transfert-automatique-avr">Le transfert automatique АВР</h2>
+<p>Chaque section a sa clé АВР. Armée, elle bascule la section sur sa réserve en 1,5 s quand l'arrivée normale est perdue. Pour les sections secourues, elle démarre aussi le diesel. Les sept clés doivent rester tournées.</p>
+<h2 id="quand-la-tension-baisse">Quand la tension baisse</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Tension de la section</th>
+<th>Effet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sous 70 % pendant 0,5 s</td>
+<td>Les gros moteurs les moins importants sont délestés, puis relancés par paliers</td>
+</tr>
+<tr>
+<td>Sous 50 % pendant 9 s</td>
+<td>Les pompes principales et alimentaires déclenchent : à relancer à la main, une par une</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="tableau-electrique-ou-pupitres-6t-et-7t">Tableau électrique, ou pupitres 6Т et 7Т</h2>
+<figure><img src="../../static/img/elec_board.webp" alt="Tableau électrique 1Э / 2Э : à gauche et au centre le schéma, à droite les synchronoscopes et les disjoncteurs de la salle" loading="lazy" width="1600" height="900"></figure>
+
+<p>Les mêmes disjoncteurs se manœuvrent aux deux endroits. <strong>Clé dans l'axe de sa ligne et voyant rouge : fermé. En travers et voyant vert : ouvert.</strong> Rouge veut dire sous tension, pas danger.</p>
+<h2 id="les-huit-disjoncteurs-de-la-salle">Les huit disjoncteurs de la salle</h2>
+<figure><img src="../../static/img/circuits.webp" alt="Panneau de droite du tableau électrique, la rangée de huit disjoncteurs" loading="lazy" width="1600" height="900"></figure>
+
+<p>Ils sont à part, sur le panneau de droite, au-dessus du bouton rouge МПА. Ils n'alimentent que la salle, jamais la centrale.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Plaque</th>
+<th>Ce qu'il coupe</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>«ОСВЕЩ.»</td>
+<td>L'éclairage normal</td>
+</tr>
+<tr>
+<td>«1Э 2Э»</td>
+<td>Les voyants du tableau électrique</td>
+</tr>
+<tr>
+<td>«ПАНЕЛИ»</td>
+<td>Voyants, synoptiques et cartogramme des panneaux muraux</td>
+</tr>
+<tr>
+<td>«ПУЛЬТ А», «П», «Т»</td>
+<td>Voyants, indicateurs lumineux et alarmes sonores du pupitre</td>
+</tr>
+<tr>
+<td>«СКАЛА»</td>
+<td>Le calculateur. Il redémarre en quatre minutes</td>
+</tr>
+<tr>
+<td>«ВЕНТ.»</td>
+<td>La ventilation et son bruit de fond</td>
+</tr>
+</tbody>
+</table></div>
+<p>Pupitre coupé, les aiguilles se lisent encore et les clés agissent toujours. Mais vous n'avez plus ni voyant ni alarme.</p>
+<h2 id="l-eclairage-de-secours">L'éclairage de secours</h2>
+<figure><img src="../../static/img/emerg.webp" alt="La salle sous l&#x27;éclairage de secours" loading="lazy" width="1600" height="900"></figure>
+
+<p>Quatre lampes s'allument seules quand l'éclairage normal est coupé ou perd son alimentation. Ce sont les seules sans disjoncteur.</p><nav class="near" aria-label="Pages voisines"><a href="turbines.html"><span>Page précédente</span>Les turbines</a><a href="auxiliaries.html"><span>Page suivante</span>Les auxiliaires</a></nav></article></main></div><dialog id="big"><button>Fermer</button><img alt=""></dialog>
+<footer><p>Projet indépendant et non officiel, sans lien avec un exploitant, un constructeur ou un organisme. Ni outil de formation, ni référence de sûreté.</p><p>Carte du cœur : <a href="https://commons.wikimedia.org/wiki/File:RBMK_Reaktor_ChNPP-4.svg">RBMK Reaktor ChNPP-4</a>, Wikimedia Commons, domaine public. Événements du 26 avril 1986 : INSAG-7, AIEA.</p></footer>
+<script>window.T={"none": "Rien trouvé. Essayez un mot plus court, ou le nom russe de la plaque.", "untick": "Décocher toute la page", "table": "Valeurs en tableau", "time": "Temps", "sep": " : ", "units": {}, "names": {}, "press": "{mpa} MPa, eau à {t} °C, aiguille du 5П à {n}", "point": "Pointez une barre pour lire sa position.", "cell": "Cellule {x}-{y}, {role}{pos}", "into": ", insérée de {m} m", "out": ", entièrement sortie", "role": {"green": "barre manuelle, locale ou d'arrêt", "red": "barre de régulateur automatique", "yellow": "barre courte, entre par le bas", "blue": "détecteur de flux"}, "again": "Revenir à 01:22:30", "events": ["Environ 200 MW thermiques. Quatre pompes principales ralentissent avec la turbine 8.", "АЗ-5 pressé. Les barres d'arrêt et les barres manuelles descendent.", "Signaux d'urgence : période sous 20 s, puissance au-dessus de 530 MW.", "Les pompes en ralentissement sont déconnectées.", "Le débit chute brutalement. Pression et niveau des ballons bondissent.", "Signal : hausse de pression dans l'espace réacteur. Les mécanismes des barres perdent leur alimentation.", "Barres arrêtées à 2,5 ou 3 m sur leurs 7 m de course. Fin de l'enregistrement."]};</script>
+<script src="../../static/data.js"></script>
+<script src="../../static/search-fr.js"></script>
+<script src="../../static/charts.js"></script>
+<script src="../../static/wiki.js"></script>
+</body>
+</html>

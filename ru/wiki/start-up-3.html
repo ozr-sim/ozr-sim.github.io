@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>3. Выход в критическое состояние, Вики ОЗР</title>
+<meta name="claude:search" content="Взвести защиту, затем по одному извлечь около сотни стержней, пока реакция не станет поддерживать себя сама. Три часа терпения.">
+<meta name="description" content="Взвести защиту, затем по одному извлечь около сотни стержней, пока реакция не станет поддерживать себя сама. Три часа терпения.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="3. Выход в критическое состояние, Вики ОЗР">
+<meta property="og:description" content="Взвести защиту, затем по одному извлечь около сотни стержней, пока реакция не станет поддерживать себя сама. Три часа терпения.">
+<link rel="alternate" hreflang="en" href="https://ozr-sim.github.io/ozr.github.io/wiki/start-up-3.html">
+<link rel="alternate" hreflang="fr" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/start-up-3.html">
+<link rel="alternate" hreflang="ru" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/start-up-3.html">
+<link rel="canonical" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/start-up-3.html">
+<meta property="og:image" content="https://ozr-sim.github.io/ozr.github.io/static/img/share.jpg">
+<link rel="icon" href="../../static/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../static/wiki.css">
+<link rel="stylesheet" href="../../static/site.css">
+</head>
+<body class="wiki">
+<a class="skip" href="#main">К содержимому</a>
+<header>
+<a class="sign" href="../index.html"><b>ОЗР</b></a>
+<button id="menu" aria-expanded="false" aria-controls="side">Содержание</button><div class="find"><input id="find" type="search" placeholder="Поиск: ДРК, АЗ-5, период…" aria-label="Поиск по вики" autocomplete="off"><div id="hits" hidden></div></div>
+<nav class="top" aria-label="Основное меню"><a href="../index.html">Игра</a><a href="../wiki/index.html" aria-current="page">Вики</a></nav>
+<nav class="langs" aria-label="Язык"><a href="../../wiki/start-up-3.html" lang="en" hreflang="en" title="English">EN</a><a href="../../fr/wiki/start-up-3.html" lang="fr" hreflang="fr" title="Français">FR</a><a href="../../ru/wiki/start-up-3.html" lang="ru" hreflang="ru" title="Русский" aria-current="true">RU</a></nav>
+</header>
+<div class="room"><nav id="side" aria-label="Содержание"><h2>С чего начать</h2><ul><li><a href="index.html">Главная</a></li><li><a href="simulator.html">Симулятор</a></li><li><a href="launching.html">Запуск игры</a></li><li><a href="controls.html">Управление и экран</a></li><li><a href="scenarios.html">Сценарии</a></li><li><a href="crew.html">Смена и сеть</a></li><li><a href="time.html">Время</a></li></ul><h2>Как работает блок</h2><ul><li><a href="plant.html">Общий обзор</a></li><li><a href="reactor.html">Реактор</a></li><li><a href="rods.html">Стержни</a></li><li><a href="ozr.html">ОЗР</a></li><li><a href="xenon.html">Ксенон</a></li><li><a href="regulators.html">Регуляторы</a></li><li><a href="protections.html">Защиты</a></li><li><a href="circuit.html">Главный контур</a></li><li><a href="steam.html">Пар и питательная вода</a></li><li><a href="turbines.html">Турбины</a></li><li><a href="electricity.html">Электрика</a></li><li><a href="auxiliaries.html">Вспомогательные системы</a></li><li><a href="skala.html">СКАЛА</a></li><li><a href="alarms.html">Сигнализация</a></li></ul><h2>Помещение</h2><ul><li><a href="room.html">Обзор помещения</a></li><li><a href="desk-a.html">Пульт А</a></li><li><a href="desk-p.html">Пульт П</a></li><li><a href="desk-t.html">Пульт Т</a></li><li><a href="panels.html">Настенные панели</a></li></ul><h2>Управление блоком</h2><ul><li><a href="start-up.html">Пуск: общий план</a></li><li><a href="start-up-1.html">1. Подать напряжение</a></li><li><a href="start-up-2.html">2. Вода и насосы</a></li><li><a href="start-up-3.html" aria-current="page">3. Критическое состояние</a></li><li><a href="start-up-4.html">4. Ядерный разогрев</a></li><li><a href="start-up-5.html">5. Первая турбина</a></li><li><a href="start-up-6.html">6. До 50 %</a></li><li><a href="at-power.html">На мощности</a></li><li><a href="shutdown.html">Плановый останов</a></li><li><a href="pump-trip.html">Потеря ГЦН</a></li><li><a href="26-april-1986.html">26 апреля 1986 года</a></li><li><a href="troubleshooting.html">Если что-то пошло не так</a></li></ul><h2>Справочник</h2><ul><li><a href="needles.html">Как читать приборы</a></li><li><a href="glossary.html">Глоссарий</a></li><li><a href="assumptions.html">Допущения и ограничения</a></li></ul></nav><main id="main"><article><h1>3. Выход в критическое состояние</h1><p class="lead">Взвести защиту, затем по одному извлечь около сотни стержней, пока реакция не станет поддерживать себя сама. Три часа терпения.</p><h2 id="peremestit-sterzhen">Переместить стержень</h2>
+<p>Все перемещения при пуске делаются так, на ×1.</p>
+<figure><img src="../../static/img/rods.webp" alt="Панель 4А: рычаг и поле ключей" loading="lazy" width="1600" height="900"></figure>
+
+<ul>
+<li><label><input type="checkbox" id="k-demarrage-3-0"><span>«СБРОС»: выбор пуст.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-3-1"><span>Щёлкните ключ стержня. Координату дают окно L и подсказки ключей, нужный ключ обведён жёлтым.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-3-2"><span>Рычаг вверх, чтобы извлекать. Отпускайте <strong>раньше восьми секунд</strong>: около 1,4 м за шаг.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-3-3"><span>Повторяйте до нужной глубины.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-3-4"><span>«СБРОС».</span></label></li>
+</ul>
+<p>Напоминание: 0 м — самый верх, стержень извлечён. 6,2 м — самый низ.</p>
+<aside class="note"><strong>Ловушка</strong><div><p>Горит «ВЫЗОВ СУСП»: шаг был слишком длинным, стержень остановился и выпал из выбора. Снова щёлкните его ключ и продолжайте.</p></div></aside>
+
+<h2 id="vzvesti-sterzhni-zashity">Взвести стержни защиты</h2>
+<dl>
+<dt>До начала</dt>
+<dd>Контур 120 °C, АЗ-5 снята.</dd>
+</dl>
+<p>Сначала извлекают стержни, которыми будут глушить. Если подход пойдёт не так, они упадут. Вместе с ними на середину хода выводят стержни регулятора.</p>
+<ul>
+<li><label><input type="checkbox" id="k-demarrage-3-5"><span>Окно L: прочитайте группу, до шести стержней, и их глубину.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-3-6"><span>«СБРОС», затем щёлкните <strong>все</strong> ключи группы. Стержни идут вместе.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-3-7"><span>Рычагом, шагами, до нужной глубины каждого.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-3-8"><span>«СБРОС», тридцать секунд, следующая группа. Всего их шесть.</span></label></li>
+</ul>
+<p>В смешанной группе стержни АЗ идут до 0, а стержни АР останавливаются на 3,5 м. Снимите выбор со стержней АР, когда они туда придут.</p>
+<dl>
+<dt>Проверка</dt>
+<dd>Окно L переходит к «Approach to criticality» (выход в критическое состояние). Мощность не изменилась.</dd>
+</dl>
+<p>Сохранитесь.</p>
+<h2 id="podoiti-k-kritichnosti">Подойти к критичности</h2>
+<dl>
+<dt>Длительность</dt>
+<dd>Два с половиной часа, около 105 стержней.</dd>
+</dl>
+<figure><img src="../../static/img/critical.webp" alt="Панель 4А: обведены «СБРОС» и рычаг, к ним добавляется ключ стержня, когда его называет окно L" loading="lazy" width="1600" height="900"></figure>
+
+<ul>
+<li><label><input type="checkbox" id="k-demarrage-3-9"><span>Извлеките <strong>только</strong> стержень, который назвало окно L, до указанной глубины.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-3-10"><span>«СБРОС», затем ждите разрешения «You may move»: тридцать секунд и период больше 300 с.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-3-11"><span>Повторяйте. Первая сотня стержней выходит полностью, последние останавливаются на пути.</span></label></li>
+</ul>
+<p><strong>Что происходит.</strong> С каждым извлечённым стержнем число нейтронов немного растёт, затем устанавливается. Чем ближе к цели, тем больше прирост и тем дольше он устанавливается. У самой цели каждый стержень снимает не больше одной восьмой оставшегося: поэтому последние выходят лишь частично.</p>
+<ul>
+<li><label><input type="checkbox" id="k-demarrage-3-12"><span>Когда мощность растёт <strong>сама</strong>, при всех неподвижных стержнях, реактор критичен. Больше ничего не извлекайте.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-3-13"><span>Дайте подняться до 0,33 %. Тогда окно L попросит АРМ.</span></label></li>
+</ul>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Период</th>
+<th>Что делать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>больше 300 с</td>
+<td>Продолжать</td>
+</tr>
+<tr>
+<td>100–300 с</td>
+<td>Ждать, не извлекать</td>
+</tr>
+<tr>
+<td>меньше 100 с</td>
+<td>Погрузить последний стержень на полметра</td>
+</tr>
+<tr>
+<td>меньше 60 с</td>
+<td>Извлечение заблокировано, погружать</td>
+</tr>
+<tr>
+<td>40 с</td>
+<td>Сигнал</td>
+</tr>
+<tr>
+<td>20 с</td>
+<td>АЗ-5</td>
+</tr>
+</tbody>
+</table></div>
+<aside class="note"><strong>Ловушка</strong><div><p>Никогда не исправляйте заминку извлечением ещё одного стержня. Полный эффект стержня проявляется через одну-две минуты.</p></div></aside>
+
+<dl>
+<dt>Проверка</dt>
+<dd>Мощность от 0,33 до 0,5 %, растёт, период больше 60 с. Четвёртая задача отмечена.</dd>
+</dl>
+<h2 id="vklyuchit-arm">Включить АРМ</h2>
+<p>Мощность пока ничто не держит: продолжайте сразу.</p>
+<dl>
+<dt>Где</dt>
+<dd>3А: маленькая кремовая кнопка «4», ключ «АРМ», ключ «ЗдМ».</dd>
+</dl>
+<figure><img src="../../static/img/arm.webp" alt="Панель 3А, органы управления АРМ обведены" loading="lazy" width="1600" height="900"></figure>
+
+<ul>
+<li><label><input type="checkbox" id="k-demarrage-3-14"><span>«4»: уставка принимает текущую мощность, около 0,36 %.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-3-15"><span>«АРМ». Загорается его лампа.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-3-16"><span>Подождите минуту: стрелка рассогласования вернётся к середине.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-3-17"><span>Удерживайте «ЗдМ» и тяните влево до <strong>0,28 %</strong>, маленькими движениями. Десятая доля процента проходит за секунду.</span></label></li>
+</ul>
+<dl>
+<dt>Проверка</dt>
+<dd>Мощность и уставка на 5 по приборам АРМ. Стержни регулятора между 1 и 5 м.</dd>
+</dl>
+<p>АРМ работает только от 0,25 %. Если он отключился, верните мощность в его диапазон ручным стержнем и начните снова с «4».</p>
+<p>Сохранитесь.</p><nav class="near" aria-label="Соседние страницы"><a href="start-up-2.html"><span>Предыдущая страница</span>2. Вода и насосы</a><a href="start-up-4.html"><span>Следующая страница</span>4. Ядерный разогрев</a></nav></article></main></div><dialog id="big"><button>Закрыть</button><img alt=""></dialog>
+<footer><p>Независимый неофициальный проект, не связанный с эксплуатирующими организациями, производителями и ведомствами. Не тренажёр и не справочник по безопасности.</p><p>Карта зоны: <a href="https://commons.wikimedia.org/wiki/File:RBMK_Reaktor_ChNPP-4.svg">RBMK Reaktor ChNPP-4</a>, Wikimedia Commons, общественное достояние. События 26 апреля 1986 года: ИНСАГ-7, МАГАТЭ.</p></footer>
+<script>window.T={"none": "Ничего не найдено. Попробуйте слово короче или надпись с таблички.", "untick": "Снять все отметки", "table": "Значения таблицей", "time": "Время", "sep": ": ", "units": {"% du nominal": "% номинала", "barres": "стержней", "% de réactivité absorbée": "% поглощённой реактивности", "tr/min": "об/мин", "kgf/cm²": "кгс/см²", "MPa": "МПа", "MW": "МВт", "h": "ч", "s": "с", "m³/h": "м³/ч"}, "names": {"Température du circuit": "Температура контура", "Pression des séparateurs": "Давление в сепараторах", "Puissance du réacteur": "Мощность реактора", "Puissance électrique": "Электрическая мощность", "Ouverture de la БРУ-К": "Открытие БРУ-К", "Marge ОЗР": "ОЗР", "Après un arrêt depuis 100 %": "После останова со 100 %", "Après une baisse de 100 à 50 %": "После снижения со 100 до 50 %"}, "press": "{mpa} МПа, вода {t} °C, стрелка 5П на {n}", "point": "Наведите курсор на стержень, чтобы узнать его положение.", "cell": "Ячейка {x}-{y}, {role}{pos}", "into": ", погружён на {m} м", "out": ", полностью извлечён", "role": {"green": "стержень РР, ЛАР или АЗ", "red": "стержень автоматического регулятора", "yellow": "укороченный стержень, вводится снизу", "blue": "датчик потока"}, "again": "Вернуться к 01:22:30", "events": ["Около 200 МВт тепловых. Четыре ГЦН на выбеге вместе с ТГ-8.", "Нажата АЗ-5. Стержни АЗ и РР пошли вниз.", "Аварийные сигналы: период меньше 20 с, мощность выше 530 МВт.", "ГЦН выбега отключаются.", "Резкое падение расхода. Скачок давления и уровня в БС.", "Сигнал: повышение давления в реакторном пространстве. Муфты сервоприводов обесточены.", "Стержни остановились на 2,5–3 м из 7 м хода. Конец записи."]};</script>
+<script src="../../static/data.js"></script>
+<script src="../../static/search-ru.js"></script>
+<script src="../../static/charts.js"></script>
+<script src="../../static/wiki.js"></script>
+</body>
+</html>

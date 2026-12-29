@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Что моделируется и как, Вики ОЗР</title>
+<meta name="claude:search" content="Ни одна стрелка не анимирована вручную. Приборы показывают блок, который рассчитывается десять раз в секунду, и органы управления действуют только через него.">
+<meta name="description" content="Ни одна стрелка не анимирована вручную. Приборы показывают блок, который рассчитывается десять раз в секунду, и органы управления действуют только через него.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Что моделируется и как, Вики ОЗР">
+<meta property="og:description" content="Ни одна стрелка не анимирована вручную. Приборы показывают блок, который рассчитывается десять раз в секунду, и органы управления действуют только через него.">
+<link rel="alternate" hreflang="en" href="https://ozr-sim.github.io/ozr.github.io/wiki/simulator.html">
+<link rel="alternate" hreflang="fr" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/simulator.html">
+<link rel="alternate" hreflang="ru" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/simulator.html">
+<link rel="canonical" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/simulator.html">
+<meta property="og:image" content="https://ozr-sim.github.io/ozr.github.io/static/img/share.jpg">
+<link rel="icon" href="../../static/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../static/wiki.css">
+<link rel="stylesheet" href="../../static/site.css">
+</head>
+<body class="wiki">
+<a class="skip" href="#main">К содержимому</a>
+<header>
+<a class="sign" href="../index.html"><b>ОЗР</b></a>
+<button id="menu" aria-expanded="false" aria-controls="side">Содержание</button><div class="find"><input id="find" type="search" placeholder="Поиск: ДРК, АЗ-5, период…" aria-label="Поиск по вики" autocomplete="off"><div id="hits" hidden></div></div>
+<nav class="top" aria-label="Основное меню"><a href="../index.html">Игра</a><a href="../wiki/index.html" aria-current="page">Вики</a></nav>
+<nav class="langs" aria-label="Язык"><a href="../../wiki/simulator.html" lang="en" hreflang="en" title="English">EN</a><a href="../../fr/wiki/simulator.html" lang="fr" hreflang="fr" title="Français">FR</a><a href="../../ru/wiki/simulator.html" lang="ru" hreflang="ru" title="Русский" aria-current="true">RU</a></nav>
+</header>
+<div class="room"><nav id="side" aria-label="Содержание"><h2>С чего начать</h2><ul><li><a href="index.html">Главная</a></li><li><a href="simulator.html" aria-current="page">Симулятор</a></li><li><a href="launching.html">Запуск игры</a></li><li><a href="controls.html">Управление и экран</a></li><li><a href="scenarios.html">Сценарии</a></li><li><a href="crew.html">Смена и сеть</a></li><li><a href="time.html">Время</a></li></ul><h2>Как работает блок</h2><ul><li><a href="plant.html">Общий обзор</a></li><li><a href="reactor.html">Реактор</a></li><li><a href="rods.html">Стержни</a></li><li><a href="ozr.html">ОЗР</a></li><li><a href="xenon.html">Ксенон</a></li><li><a href="regulators.html">Регуляторы</a></li><li><a href="protections.html">Защиты</a></li><li><a href="circuit.html">Главный контур</a></li><li><a href="steam.html">Пар и питательная вода</a></li><li><a href="turbines.html">Турбины</a></li><li><a href="electricity.html">Электрика</a></li><li><a href="auxiliaries.html">Вспомогательные системы</a></li><li><a href="skala.html">СКАЛА</a></li><li><a href="alarms.html">Сигнализация</a></li></ul><h2>Помещение</h2><ul><li><a href="room.html">Обзор помещения</a></li><li><a href="desk-a.html">Пульт А</a></li><li><a href="desk-p.html">Пульт П</a></li><li><a href="desk-t.html">Пульт Т</a></li><li><a href="panels.html">Настенные панели</a></li></ul><h2>Управление блоком</h2><ul><li><a href="start-up.html">Пуск: общий план</a></li><li><a href="start-up-1.html">1. Подать напряжение</a></li><li><a href="start-up-2.html">2. Вода и насосы</a></li><li><a href="start-up-3.html">3. Критическое состояние</a></li><li><a href="start-up-4.html">4. Ядерный разогрев</a></li><li><a href="start-up-5.html">5. Первая турбина</a></li><li><a href="start-up-6.html">6. До 50 %</a></li><li><a href="at-power.html">На мощности</a></li><li><a href="shutdown.html">Плановый останов</a></li><li><a href="pump-trip.html">Потеря ГЦН</a></li><li><a href="26-april-1986.html">26 апреля 1986 года</a></li><li><a href="troubleshooting.html">Если что-то пошло не так</a></li></ul><h2>Справочник</h2><ul><li><a href="needles.html">Как читать приборы</a></li><li><a href="glossary.html">Глоссарий</a></li><li><a href="assumptions.html">Допущения и ограничения</a></li></ul></nav><main id="main"><article><h1>Что моделируется и как</h1><p class="lead">Ни одна стрелка не анимирована вручную. Приборы показывают блок, который рассчитывается десять раз в секунду, и органы управления действуют только через него.</p><h2 id="dve-programmy-v-odnoi">Две программы в одной</h2>
+<p><strong>Ядро</strong> рассчитывает блок: нейтроны, тепло, воду, пар, турбины, электрическую схему, защиты, машину СКАЛА. О трёхмерном помещении оно ничего не знает и может работать отдельно.</p>
+<p><strong>Игра</strong> рисует щит, передаёт ваши действия ядру и показывает ответ. Действие никогда не двигает стрелку напрямую: оно меняет уставку или положение выключателя, блок реагирует, стрелка следует за ним.</p>
+<p>Ядро детерминировано: одно и то же состояние и одни и те же действия дают одинаковый результат, бит в бит. Поэтому <a href="launching.html#sohranenie-i-prodolzhenie">сохранения</a> продолжаются в точности с того же места, а <a href="crew.html#igra-po-lokalnoi-seti">сетевая игра</a> остаётся синхронной, передавая только нажатия.</p>
+<h2 id="chto-rasschityvaet-adro">Что рассчитывает ядро</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Область</th>
+<th>Что рассчитывается</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Нейтроны</td>
+<td>Поток по 120 радиальным зонам и 28 слоям по 25 см, шесть групп запаздывающих нейтронов, ксенон и йод в каждой ячейке</td>
+</tr>
+<tr>
+<td>Стержни</td>
+<td>Все 211 стержней по отдельности, с поглотителем, столбом воды и графитовым вытеснителем</td>
+</tr>
+<tr>
+<td>Тепло</td>
+<td>Топливо, графит и вода по зонам, остаточное тепловыделение, запас до кризиса теплоотдачи</td>
+</tr>
+<tr>
+<td>Контур</td>
+<td>Восемь ГЦН, их задвижки, барабаны-сепараторы, уровень и давление</td>
+</tr>
+<tr>
+<td>Пар</td>
+<td>Две турбины с ротором, вибрацией и расширением, сбросные устройства, клапаны, питательная вода</td>
+</tr>
+<tr>
+<td>Электрика</td>
+<td>Полная схема собственных нужд: секции, выключатели, АВР, дизель-генераторы, батарея</td>
+</tr>
+<tr>
+<td>Защиты</td>
+<td>АЗ-5, АЗ-1 — АЗ-3, локальная защита, регуляторы, блокировки, 25 сигналов</td>
+</tr>
+<tr>
+<td>СКАЛА</td>
+<td>Неидеальные датчики, периодический опрос, расчёт ПРИЗМА и его распечатки</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="vrema-ne-poddelyvaetsa">Время не подделывается</h2>
+<p>Пуск из холодного состояния занимает около сорока часов времени блока, как и на самом деле. Игра не сокращает отдельные процессы: она лишь позволяет <a href="time.html">ускорить время</a> равномерно для всего блока.</p>
+<h2 id="tri-stepeni-dostovernosti">Три степени достоверности</h2>
+<p>Открытых данных по РБМК много, но с пробелами. Поэтому каждая константа в коде несёт ссылку на источник или признание, что источника нет.</p>
+<p><strong>Есть источник.</strong> Геометрия стержней, расходы, давления, основные уставки, электрическая схема, хронология 1986 года: доклад ИНСАГ-7, станционные инструкции, публикации.</p>
+<p><strong>Выведено или подобрано.</strong> Значение следует из другого или подобрано так, чтобы блок воспроизводил известное поведение.</p>
+<p><strong>Предположение.</strong> Ничего не найдено. Так часто бывает с точным назначением ключа или шкалой прибора, которые не читаются на фотографиях.</p>
+<p>В реестре 990 значений без прямого источника, из них 602 — предположения. <a href="assumptions.html">Страница допущений</a> говорит, какие из них влияют на игру.</p>
+<h2 id="sravnenie-s-realnym-blokom">Сравнение с реальным блоком</h2>
+<p>На полной мощности, управляет смена:</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Величина</th>
+<th>Реальный блок</th>
+<th>Симулятор</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Паропроизводительность</td>
+<td>5600 т/ч</td>
+<td>5585 т/ч</td>
+</tr>
+<tr>
+<td>Расход через зону</td>
+<td>37 500 т/ч</td>
+<td>37 040 т/ч</td>
+</tr>
+<tr>
+<td>Массовое паросодержание на выходе</td>
+<td>14,5 %</td>
+<td>14,9 %</td>
+</tr>
+<tr>
+<td>Вода на входе в зону</td>
+<td>270 °C</td>
+<td>267 °C</td>
+</tr>
+<tr>
+<td>Давление в сепараторах</td>
+<td>6,77 МПа</td>
+<td>6,77 МПа</td>
+</tr>
+<tr>
+<td>Электрическая мощность</td>
+<td>1000 МВт</td>
+<td>999 МВт</td>
+</tr>
+</tbody>
+</table></div>
+<p>Эти цифры получены при проверке модели в ноябре 2026 года.</p><nav class="near" aria-label="Соседние страницы"><a href="index.html"><span>Предыдущая страница</span>Блочный щит управления РБМК-1000</a><a href="launching.html"><span>Следующая страница</span>Запуск, настройки, сохранения</a></nav></article></main></div><dialog id="big"><button>Закрыть</button><img alt=""></dialog>
+<footer><p>Независимый неофициальный проект, не связанный с эксплуатирующими организациями, производителями и ведомствами. Не тренажёр и не справочник по безопасности.</p><p>Карта зоны: <a href="https://commons.wikimedia.org/wiki/File:RBMK_Reaktor_ChNPP-4.svg">RBMK Reaktor ChNPP-4</a>, Wikimedia Commons, общественное достояние. События 26 апреля 1986 года: ИНСАГ-7, МАГАТЭ.</p></footer>
+<script>window.T={"none": "Ничего не найдено. Попробуйте слово короче или надпись с таблички.", "untick": "Снять все отметки", "table": "Значения таблицей", "time": "Время", "sep": ": ", "units": {"% du nominal": "% номинала", "barres": "стержней", "% de réactivité absorbée": "% поглощённой реактивности", "tr/min": "об/мин", "kgf/cm²": "кгс/см²", "MPa": "МПа", "MW": "МВт", "h": "ч", "s": "с", "m³/h": "м³/ч"}, "names": {"Température du circuit": "Температура контура", "Pression des séparateurs": "Давление в сепараторах", "Puissance du réacteur": "Мощность реактора", "Puissance électrique": "Электрическая мощность", "Ouverture de la БРУ-К": "Открытие БРУ-К", "Marge ОЗР": "ОЗР", "Après un arrêt depuis 100 %": "После останова со 100 %", "Après une baisse de 100 à 50 %": "После снижения со 100 до 50 %"}, "press": "{mpa} МПа, вода {t} °C, стрелка 5П на {n}", "point": "Наведите курсор на стержень, чтобы узнать его положение.", "cell": "Ячейка {x}-{y}, {role}{pos}", "into": ", погружён на {m} м", "out": ", полностью извлечён", "role": {"green": "стержень РР, ЛАР или АЗ", "red": "стержень автоматического регулятора", "yellow": "укороченный стержень, вводится снизу", "blue": "датчик потока"}, "again": "Вернуться к 01:22:30", "events": ["Около 200 МВт тепловых. Четыре ГЦН на выбеге вместе с ТГ-8.", "Нажата АЗ-5. Стержни АЗ и РР пошли вниз.", "Аварийные сигналы: период меньше 20 с, мощность выше 530 МВт.", "ГЦН выбега отключаются.", "Резкое падение расхода. Скачок давления и уровня в БС.", "Сигнал: повышение давления в реакторном пространстве. Муфты сервоприводов обесточены.", "Стержни остановились на 2,5–3 м из 7 м хода. Конец записи."]};</script>
+<script src="../../static/data.js"></script>
+<script src="../../static/search-ru.js"></script>
+<script src="../../static/charts.js"></script>
+<script src="../../static/wiki.js"></script>
+</body>
+</html>

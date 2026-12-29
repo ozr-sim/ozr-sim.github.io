@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>4. Nuclear heat-up, ОЗР wiki</title>
+<meta name="claude:search" content="Nineteen hours to go from 120 to 278 °C, with less than half a per cent of power. The reactor serves as a kettle.">
+<meta name="description" content="Nineteen hours to go from 120 to 278 °C, with less than half a per cent of power. The reactor serves as a kettle.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="4. Nuclear heat-up, ОЗР wiki">
+<meta property="og:description" content="Nineteen hours to go from 120 to 278 °C, with less than half a per cent of power. The reactor serves as a kettle.">
+<link rel="alternate" hreflang="en" href="https://ozr-sim.github.io/ozr.github.io/wiki/start-up-4.html">
+<link rel="alternate" hreflang="fr" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/start-up-4.html">
+<link rel="alternate" hreflang="ru" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/start-up-4.html">
+<link rel="canonical" href="https://ozr-sim.github.io/ozr.github.io/wiki/start-up-4.html">
+<meta property="og:image" content="https://ozr-sim.github.io/ozr.github.io/static/img/share.jpg">
+<link rel="icon" href="../static/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../static/wiki.css">
+<link rel="stylesheet" href="../static/site.css">
+</head>
+<body class="wiki">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="sign" href="../index.html"><b>ОЗР</b></a>
+<button id="menu" aria-expanded="false" aria-controls="side">Contents</button><div class="find"><input id="find" type="search" placeholder="Search: ДРК, АЗ-5, period…" aria-label="Search the wiki" autocomplete="off"><div id="hits" hidden></div></div>
+<nav class="top" aria-label="Main"><a href="../index.html">The game</a><a href="../wiki/index.html" aria-current="page">Wiki</a></nav>
+<nav class="langs" aria-label="Language"><a href="../wiki/start-up-4.html" lang="en" hreflang="en" title="English" aria-current="true">EN</a><a href="../fr/wiki/start-up-4.html" lang="fr" hreflang="fr" title="Français">FR</a><a href="../ru/wiki/start-up-4.html" lang="ru" hreflang="ru" title="Русский">RU</a></nav>
+</header>
+<div class="room"><nav id="side" aria-label="Contents"><h2>Getting started</h2><ul><li><a href="index.html">Home</a></li><li><a href="simulator.html">The simulator</a></li><li><a href="launching.html">Launching the game</a></li><li><a href="controls.html">Controls and screen</a></li><li><a href="scenarios.html">Scenarios</a></li><li><a href="crew.html">The crew and the network</a></li><li><a href="time.html">Time</a></li></ul><h2>How the plant works</h2><ul><li><a href="plant.html">Overview</a></li><li><a href="reactor.html">The reactor</a></li><li><a href="rods.html">The rods</a></li><li><a href="ozr.html">ОЗР, the margin</a></li><li><a href="xenon.html">Xenon</a></li><li><a href="regulators.html">The regulators</a></li><li><a href="protections.html">The protections</a></li><li><a href="circuit.html">The main circuit</a></li><li><a href="steam.html">Steam and feedwater</a></li><li><a href="turbines.html">The turbines</a></li><li><a href="electricity.html">Electricity</a></li><li><a href="auxiliaries.html">The auxiliaries</a></li><li><a href="skala.html">SKALA</a></li><li><a href="alarms.html">Alarms</a></li></ul><h2>The room</h2><ul><li><a href="room.html">Tour of the room</a></li><li><a href="desk-a.html">Desk А</a></li><li><a href="desk-p.html">Desk П</a></li><li><a href="desk-t.html">Desk Т</a></li><li><a href="panels.html">Wall panels</a></li></ul><h2>Running the unit</h2><ul><li><a href="start-up.html">Start-up: the whole plan</a></li><li><a href="start-up-1.html">1. Restoring power</a></li><li><a href="start-up-2.html">2. Water and pumps</a></li><li><a href="start-up-3.html">3. Going critical</a></li><li><a href="start-up-4.html" aria-current="page">4. Nuclear heat-up</a></li><li><a href="start-up-5.html">5. The first turbine</a></li><li><a href="start-up-6.html">6. Up to 50 %</a></li><li><a href="at-power.html">At power</a></li><li><a href="shutdown.html">Planned shutdown</a></li><li><a href="pump-trip.html">Loss of a main pump</a></li><li><a href="26-april-1986.html">26 April 1986</a></li><li><a href="troubleshooting.html">When something goes wrong</a></li></ul><h2>Reference</h2><ul><li><a href="needles.html">Reading the needles</a></li><li><a href="glossary.html">Glossary and alphabet</a></li><li><a href="assumptions.html">Assumptions and limits</a></li></ul></nav><main id="main"><article><h1>4. Nuclear heat-up</h1><p class="lead">Nineteen hours to go from 120 to 278 °C, with less than half a per cent of power. The reactor serves as a kettle.</p><h2 id="raising-the-temperature">Raising the temperature</h2>
+<dl>
+<dt>Before</dt>
+<dd>АРМ in service, «ЗдМ» at 0.28 %.</dd>
+<dt>Where</dt>
+<dd>3А for «ЗдМ», 1П for the pressure, 5П for the temperature, 4А for the rods.</dd>
+</dl>
+<p>Set «ЗдМ» according to the separator pressure:</p>
+<ul>
+<li><label><input type="checkbox" id="k-demarrage-4-0"><span>Start: 0.28 %</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-4-1"><span>15 kgf/cm², after about 8 h: 0.30 %</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-4-2"><span>24 kgf/cm², after 11 h: 0.33 %</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-4-3"><span>36 kgf/cm², after 14 h: 0.39 %</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-4-4"><span>45 kgf/cm², after 16 h: 0.42 %</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-4-5"><span>52 kgf/cm², after 17 h: 0.45 %</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-4-6"><span>64 kgf/cm², after 19 h: the heat-up is over</span></label></li>
+</ul>
+<p><strong>Why increase it?</strong> The hotter the circuit, the more heat it loses and the more each degree costs. At constant power the climb would run out of breath.</p>
+<h2 id="the-limit-of-10-c-per-hour">The limit of 10 °C per hour</h2>
+<p>The thick steel of the drums cannot stand a faster heat-up. On the needle, 10 °C is a little more than three divisions.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Gain in one hour</th>
+<th>Conduct</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2 to 3 divisions</td>
+<td>Good pace</td>
+</tr>
+<tr>
+<td>more than 3</td>
+<td>Lower «ЗдМ» by 0.02 %</td>
+</tr>
+<tr>
+<td>less than 2</td>
+<td>Raise it by 0.02 %</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-rods-during-the-heat-up">The rods during the heat-up</h2>
+<p>As it heats, the reactor loses or gains reactivity, and the АРМ makes up for it with its rods. Now and then the L window names a manual rod: about twenty in the first hour, then two or three per hour.</p>
+<ul>
+<li><label><input type="checkbox" id="k-demarrage-4-7"><span>Stay at ×30 as long as the L window has nothing to say.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-4-8"><span>As soon as it names a rod, return to ×1, move it, carry on.</span></label></li>
+</ul>
+<aside class="note"><strong>Pitfall</strong><div><p>At ×100 or more you miss the request: the regulator rods reach their limit, it no longer holds anything, then the АРМ drops out. If that happens, return to ×1, press «4», «АРМ», and move the rods that are waiting.</p></div></aside>
+
+<dl>
+<dt>Check</dt>
+<dd>64 kgf/cm² on 1П, needle of 5П around 93, that is 278 °C. The fifth objective is ticked from 61 kgf/cm².</dd>
+</dl>
+<p>Save.</p>
+<h2 id="adding-two-pumps">Adding two pumps</h2>
+<p>The power rise needs six pumps, three per loop.</p>
+<ul>
+<li><label><input type="checkbox" id="k-demarrage-4-9"><span>1А: call 513, close to 30, release 513. The same action as for the <a href="start-up-2.html#setting-four-drk">first four</a>.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-4-10"><span>2П: «ГЦН-3». Wait thirty seconds.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-4-11"><span>1А: call 5321, close to 30, release.</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-4-12"><span>2П: «ГЦН-7».</span></label></li>
+</ul>
+<dl>
+<dt>Check</dt>
+<dd>Six flows at 42. ГЦН-4 and ГЦН-8 stay on standby.</dd>
+</dl>
+<h2 id="preparing-the-bru-k">Preparing the БРУ-К</h2>
+<p>Soon the reactor will make more steam than needed, and no turbine will be taking it yet. The БРУ-К will send it to the condenser.</p>
+<figure><img src="../static/img/dump.webp" alt="Desk 1П, БРУ-К controls outlined" loading="lazy" width="1600" height="900"></figure>
+
+<ul>
+<li><label><input type="checkbox" id="k-demarrage-4-13"><span>1П: point at the «БРУ-К» key. Its setpoint is at 71 kgf/cm².</span></label></li>
+<li><label><input type="checkbox" id="k-demarrage-4-14"><span>Hold and drag to the left down to the present pressure, 64 or 65.</span></label></li>
+</ul>
+<dl>
+<dt>Check</dt>
+<dd>Setpoint and pressure side by side. The valve is on the point of opening.</dd>
+</dl>
+<p>If the pressure falls, you went too low and steam is escaping: raise the setpoint.</p><nav class="near" aria-label="Neighbouring pages"><a href="start-up-3.html"><span>Previous page</span>3. Going critical</a><a href="start-up-5.html"><span>Next page</span>5. The first turbine on the grid</a></nav></article></main></div><dialog id="big"><button>Close</button><img alt=""></dialog>
+<footer><p>Independent and unofficial, with no link to any operator, vendor or agency. Neither a training tool nor a safety reference.</p><p>Core map: <a href="https://commons.wikimedia.org/wiki/File:RBMK_Reaktor_ChNPP-4.svg">RBMK Reaktor ChNPP-4</a>, Wikimedia Commons, public domain. Events of 26 April 1986: INSAG-7, IAEA.</p></footer>
+<script>window.T={"none": "Nothing found. Try a shorter word, or the Russian name on the plate.", "untick": "Untick the whole page", "table": "Values as a table", "time": "Time", "sep": ": ", "units": {"% du nominal": "% of rated", "barres": "rods", "% de réactivité absorbée": "% of reactivity absorbed", "tr/min": "rpm"}, "names": {"Température du circuit": "Circuit temperature", "Pression des séparateurs": "Separator pressure", "Puissance du réacteur": "Reactor power", "Puissance électrique": "Electrical power", "Ouverture de la БРУ-К": "Opening of the БРУ-К", "Marge ОЗР": "ОЗР margin", "Après un arrêt depuis 100 %": "After a shutdown from 100 %", "Après une baisse de 100 à 50 %": "After a reduction from 100 to 50 %"}, "press": "{mpa} MPa, water at {t} °C, needle of 5П at {n}", "point": "Point at a rod to read its position.", "cell": "Cell {x}-{y}, {role}{pos}", "into": ", {m} m into the core", "out": ", fully withdrawn", "role": {"green": "manual, local or shutdown rod", "red": "automatic regulator rod", "yellow": "short rod, enters from below", "blue": "flux detector"}, "again": "Return to 01:22:30", "events": ["About 200 MW thermal. Four main pumps are running down with turbine 8.", "АЗ-5 pressed. Shutdown and manual rods start down.", "Emergency signals: period under 20 s, power above 530 MW.", "The run-down pumps disconnect.", "Coolant flow falls sharply. Drum pressure and level jump.", "Signal: pressure rise in the reactor space. Rod drives lose power.", "Rods stopped 2.5 to 3 m into their 7 m travel. End of record."]};</script>
+<script src="../static/data.js"></script>
+<script src="../static/search-en.js"></script>
+<script src="../static/charts.js"></script>
+<script src="../static/wiki.js"></script>
+</body>
+</html>

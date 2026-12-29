@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The main circuit, ОЗР wiki</title>
+<meta name="claude:search" content="Pumps, valves, drums: everything that drives water through the core and steam above it.">
+<meta name="description" content="Pumps, valves, drums: everything that drives water through the core and steam above it.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="The main circuit, ОЗР wiki">
+<meta property="og:description" content="Pumps, valves, drums: everything that drives water through the core and steam above it.">
+<link rel="alternate" hreflang="en" href="https://ozr-sim.github.io/ozr.github.io/wiki/circuit.html">
+<link rel="alternate" hreflang="fr" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/circuit.html">
+<link rel="alternate" hreflang="ru" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/circuit.html">
+<link rel="canonical" href="https://ozr-sim.github.io/ozr.github.io/wiki/circuit.html">
+<meta property="og:image" content="https://ozr-sim.github.io/ozr.github.io/static/img/share.jpg">
+<link rel="icon" href="../static/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../static/wiki.css">
+<link rel="stylesheet" href="../static/site.css">
+</head>
+<body class="wiki">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="sign" href="../index.html"><b>ОЗР</b></a>
+<button id="menu" aria-expanded="false" aria-controls="side">Contents</button><div class="find"><input id="find" type="search" placeholder="Search: ДРК, АЗ-5, period…" aria-label="Search the wiki" autocomplete="off"><div id="hits" hidden></div></div>
+<nav class="top" aria-label="Main"><a href="../index.html">The game</a><a href="../wiki/index.html" aria-current="page">Wiki</a></nav>
+<nav class="langs" aria-label="Language"><a href="../wiki/circuit.html" lang="en" hreflang="en" title="English" aria-current="true">EN</a><a href="../fr/wiki/circuit.html" lang="fr" hreflang="fr" title="Français">FR</a><a href="../ru/wiki/circuit.html" lang="ru" hreflang="ru" title="Русский">RU</a></nav>
+</header>
+<div class="room"><nav id="side" aria-label="Contents"><h2>Getting started</h2><ul><li><a href="index.html">Home</a></li><li><a href="simulator.html">The simulator</a></li><li><a href="launching.html">Launching the game</a></li><li><a href="controls.html">Controls and screen</a></li><li><a href="scenarios.html">Scenarios</a></li><li><a href="crew.html">The crew and the network</a></li><li><a href="time.html">Time</a></li></ul><h2>How the plant works</h2><ul><li><a href="plant.html">Overview</a></li><li><a href="reactor.html">The reactor</a></li><li><a href="rods.html">The rods</a></li><li><a href="ozr.html">ОЗР, the margin</a></li><li><a href="xenon.html">Xenon</a></li><li><a href="regulators.html">The regulators</a></li><li><a href="protections.html">The protections</a></li><li><a href="circuit.html" aria-current="page">The main circuit</a></li><li><a href="steam.html">Steam and feedwater</a></li><li><a href="turbines.html">The turbines</a></li><li><a href="electricity.html">Electricity</a></li><li><a href="auxiliaries.html">The auxiliaries</a></li><li><a href="skala.html">SKALA</a></li><li><a href="alarms.html">Alarms</a></li></ul><h2>The room</h2><ul><li><a href="room.html">Tour of the room</a></li><li><a href="desk-a.html">Desk А</a></li><li><a href="desk-p.html">Desk П</a></li><li><a href="desk-t.html">Desk Т</a></li><li><a href="panels.html">Wall panels</a></li></ul><h2>Running the unit</h2><ul><li><a href="start-up.html">Start-up: the whole plan</a></li><li><a href="start-up-1.html">1. Restoring power</a></li><li><a href="start-up-2.html">2. Water and pumps</a></li><li><a href="start-up-3.html">3. Going critical</a></li><li><a href="start-up-4.html">4. Nuclear heat-up</a></li><li><a href="start-up-5.html">5. The first turbine</a></li><li><a href="start-up-6.html">6. Up to 50 %</a></li><li><a href="at-power.html">At power</a></li><li><a href="shutdown.html">Planned shutdown</a></li><li><a href="pump-trip.html">Loss of a main pump</a></li><li><a href="26-april-1986.html">26 April 1986</a></li><li><a href="troubleshooting.html">When something goes wrong</a></li></ul><h2>Reference</h2><ul><li><a href="needles.html">Reading the needles</a></li><li><a href="glossary.html">Glossary and alphabet</a></li><li><a href="assumptions.html">Assumptions and limits</a></li></ul></nav><main id="main"><article><h1>The main circuit</h1><p class="lead">Pumps, valves, drums: everything that drives water through the core and steam above it.</p><figure><img src="../static/img/d2P.webp" alt="Desk 2П: keys and flows of the eight main pumps" loading="lazy" width="1600" height="900"></figure>
+
+<h2 id="the-eight-gcn">The eight ГЦН</h2>
+<p>Two loops of four pumps. At power, three run in each loop and the fourth waits.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Key on 2П</th>
+<th>Electrical name</th>
+<th>Loop</th>
+<th>6 kV section</th>
+<th>ДРК on 1А</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ГЦН-1</td>
+<td>ГЦН-11</td>
+<td>1</td>
+<td>7РА</td>
+<td>511</td>
+</tr>
+<tr>
+<td>ГЦН-2</td>
+<td>ГЦН-12</td>
+<td>1</td>
+<td>7РБ</td>
+<td>512</td>
+</tr>
+<tr>
+<td>ГЦН-3</td>
+<td>ГЦН-13</td>
+<td>1</td>
+<td>8РА</td>
+<td>513</td>
+</tr>
+<tr>
+<td>ГЦН-4</td>
+<td>ГЦН-14</td>
+<td>1</td>
+<td>8РБ</td>
+<td>514</td>
+</tr>
+<tr>
+<td>ГЦН-5</td>
+<td>ГЦН-21</td>
+<td>2</td>
+<td>7РА</td>
+<td>5311</td>
+</tr>
+<tr>
+<td>ГЦН-6</td>
+<td>ГЦН-22</td>
+<td>2</td>
+<td>7РБ</td>
+<td>5312</td>
+</tr>
+<tr>
+<td>ГЦН-7</td>
+<td>ГЦН-23</td>
+<td>2</td>
+<td>8РА</td>
+<td>5321</td>
+</tr>
+<tr>
+<td>ГЦН-8</td>
+<td>ГЦН-24</td>
+<td>2</td>
+<td>8РБ</td>
+<td>5322</td>
+</tr>
+</tbody>
+</table></div>
+<p>A dead section therefore takes two pumps with it, one in each loop.</p>
+<p>Each pump delivers a rated 8,000 m³/h and draws 4.3 MW. A flywheel makes it slow down gradually when the current fails: it still has half its speed after about twenty seconds.</p>
+<h2 id="the-drk-valves">The ДРК valves</h2>
+<p>Each pump has its own throttle valve on the discharge side. With a cold pump and the ДРК wide open, the flow would be too high: you start at <strong>30 %</strong>.</p>
+<p>They are operated from the panel on 1А, one at a time. <a href="start-up-2.html#setting-four-drk">The complete procedure</a> is in the start-up guide.</p>
+<h2 id="the-drum-separators">The drum separators</h2>
+<p>Four cylinders 31 m long where steam separates from water. The level is measured in millimetres around the normal level.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>±100 mm</td>
+<td>alarm</td>
+</tr>
+<tr>
+<td>−600 mm</td>
+<td>АЗ-1, or АЗ-5 depending on the level key</td>
+</tr>
+<tr>
+<td>−1,100 mm</td>
+<td>АЗ-5</td>
+</tr>
+</tbody>
+</table></div>
+<p>The level first reacts the wrong way round. When pressure drops, the water in the channels starts to boil, swells and <strong>raises</strong> the level although the circuit is emptying. Wait a minute before judging.</p>
+<h2 id="the-pressure">The pressure</h2>
+<p>It is 69 kgf/cm² at power. It is the result of a balance: steam made by the core, steam taken by the turbines and the dumps. The alarms are at 60 and 75 kgf/cm².</p>
+<p>The pressure and temperature of the water in the drums are tied together: at 64 kgf/cm² water boils at 278 °C, at 69 at 284 °C. <a href="needles.html#converter">The converter</a> does the sum.</p>
+<h2 id="the-boiling-crisis">The boiling crisis</h2>
+<p>If a channel gets too little water for its power, a film of steam insulates the fuel, which overheats. The <strong>margin to the crisis</strong> says how far away that is. It must stay above 1. At full power the least favoured channel is at about 1.15.</p>
+<p>Subroutine 8 of <a href="skala.html">SKALA</a> colours the channels that come close to it.</p>
+<h2 id="the-spir-blowdown-and-cooldown">The СПиР, blowdown and cooldown</h2>
+<p><strong>«ПРОДУВКА»</strong> (3П) sends a trickle of water through purification and discharges the excess during heat-up, when the water expands. Put it in service from the very start.</p>
+<p><strong>«РАСХОЛ.»</strong> removes the heat of a unit that is shut down, up to 900 t/h. It needs its two НР pumps, keys on the same desk.</p><nav class="near" aria-label="Neighbouring pages"><a href="protections.html"><span>Previous page</span>The protections</a><a href="steam.html"><span>Next page</span>Steam and feedwater</a></nav></article></main></div><dialog id="big"><button>Close</button><img alt=""></dialog>
+<footer><p>Independent and unofficial, with no link to any operator, vendor or agency. Neither a training tool nor a safety reference.</p><p>Core map: <a href="https://commons.wikimedia.org/wiki/File:RBMK_Reaktor_ChNPP-4.svg">RBMK Reaktor ChNPP-4</a>, Wikimedia Commons, public domain. Events of 26 April 1986: INSAG-7, IAEA.</p></footer>
+<script>window.T={"none": "Nothing found. Try a shorter word, or the Russian name on the plate.", "untick": "Untick the whole page", "table": "Values as a table", "time": "Time", "sep": ": ", "units": {"% du nominal": "% of rated", "barres": "rods", "% de réactivité absorbée": "% of reactivity absorbed", "tr/min": "rpm"}, "names": {"Température du circuit": "Circuit temperature", "Pression des séparateurs": "Separator pressure", "Puissance du réacteur": "Reactor power", "Puissance électrique": "Electrical power", "Ouverture de la БРУ-К": "Opening of the БРУ-К", "Marge ОЗР": "ОЗР margin", "Après un arrêt depuis 100 %": "After a shutdown from 100 %", "Après une baisse de 100 à 50 %": "After a reduction from 100 to 50 %"}, "press": "{mpa} MPa, water at {t} °C, needle of 5П at {n}", "point": "Point at a rod to read its position.", "cell": "Cell {x}-{y}, {role}{pos}", "into": ", {m} m into the core", "out": ", fully withdrawn", "role": {"green": "manual, local or shutdown rod", "red": "automatic regulator rod", "yellow": "short rod, enters from below", "blue": "flux detector"}, "again": "Return to 01:22:30", "events": ["About 200 MW thermal. Four main pumps are running down with turbine 8.", "АЗ-5 pressed. Shutdown and manual rods start down.", "Emergency signals: period under 20 s, power above 530 MW.", "The run-down pumps disconnect.", "Coolant flow falls sharply. Drum pressure and level jump.", "Signal: pressure rise in the reactor space. Rod drives lose power.", "Rods stopped 2.5 to 3 m into their 7 m travel. End of record."]};</script>
+<script src="../static/data.js"></script>
+<script src="../static/search-en.js"></script>
+<script src="../static/charts.js"></script>
+<script src="../static/wiki.js"></script>
+</body>
+</html>

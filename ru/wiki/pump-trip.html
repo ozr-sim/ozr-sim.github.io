@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Потеря ГЦН, Вики ОЗР</title>
+<meta name="claude:search" content="На полной мощности останавливается ГЦН. Основную работу делает защита, самое трудное начинается потом.">
+<meta name="description" content="На полной мощности останавливается ГЦН. Основную работу делает защита, самое трудное начинается потом.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Потеря ГЦН, Вики ОЗР">
+<meta property="og:description" content="На полной мощности останавливается ГЦН. Основную работу делает защита, самое трудное начинается потом.">
+<link rel="alternate" hreflang="en" href="https://ozr-sim.github.io/ozr.github.io/wiki/pump-trip.html">
+<link rel="alternate" hreflang="fr" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/pump-trip.html">
+<link rel="alternate" hreflang="ru" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/pump-trip.html">
+<link rel="canonical" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/pump-trip.html">
+<meta property="og:image" content="https://ozr-sim.github.io/ozr.github.io/static/img/share.jpg">
+<link rel="icon" href="../../static/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../static/wiki.css">
+<link rel="stylesheet" href="../../static/site.css">
+</head>
+<body class="wiki">
+<a class="skip" href="#main">К содержимому</a>
+<header>
+<a class="sign" href="../index.html"><b>ОЗР</b></a>
+<button id="menu" aria-expanded="false" aria-controls="side">Содержание</button><div class="find"><input id="find" type="search" placeholder="Поиск: ДРК, АЗ-5, период…" aria-label="Поиск по вики" autocomplete="off"><div id="hits" hidden></div></div>
+<nav class="top" aria-label="Основное меню"><a href="../index.html">Игра</a><a href="../wiki/index.html" aria-current="page">Вики</a></nav>
+<nav class="langs" aria-label="Язык"><a href="../../wiki/pump-trip.html" lang="en" hreflang="en" title="English">EN</a><a href="../../fr/wiki/pump-trip.html" lang="fr" hreflang="fr" title="Français">FR</a><a href="../../ru/wiki/pump-trip.html" lang="ru" hreflang="ru" title="Русский" aria-current="true">RU</a></nav>
+</header>
+<div class="room"><nav id="side" aria-label="Содержание"><h2>С чего начать</h2><ul><li><a href="index.html">Главная</a></li><li><a href="simulator.html">Симулятор</a></li><li><a href="launching.html">Запуск игры</a></li><li><a href="controls.html">Управление и экран</a></li><li><a href="scenarios.html">Сценарии</a></li><li><a href="crew.html">Смена и сеть</a></li><li><a href="time.html">Время</a></li></ul><h2>Как работает блок</h2><ul><li><a href="plant.html">Общий обзор</a></li><li><a href="reactor.html">Реактор</a></li><li><a href="rods.html">Стержни</a></li><li><a href="ozr.html">ОЗР</a></li><li><a href="xenon.html">Ксенон</a></li><li><a href="regulators.html">Регуляторы</a></li><li><a href="protections.html">Защиты</a></li><li><a href="circuit.html">Главный контур</a></li><li><a href="steam.html">Пар и питательная вода</a></li><li><a href="turbines.html">Турбины</a></li><li><a href="electricity.html">Электрика</a></li><li><a href="auxiliaries.html">Вспомогательные системы</a></li><li><a href="skala.html">СКАЛА</a></li><li><a href="alarms.html">Сигнализация</a></li></ul><h2>Помещение</h2><ul><li><a href="room.html">Обзор помещения</a></li><li><a href="desk-a.html">Пульт А</a></li><li><a href="desk-p.html">Пульт П</a></li><li><a href="desk-t.html">Пульт Т</a></li><li><a href="panels.html">Настенные панели</a></li></ul><h2>Управление блоком</h2><ul><li><a href="start-up.html">Пуск: общий план</a></li><li><a href="start-up-1.html">1. Подать напряжение</a></li><li><a href="start-up-2.html">2. Вода и насосы</a></li><li><a href="start-up-3.html">3. Критическое состояние</a></li><li><a href="start-up-4.html">4. Ядерный разогрев</a></li><li><a href="start-up-5.html">5. Первая турбина</a></li><li><a href="start-up-6.html">6. До 50 %</a></li><li><a href="at-power.html">На мощности</a></li><li><a href="shutdown.html">Плановый останов</a></li><li><a href="pump-trip.html" aria-current="page">Потеря ГЦН</a></li><li><a href="26-april-1986.html">26 апреля 1986 года</a></li><li><a href="troubleshooting.html">Если что-то пошло не так</a></li></ul><h2>Справочник</h2><ul><li><a href="needles.html">Как читать приборы</a></li><li><a href="glossary.html">Глоссарий</a></li><li><a href="assumptions.html">Допущения и ограничения</a></li></ul></nav><main id="main"><article><h1>Потеря ГЦН</h1><p class="lead">На полной мощности останавливается ГЦН. Основную работу делает защита, самое трудное начинается потом.</p><h2 id="pervye-dve-minuty">Первые две минуты</h2>
+<div class="chart" data-chart="mcp1"></div>
+
+<p>ГЦН-13, ключ «ГЦН-3» на 2П, останавливается. В первой петле остаются два насоса: срабатывает АЗ-1 и за двадцать секунд снижает уставку до 60 %. Давление падает до 6,64 МПа, затем восстанавливается.</p>
+<p><strong>Минуту ничего не делайте.</strong> Система справится сама. Проверьте:</p>
+<ul>
+<li><label><input type="checkbox" id="k-panne-gcn-0"><span>Регулятор остался включённым (3А или 5А).</span></label></li>
+<li><label><input type="checkbox" id="k-panne-gcn-1"><span>Давление возвращается к 69 кгс/см², БРУ-К закрыт.</span></label></li>
+<li><label><input type="checkbox" id="k-panne-gcn-2"><span>Уровень держится около 0.</span></label></li>
+<li><label><input type="checkbox" id="k-panne-gcn-3"><span>Квитируйте: K.</span></label></li>
+</ul>
+<p>Первая задача: пять минут без АЗ-5.</p>
+<h2 id="snova-pustit-nasos">Снова пустить насос</h2>
+<ul>
+<li><label><input type="checkbox" id="k-panne-gcn-4"><span>1А: вызовите 513, прикройте ДРК до 30, отпустите.</span></label></li>
+<li><label><input type="checkbox" id="k-panne-gcn-5"><span>2П: «ГЦН-3».</span></label></li>
+<li><label><input type="checkbox" id="k-panne-gcn-6"><span>1А: понемногу откройте 513.</span></label></li>
+<li><label><input type="checkbox" id="k-panne-gcn-7"><span>5А: «ОТМЕНА ПК». После снижения режим ПК остался защёлкнутым.</span></label></li>
+</ul>
+<aside class="note"><strong>Проверено</strong><div><p>Симуляция допускает и пуск при полностью открытом ДРК, без отключения. При 30 % ОЗР теряет на этом один стержень, при полностью открытом — полтора.</p></div></aside>
+
+<h2 id="vernutsa-k-95">Вернуться к 95 %</h2>
+<p>Здесь сценарий становится трудным. Снижение на 40 % запустило <a href="xenon.html#iodnaa-ama-posle-snizhenia">йодную яму</a>: ОЗР, 32 стержня до отказа, за десять минут падает почти до 15, если никто не вмешивается.</p>
+<ul>
+<li><label><input type="checkbox" id="k-panne-gcn-8"><span>Следуйте окну L сразу, с первой минуты.</span></label></li>
+<li><label><input type="checkbox" id="k-panne-gcn-9"><span>Каждые десять минут заказывайте распечатку ПРИЗМА или вызывайте ОЗР на табло.</span></label></li>
+<li><label><input type="checkbox" id="k-panne-gcn-10"><span>Поднимайте «ЗдМ», только когда у окна L больше нет стержней.</span></label></li>
+</ul>
+<aside class="note"><strong>Проверено</strong><div><p>В симуляции смена, оставленная у пультов, за полчаса возвращает ОЗР к 23 стержням, но <strong>не меньше двух часов остаётся на 60 %</strong>: она ждёт, пока поле выровняется. Поэтому передать блок клавишей J недостаточно, чтобы быстро выполнить третью задачу.</p></div></aside><nav class="near" aria-label="Соседние страницы"><a href="shutdown.html"><span>Предыдущая страница</span>Плановый останов</a><a href="26-april-1986.html"><span>Следующая страница</span>Ночь на 26 апреля 1986 года</a></nav></article></main></div><dialog id="big"><button>Закрыть</button><img alt=""></dialog>
+<footer><p>Независимый неофициальный проект, не связанный с эксплуатирующими организациями, производителями и ведомствами. Не тренажёр и не справочник по безопасности.</p><p>Карта зоны: <a href="https://commons.wikimedia.org/wiki/File:RBMK_Reaktor_ChNPP-4.svg">RBMK Reaktor ChNPP-4</a>, Wikimedia Commons, общественное достояние. События 26 апреля 1986 года: ИНСАГ-7, МАГАТЭ.</p></footer>
+<script>window.T={"none": "Ничего не найдено. Попробуйте слово короче или надпись с таблички.", "untick": "Снять все отметки", "table": "Значения таблицей", "time": "Время", "sep": ": ", "units": {"% du nominal": "% номинала", "barres": "стержней", "% de réactivité absorbée": "% поглощённой реактивности", "tr/min": "об/мин", "kgf/cm²": "кгс/см²", "MPa": "МПа", "MW": "МВт", "h": "ч", "s": "с", "m³/h": "м³/ч"}, "names": {"Température du circuit": "Температура контура", "Pression des séparateurs": "Давление в сепараторах", "Puissance du réacteur": "Мощность реактора", "Puissance électrique": "Электрическая мощность", "Ouverture de la БРУ-К": "Открытие БРУ-К", "Marge ОЗР": "ОЗР", "Après un arrêt depuis 100 %": "После останова со 100 %", "Après une baisse de 100 à 50 %": "После снижения со 100 до 50 %"}, "press": "{mpa} МПа, вода {t} °C, стрелка 5П на {n}", "point": "Наведите курсор на стержень, чтобы узнать его положение.", "cell": "Ячейка {x}-{y}, {role}{pos}", "into": ", погружён на {m} м", "out": ", полностью извлечён", "role": {"green": "стержень РР, ЛАР или АЗ", "red": "стержень автоматического регулятора", "yellow": "укороченный стержень, вводится снизу", "blue": "датчик потока"}, "again": "Вернуться к 01:22:30", "events": ["Около 200 МВт тепловых. Четыре ГЦН на выбеге вместе с ТГ-8.", "Нажата АЗ-5. Стержни АЗ и РР пошли вниз.", "Аварийные сигналы: период меньше 20 с, мощность выше 530 МВт.", "ГЦН выбега отключаются.", "Резкое падение расхода. Скачок давления и уровня в БС.", "Сигнал: повышение давления в реакторном пространстве. Муфты сервоприводов обесточены.", "Стержни остановились на 2,5–3 м из 7 м хода. Конец записи."]};</script>
+<script src="../../static/data.js"></script>
+<script src="../../static/search-ru.js"></script>
+<script src="../../static/charts.js"></script>
+<script src="../../static/wiki.js"></script>
+</body>
+</html>

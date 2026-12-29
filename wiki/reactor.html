@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The reactor and the chain reaction, ОЗР wiki</title>
+<meta name="claude:search" content="What reactivity and period measure, and why this core calls for slow hands.">
+<meta name="description" content="What reactivity and period measure, and why this core calls for slow hands.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="The reactor and the chain reaction, ОЗР wiki">
+<meta property="og:description" content="What reactivity and period measure, and why this core calls for slow hands.">
+<link rel="alternate" hreflang="en" href="https://ozr-sim.github.io/ozr.github.io/wiki/reactor.html">
+<link rel="alternate" hreflang="fr" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/reactor.html">
+<link rel="alternate" hreflang="ru" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/reactor.html">
+<link rel="canonical" href="https://ozr-sim.github.io/ozr.github.io/wiki/reactor.html">
+<meta property="og:image" content="https://ozr-sim.github.io/ozr.github.io/static/img/share.jpg">
+<link rel="icon" href="../static/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../static/wiki.css">
+<link rel="stylesheet" href="../static/site.css">
+</head>
+<body class="wiki">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="sign" href="../index.html"><b>ОЗР</b></a>
+<button id="menu" aria-expanded="false" aria-controls="side">Contents</button><div class="find"><input id="find" type="search" placeholder="Search: ДРК, АЗ-5, period…" aria-label="Search the wiki" autocomplete="off"><div id="hits" hidden></div></div>
+<nav class="top" aria-label="Main"><a href="../index.html">The game</a><a href="../wiki/index.html" aria-current="page">Wiki</a></nav>
+<nav class="langs" aria-label="Language"><a href="../wiki/reactor.html" lang="en" hreflang="en" title="English" aria-current="true">EN</a><a href="../fr/wiki/reactor.html" lang="fr" hreflang="fr" title="Français">FR</a><a href="../ru/wiki/reactor.html" lang="ru" hreflang="ru" title="Русский">RU</a></nav>
+</header>
+<div class="room"><nav id="side" aria-label="Contents"><h2>Getting started</h2><ul><li><a href="index.html">Home</a></li><li><a href="simulator.html">The simulator</a></li><li><a href="launching.html">Launching the game</a></li><li><a href="controls.html">Controls and screen</a></li><li><a href="scenarios.html">Scenarios</a></li><li><a href="crew.html">The crew and the network</a></li><li><a href="time.html">Time</a></li></ul><h2>How the plant works</h2><ul><li><a href="plant.html">Overview</a></li><li><a href="reactor.html" aria-current="page">The reactor</a></li><li><a href="rods.html">The rods</a></li><li><a href="ozr.html">ОЗР, the margin</a></li><li><a href="xenon.html">Xenon</a></li><li><a href="regulators.html">The regulators</a></li><li><a href="protections.html">The protections</a></li><li><a href="circuit.html">The main circuit</a></li><li><a href="steam.html">Steam and feedwater</a></li><li><a href="turbines.html">The turbines</a></li><li><a href="electricity.html">Electricity</a></li><li><a href="auxiliaries.html">The auxiliaries</a></li><li><a href="skala.html">SKALA</a></li><li><a href="alarms.html">Alarms</a></li></ul><h2>The room</h2><ul><li><a href="room.html">Tour of the room</a></li><li><a href="desk-a.html">Desk А</a></li><li><a href="desk-p.html">Desk П</a></li><li><a href="desk-t.html">Desk Т</a></li><li><a href="panels.html">Wall panels</a></li></ul><h2>Running the unit</h2><ul><li><a href="start-up.html">Start-up: the whole plan</a></li><li><a href="start-up-1.html">1. Restoring power</a></li><li><a href="start-up-2.html">2. Water and pumps</a></li><li><a href="start-up-3.html">3. Going critical</a></li><li><a href="start-up-4.html">4. Nuclear heat-up</a></li><li><a href="start-up-5.html">5. The first turbine</a></li><li><a href="start-up-6.html">6. Up to 50 %</a></li><li><a href="at-power.html">At power</a></li><li><a href="shutdown.html">Planned shutdown</a></li><li><a href="pump-trip.html">Loss of a main pump</a></li><li><a href="26-april-1986.html">26 April 1986</a></li><li><a href="troubleshooting.html">When something goes wrong</a></li></ul><h2>Reference</h2><ul><li><a href="needles.html">Reading the needles</a></li><li><a href="glossary.html">Glossary and alphabet</a></li><li><a href="assumptions.html">Assumptions and limits</a></li></ul></nav><main id="main"><article><h1>The reactor and the chain reaction</h1><p class="lead">What reactivity and period measure, and why this core calls for slow hands.</p><h2 id="critical-or-not">Critical, or not</h2>
+<p>Each fission frees neutrons, which cause other fissions. If their number stays the same from one generation to the next, the reactor is <strong>critical</strong>: power is steady, whether it is 1 W or 3,200 MW. The distance from that balance is called <strong>reactivity</strong>.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Reactivity</th>
+<th>Power</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Negative</td>
+<td>falls</td>
+</tr>
+<tr>
+<td>Zero</td>
+<td>stays where it is</td>
+</tr>
+<tr>
+<td>Slightly positive</td>
+<td>rises steadily</td>
+</tr>
+<tr>
+<td>Beyond β</td>
+<td>runs away in a fraction of a second</td>
+</tr>
+</tbody>
+</table></div>
+<p>The limit β, 0.5 % in this core, is the share of neutrons emitted late, a few seconds after the fission. As long as reactivity stays far from β, these latecomers set the pace and power can be steered. That is the whole of an operator's room for manoeuvre.</p>
+<h2 id="the-period">The period</h2>
+<p>It is the time power takes to be multiplied by 2.7. A period of 300 s is a quiet movement. At 60 s you must act. At 20 s the protection stops everything.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Period</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>more than 300 s</td>
+<td>the L window allows the next rod</td>
+</tr>
+<tr>
+<td>less than 60 s</td>
+<td>rod withdrawal is blocked</td>
+</tr>
+<tr>
+<td>less than 40 s</td>
+<td>the alarm sounds</td>
+</tr>
+<tr>
+<td>less than 20 s</td>
+<td>АЗ-5, all the rods go in</td>
+</tr>
+</tbody>
+</table></div>
+<aside class="note"><strong>Pitfall</strong><div><p>During a start-up, power reads 0.000 % for hours although it has already been multiplied by millions. Only the period shows that movement.</p></div></aside>
+
+<h2 id="what-changes-reactivity">What changes reactivity</h2>
+<p><strong>The rods.</strong> The operator's means. One manual rod is worth about 0.05 % at power.</p>
+<p><strong>Steam.</strong> In an RBMK, less water in the channels means <strong>more</strong> reactivity: water absorbs neutrons, and the graphite is enough to slow them down. This is the positive void coefficient. Its effect is all the stronger when few rods remain in the core.</p>
+<p><strong>Fuel temperature.</strong> Hotter fuel absorbs more. The effect is immediate and stabilising.</p>
+<p><strong>Graphite temperature.</strong> Hotter graphite adds reactivity, but slowly, over tens of minutes. It is what makes power drift long after a manoeuvre.</p>
+<p><strong>Xenon.</strong> A poison made by the fissions, hours late. <a href="xenon.html">It has its own page</a>.</p>
+<p>At power, the sum of the fast effects is slightly negative in the simulator. At low power and with few rods it becomes positive. That is the situation of 26 April 1986.</p>
+<h2 id="a-core-too-large-to-move-as-one">A core too large to move as one</h2>
+<p>The core is nearly 12 m across and 7 m high. At that size, the left does not know what the right is doing: power can rise in one corner and fall in the other without the average moving.</p>
+<p>The game therefore computes 120 zones and 28 heights. This is why the L window names one precise rod and not “any rod”, and why above 16 % the <a href="regulators.html#lar-power-zone-by-zone">ЛАР</a> watches twelve zones separately.</p>
+<h2 id="after-shutdown-heat-remains">After shutdown, heat remains</h2>
+<p>The fission products go on heating: about 8 % of power just after shutdown, then less and less. A reactor that has been stopped must be cooled for hours. See <a href="shutdown.html">Planned shutdown</a>.</p><nav class="near" aria-label="Neighbouring pages"><a href="plant.html"><span>Previous page</span>From the core to the grid</a><a href="rods.html"><span>Next page</span>The 211 rods</a></nav></article></main></div><dialog id="big"><button>Close</button><img alt=""></dialog>
+<footer><p>Independent and unofficial, with no link to any operator, vendor or agency. Neither a training tool nor a safety reference.</p><p>Core map: <a href="https://commons.wikimedia.org/wiki/File:RBMK_Reaktor_ChNPP-4.svg">RBMK Reaktor ChNPP-4</a>, Wikimedia Commons, public domain. Events of 26 April 1986: INSAG-7, IAEA.</p></footer>
+<script>window.T={"none": "Nothing found. Try a shorter word, or the Russian name on the plate.", "untick": "Untick the whole page", "table": "Values as a table", "time": "Time", "sep": ": ", "units": {"% du nominal": "% of rated", "barres": "rods", "% de réactivité absorbée": "% of reactivity absorbed", "tr/min": "rpm"}, "names": {"Température du circuit": "Circuit temperature", "Pression des séparateurs": "Separator pressure", "Puissance du réacteur": "Reactor power", "Puissance électrique": "Electrical power", "Ouverture de la БРУ-К": "Opening of the БРУ-К", "Marge ОЗР": "ОЗР margin", "Après un arrêt depuis 100 %": "After a shutdown from 100 %", "Après une baisse de 100 à 50 %": "After a reduction from 100 to 50 %"}, "press": "{mpa} MPa, water at {t} °C, needle of 5П at {n}", "point": "Point at a rod to read its position.", "cell": "Cell {x}-{y}, {role}{pos}", "into": ", {m} m into the core", "out": ", fully withdrawn", "role": {"green": "manual, local or shutdown rod", "red": "automatic regulator rod", "yellow": "short rod, enters from below", "blue": "flux detector"}, "again": "Return to 01:22:30", "events": ["About 200 MW thermal. Four main pumps are running down with turbine 8.", "АЗ-5 pressed. Shutdown and manual rods start down.", "Emergency signals: period under 20 s, power above 530 MW.", "The run-down pumps disconnect.", "Coolant flow falls sharply. Drum pressure and level jump.", "Signal: pressure rise in the reactor space. Rod drives lose power.", "Rods stopped 2.5 to 3 m into their 7 m travel. End of record."]};</script>
+<script src="../static/data.js"></script>
+<script src="../static/search-en.js"></script>
+<script src="../static/charts.js"></script>
+<script src="../static/wiki.js"></script>
+</body>
+</html>

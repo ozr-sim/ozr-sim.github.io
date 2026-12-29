@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SKALA, the computer, ОЗР wiki</title>
+<meta name="claude:search" content="The only way to know a channel, a rod or the ОЗР margin as a figure. It is slow and periodic, and you need it running.">
+<meta name="description" content="The only way to know a channel, a rod or the ОЗР margin as a figure. It is slow and periodic, and you need it running.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="SKALA, the computer, ОЗР wiki">
+<meta property="og:description" content="The only way to know a channel, a rod or the ОЗР margin as a figure. It is slow and periodic, and you need it running.">
+<link rel="alternate" hreflang="en" href="https://ozr-sim.github.io/ozr.github.io/wiki/skala.html">
+<link rel="alternate" hreflang="fr" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/skala.html">
+<link rel="alternate" hreflang="ru" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/skala.html">
+<link rel="canonical" href="https://ozr-sim.github.io/ozr.github.io/wiki/skala.html">
+<meta property="og:image" content="https://ozr-sim.github.io/ozr.github.io/static/img/share.jpg">
+<link rel="icon" href="../static/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../static/wiki.css">
+<link rel="stylesheet" href="../static/site.css">
+</head>
+<body class="wiki">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="sign" href="../index.html"><b>ОЗР</b></a>
+<button id="menu" aria-expanded="false" aria-controls="side">Contents</button><div class="find"><input id="find" type="search" placeholder="Search: ДРК, АЗ-5, period…" aria-label="Search the wiki" autocomplete="off"><div id="hits" hidden></div></div>
+<nav class="top" aria-label="Main"><a href="../index.html">The game</a><a href="../wiki/index.html" aria-current="page">Wiki</a></nav>
+<nav class="langs" aria-label="Language"><a href="../wiki/skala.html" lang="en" hreflang="en" title="English" aria-current="true">EN</a><a href="../fr/wiki/skala.html" lang="fr" hreflang="fr" title="Français">FR</a><a href="../ru/wiki/skala.html" lang="ru" hreflang="ru" title="Русский">RU</a></nav>
+</header>
+<div class="room"><nav id="side" aria-label="Contents"><h2>Getting started</h2><ul><li><a href="index.html">Home</a></li><li><a href="simulator.html">The simulator</a></li><li><a href="launching.html">Launching the game</a></li><li><a href="controls.html">Controls and screen</a></li><li><a href="scenarios.html">Scenarios</a></li><li><a href="crew.html">The crew and the network</a></li><li><a href="time.html">Time</a></li></ul><h2>How the plant works</h2><ul><li><a href="plant.html">Overview</a></li><li><a href="reactor.html">The reactor</a></li><li><a href="rods.html">The rods</a></li><li><a href="ozr.html">ОЗР, the margin</a></li><li><a href="xenon.html">Xenon</a></li><li><a href="regulators.html">The regulators</a></li><li><a href="protections.html">The protections</a></li><li><a href="circuit.html">The main circuit</a></li><li><a href="steam.html">Steam and feedwater</a></li><li><a href="turbines.html">The turbines</a></li><li><a href="electricity.html">Electricity</a></li><li><a href="auxiliaries.html">The auxiliaries</a></li><li><a href="skala.html" aria-current="page">SKALA</a></li><li><a href="alarms.html">Alarms</a></li></ul><h2>The room</h2><ul><li><a href="room.html">Tour of the room</a></li><li><a href="desk-a.html">Desk А</a></li><li><a href="desk-p.html">Desk П</a></li><li><a href="desk-t.html">Desk Т</a></li><li><a href="panels.html">Wall panels</a></li></ul><h2>Running the unit</h2><ul><li><a href="start-up.html">Start-up: the whole plan</a></li><li><a href="start-up-1.html">1. Restoring power</a></li><li><a href="start-up-2.html">2. Water and pumps</a></li><li><a href="start-up-3.html">3. Going critical</a></li><li><a href="start-up-4.html">4. Nuclear heat-up</a></li><li><a href="start-up-5.html">5. The first turbine</a></li><li><a href="start-up-6.html">6. Up to 50 %</a></li><li><a href="at-power.html">At power</a></li><li><a href="shutdown.html">Planned shutdown</a></li><li><a href="pump-trip.html">Loss of a main pump</a></li><li><a href="26-april-1986.html">26 April 1986</a></li><li><a href="troubleshooting.html">When something goes wrong</a></li></ul><h2>Reference</h2><ul><li><a href="needles.html">Reading the needles</a></li><li><a href="glossary.html">Glossary and alphabet</a></li><li><a href="assumptions.html">Assumptions and limits</a></li></ul></nav><main id="main"><article><h1>SKALA, the computer</h1><p class="lead">The only way to know a channel, a rod or the ОЗР margin as a figure. It is slow and periodic, and you need it running.</p><figure><img src="../static/img/d1A.webp" alt="Desk 1А: on the left the printer, in the centre the valve panel and the two SKALA keyboards" loading="lazy" width="1600" height="900"></figure>
+
+<h2 id="what-it-knows-and-when">What it knows, and when</h2>
+<p>SKALA does not read the simulated plant. It reads <strong>sensors</strong>, with their calibration errors, at fixed intervals.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Function</th>
+<th>Rate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Channel flows</td>
+<td>every 60 s</td>
+</tr>
+<tr>
+<td>Analogue measurements</td>
+<td>every 10 s</td>
+</tr>
+<tr>
+<td>Background ПРИЗМА calculation</td>
+<td>every 5 min</td>
+</tr>
+<tr>
+<td>Printed sheet</td>
+<td>at odd hours, or on request in about 7 min</td>
+</tr>
+<tr>
+<td>Answer to a call</td>
+<td>5 s</td>
+</tr>
+</tbody>
+</table></div>
+<p>Without power it stops. It then needs four minutes to come back, seven after a reload.</p>
+<h2 id="calling-up-a-value">Calling up a value</h2>
+<ol>
+<li>«ВКЛ», to the right of keyboard A: the display lights up.</li>
+<li>Press <strong>one key per column</strong>, seven in all.</li>
+<li>«ИЗМ» shows the value on the first line, «ЗАП» on the second.</li>
+</ol>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Column</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1, system</td>
+<td>К channel, Д detector, П rod, А core, Т process</td>
+</tr>
+<tr>
+<td>2, section</td>
+<td>0, except with Т and G, where 1 means steam</td>
+</tr>
+<tr>
+<td>3, parameter</td>
+<td>G flow, К margin to the crisis, N power, H level or height, P pressure, X ОЗР</td>
+</tr>
+<tr>
+<td>4 to 7, coordinate</td>
+<td>Row then column, in digits from 0 to 7. 00-00 for the whole unit</td>
+</tr>
+</tbody>
+</table></div>
+<p>For example, the flow of channel 40-37: К, 0, G, 4, 0, 3, 7, then «ИЗМ».</p>
+<h2 id="useful-codes">Useful codes</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Code</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>А 0 X 00-00</td>
+<td>ОЗР margin, in rods</td>
+</tr>
+<tr>
+<td>Т 0 P 00-00</td>
+<td>Separator pressure, MPa</td>
+</tr>
+<tr>
+<td>Т 0 H 00-00</td>
+<td>Separator level, mm</td>
+</tr>
+<tr>
+<td>Т 0 G 00-00</td>
+<td>Feedwater flow, t/h</td>
+</tr>
+<tr>
+<td>Т 1 G 00-00</td>
+<td>Steam flow, t/h</td>
+</tr>
+<tr>
+<td>П 0 H RR-CC</td>
+<td>Depth of a rod, cm</td>
+</tr>
+<tr>
+<td>К 0 G RR-CC</td>
+<td>Flow of a channel</td>
+</tr>
+<tr>
+<td>К 0 К RR-CC</td>
+<td>Margin to the crisis of a channel, limit 1.0</td>
+</tr>
+<tr>
+<td>Д 0 N RR-CC</td>
+<td>Radial detector</td>
+</tr>
+</tbody>
+</table></div>
+<p>A lit «?» means the code was refused: E0001 incomplete, E0002 unknown, E0003 no such point. «!» means a value more than 10 % off its setpoint.</p>
+<h2 id="colouring-the-cartograms">Colouring the cartograms</h2>
+<figure><img src="../static/img/s_mtk.webp" alt="Channel cartogram" loading="lazy" width="1600" height="900"></figure>
+
+<p>Keyboard B: one key from 1 to 10, then «ЗАПУСК». «ПРЕКР» stops it. Amber: close to the limit. Red: limit exceeded.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>No.</th>
+<th>Shows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Channel power against its limit</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Channels well below the average</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Cells out of limits in the last ПРИЗМА sheet</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Flow too low: amber below 0.9 of rated, red below 0.8</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Flow too high</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Heating: power relative to flow</td>
+</tr>
+<tr>
+<td>7</td>
+<td>What changed since the previous sheet</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Margin to the crisis: amber below 1.1, red below 1.0</td>
+</tr>
+<tr>
+<td>9</td>
+<td>The hottest channels</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Lamp test</td>
+</tr>
+</tbody>
+</table></div>
+<p>Only subroutines 4 and 8 are documented. The other eight are assumed.</p>
+<h2 id="the-prizma-sheets">The ПРИЗМА sheets</h2>
+<p>Click the printer at the end of 1А to order one, then point at it to read: time, ОЗР margin, shape factors Kr (radius) and Kz (height), minimum margin to the crisis, number of cells out of limits.</p>
+<aside class="note"><strong>Good to know</strong><div><p>The time of the <strong>scan</strong> matters more than the time of printing. The sheet describes the core as it was seven minutes earlier.</p></div></aside><nav class="near" aria-label="Neighbouring pages"><a href="auxiliaries.html"><span>Previous page</span>The auxiliaries</a><a href="alarms.html"><span>Next page</span>Windows and alarms</a></nav></article></main></div><dialog id="big"><button>Close</button><img alt=""></dialog>
+<footer><p>Independent and unofficial, with no link to any operator, vendor or agency. Neither a training tool nor a safety reference.</p><p>Core map: <a href="https://commons.wikimedia.org/wiki/File:RBMK_Reaktor_ChNPP-4.svg">RBMK Reaktor ChNPP-4</a>, Wikimedia Commons, public domain. Events of 26 April 1986: INSAG-7, IAEA.</p></footer>
+<script>window.T={"none": "Nothing found. Try a shorter word, or the Russian name on the plate.", "untick": "Untick the whole page", "table": "Values as a table", "time": "Time", "sep": ": ", "units": {"% du nominal": "% of rated", "barres": "rods", "% de réactivité absorbée": "% of reactivity absorbed", "tr/min": "rpm"}, "names": {"Température du circuit": "Circuit temperature", "Pression des séparateurs": "Separator pressure", "Puissance du réacteur": "Reactor power", "Puissance électrique": "Electrical power", "Ouverture de la БРУ-К": "Opening of the БРУ-К", "Marge ОЗР": "ОЗР margin", "Après un arrêt depuis 100 %": "After a shutdown from 100 %", "Après une baisse de 100 à 50 %": "After a reduction from 100 to 50 %"}, "press": "{mpa} MPa, water at {t} °C, needle of 5П at {n}", "point": "Point at a rod to read its position.", "cell": "Cell {x}-{y}, {role}{pos}", "into": ", {m} m into the core", "out": ", fully withdrawn", "role": {"green": "manual, local or shutdown rod", "red": "automatic regulator rod", "yellow": "short rod, enters from below", "blue": "flux detector"}, "again": "Return to 01:22:30", "events": ["About 200 MW thermal. Four main pumps are running down with turbine 8.", "АЗ-5 pressed. Shutdown and manual rods start down.", "Emergency signals: period under 20 s, power above 530 MW.", "The run-down pumps disconnect.", "Coolant flow falls sharply. Drum pressure and level jump.", "Signal: pressure rise in the reactor space. Rod drives lose power.", "Rods stopped 2.5 to 3 m into their 7 m travel. End of record."]};</script>
+<script src="../static/data.js"></script>
+<script src="../static/search-en.js"></script>
+<script src="../static/charts.js"></script>
+<script src="../static/wiki.js"></script>
+</body>
+</html>

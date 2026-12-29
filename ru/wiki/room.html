@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Обзор помещения, Вики ОЗР</title>
+<meta name="claude:search" content="Три пульта дугой, изогнутая стена приборов, две торцевые стены. Всё, что находится над пультом, относится к нему.">
+<meta name="description" content="Три пульта дугой, изогнутая стена приборов, две торцевые стены. Всё, что находится над пультом, относится к нему.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Обзор помещения, Вики ОЗР">
+<meta property="og:description" content="Три пульта дугой, изогнутая стена приборов, две торцевые стены. Всё, что находится над пультом, относится к нему.">
+<link rel="alternate" hreflang="en" href="https://ozr-sim.github.io/ozr.github.io/wiki/room.html">
+<link rel="alternate" hreflang="fr" href="https://ozr-sim.github.io/ozr.github.io/fr/wiki/room.html">
+<link rel="alternate" hreflang="ru" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/room.html">
+<link rel="canonical" href="https://ozr-sim.github.io/ozr.github.io/ru/wiki/room.html">
+<meta property="og:image" content="https://ozr-sim.github.io/ozr.github.io/static/img/share.jpg">
+<link rel="icon" href="../../static/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../static/wiki.css">
+<link rel="stylesheet" href="../../static/site.css">
+</head>
+<body class="wiki">
+<a class="skip" href="#main">К содержимому</a>
+<header>
+<a class="sign" href="../index.html"><b>ОЗР</b></a>
+<button id="menu" aria-expanded="false" aria-controls="side">Содержание</button><div class="find"><input id="find" type="search" placeholder="Поиск: ДРК, АЗ-5, период…" aria-label="Поиск по вики" autocomplete="off"><div id="hits" hidden></div></div>
+<nav class="top" aria-label="Основное меню"><a href="../index.html">Игра</a><a href="../wiki/index.html" aria-current="page">Вики</a></nav>
+<nav class="langs" aria-label="Язык"><a href="../../wiki/room.html" lang="en" hreflang="en" title="English">EN</a><a href="../../fr/wiki/room.html" lang="fr" hreflang="fr" title="Français">FR</a><a href="../../ru/wiki/room.html" lang="ru" hreflang="ru" title="Русский" aria-current="true">RU</a></nav>
+</header>
+<div class="room"><nav id="side" aria-label="Содержание"><h2>С чего начать</h2><ul><li><a href="index.html">Главная</a></li><li><a href="simulator.html">Симулятор</a></li><li><a href="launching.html">Запуск игры</a></li><li><a href="controls.html">Управление и экран</a></li><li><a href="scenarios.html">Сценарии</a></li><li><a href="crew.html">Смена и сеть</a></li><li><a href="time.html">Время</a></li></ul><h2>Как работает блок</h2><ul><li><a href="plant.html">Общий обзор</a></li><li><a href="reactor.html">Реактор</a></li><li><a href="rods.html">Стержни</a></li><li><a href="ozr.html">ОЗР</a></li><li><a href="xenon.html">Ксенон</a></li><li><a href="regulators.html">Регуляторы</a></li><li><a href="protections.html">Защиты</a></li><li><a href="circuit.html">Главный контур</a></li><li><a href="steam.html">Пар и питательная вода</a></li><li><a href="turbines.html">Турбины</a></li><li><a href="electricity.html">Электрика</a></li><li><a href="auxiliaries.html">Вспомогательные системы</a></li><li><a href="skala.html">СКАЛА</a></li><li><a href="alarms.html">Сигнализация</a></li></ul><h2>Помещение</h2><ul><li><a href="room.html" aria-current="page">Обзор помещения</a></li><li><a href="desk-a.html">Пульт А</a></li><li><a href="desk-p.html">Пульт П</a></li><li><a href="desk-t.html">Пульт Т</a></li><li><a href="panels.html">Настенные панели</a></li></ul><h2>Управление блоком</h2><ul><li><a href="start-up.html">Пуск: общий план</a></li><li><a href="start-up-1.html">1. Подать напряжение</a></li><li><a href="start-up-2.html">2. Вода и насосы</a></li><li><a href="start-up-3.html">3. Критическое состояние</a></li><li><a href="start-up-4.html">4. Ядерный разогрев</a></li><li><a href="start-up-5.html">5. Первая турбина</a></li><li><a href="start-up-6.html">6. До 50 %</a></li><li><a href="at-power.html">На мощности</a></li><li><a href="shutdown.html">Плановый останов</a></li><li><a href="pump-trip.html">Потеря ГЦН</a></li><li><a href="26-april-1986.html">26 апреля 1986 года</a></li><li><a href="troubleshooting.html">Если что-то пошло не так</a></li></ul><h2>Справочник</h2><ul><li><a href="needles.html">Как читать приборы</a></li><li><a href="glossary.html">Глоссарий</a></li><li><a href="assumptions.html">Допущения и ограничения</a></li></ul></nav><main id="main"><article><h1>Обзор помещения</h1><p class="lead">Три пульта дугой, изогнутая стена приборов, две торцевые стены. Всё, что находится над пультом, относится к нему.</p><figure><img src="../../static/img/wide.webp" alt="Общий вид щита" loading="lazy" width="1600" height="900"></figure>
+
+<h2 id="kak-orientirovatsa">Как ориентироваться</h2>
+<p>Слева направо, лицом к изогнутой стене:</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Участок</th>
+<th>Что там</th>
+<th>Оператор</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Левый торец</td>
+<td>Картограммы каналов, табло сельсинов, печать СКАЛА</td>
+<td>СИУР</td>
+</tr>
+<tr>
+<td><a href="desk-a.html">Пульт А</a>, 1А–5А</td>
+<td>Реактор, стержни, регуляторы, СКАЛА</td>
+<td>СИУР</td>
+</tr>
+<tr>
+<td><a href="desk-p.html">Пульт П</a>, 1П–5П и далее</td>
+<td>Насосы, сепараторы, питательная вода, пар</td>
+<td>СИУБ</td>
+</tr>
+<tr>
+<td><a href="desk-t.html">Пульт Т</a>, 1Т–7Т</td>
+<td>Турбины, генераторы, электрическая схема</td>
+<td>СИУТ</td>
+</tr>
+<tr>
+<td>Правый торец</td>
+<td><a href="electricity.html#elektricheskii-shit-ili-paneli-6t-i-7t">Электрический щит</a> 1Э / 2Э</td>
+<td>СИУТ</td>
+</tr>
+</tbody>
+</table></div>
+<p>Номер каждой секции написан краской на передней стенке пульта.</p>
+<h2 id="stena-nad-pultami">Стена над пультами</h2>
+<p><a href="panels.html">Панели</a> с 9 по 24 разделены так же: до 13 — реактор, 14–17 — контур, 18–24 — турбины. Поэтому настенное табло квитируют с пульта, который стоит под ним.</p>
+<h2 id="kak-naiti-organ-upravlenia">Как найти орган управления</h2>
+<ol>
+<li>Откройте руководство (M) на странице операции и закройте его: органы управления с этой страницы обведены жёлтым.</li>
+<li>Или найдите табличку в этой вики.</li>
+<li>Наклонитесь (правая кнопка) и наведите курсор: подсказка подтвердит.</li>
+</ol>
+<h2 id="chto-eto-za-shit">Что это за щит</h2>
+<p>За образец взят щит третьего блока Чернобыльской АЭС в 1984 году, по фотографиям. Там, где участок пульта на них не читается, он дополнен по другим щитам РБМК. Оборудование при этом носит номера четвёртого блока: ТГ-7 и ТГ-8, секции 7Р и 8Р.</p><nav class="near" aria-label="Соседние страницы"><a href="alarms.html"><span>Предыдущая страница</span>Табло и сигнализация</a><a href="desk-a.html"><span>Следующая страница</span>Пульт А, реактор</a></nav></article></main></div><dialog id="big"><button>Закрыть</button><img alt=""></dialog>
+<footer><p>Независимый неофициальный проект, не связанный с эксплуатирующими организациями, производителями и ведомствами. Не тренажёр и не справочник по безопасности.</p><p>Карта зоны: <a href="https://commons.wikimedia.org/wiki/File:RBMK_Reaktor_ChNPP-4.svg">RBMK Reaktor ChNPP-4</a>, Wikimedia Commons, общественное достояние. События 26 апреля 1986 года: ИНСАГ-7, МАГАТЭ.</p></footer>
+<script>window.T={"none": "Ничего не найдено. Попробуйте слово короче или надпись с таблички.", "untick": "Снять все отметки", "table": "Значения таблицей", "time": "Время", "sep": ": ", "units": {"% du nominal": "% номинала", "barres": "стержней", "% de réactivité absorbée": "% поглощённой реактивности", "tr/min": "об/мин", "kgf/cm²": "кгс/см²", "MPa": "МПа", "MW": "МВт", "h": "ч", "s": "с", "m³/h": "м³/ч"}, "names": {"Température du circuit": "Температура контура", "Pression des séparateurs": "Давление в сепараторах", "Puissance du réacteur": "Мощность реактора", "Puissance électrique": "Электрическая мощность", "Ouverture de la БРУ-К": "Открытие БРУ-К", "Marge ОЗР": "ОЗР", "Après un arrêt depuis 100 %": "После останова со 100 %", "Après une baisse de 100 à 50 %": "После снижения со 100 до 50 %"}, "press": "{mpa} МПа, вода {t} °C, стрелка 5П на {n}", "point": "Наведите курсор на стержень, чтобы узнать его положение.", "cell": "Ячейка {x}-{y}, {role}{pos}", "into": ", погружён на {m} м", "out": ", полностью извлечён", "role": {"green": "стержень РР, ЛАР или АЗ", "red": "стержень автоматического регулятора", "yellow": "укороченный стержень, вводится снизу", "blue": "датчик потока"}, "again": "Вернуться к 01:22:30", "events": ["Около 200 МВт тепловых. Четыре ГЦН на выбеге вместе с ТГ-8.", "Нажата АЗ-5. Стержни АЗ и РР пошли вниз.", "Аварийные сигналы: период меньше 20 с, мощность выше 530 МВт.", "ГЦН выбега отключаются.", "Резкое падение расхода. Скачок давления и уровня в БС.", "Сигнал: повышение давления в реакторном пространстве. Муфты сервоприводов обесточены.", "Стержни остановились на 2,5–3 м из 7 м хода. Конец записи."]};</script>
+<script src="../../static/data.js"></script>
+<script src="../../static/search-ru.js"></script>
+<script src="../../static/charts.js"></script>
+<script src="../../static/wiki.js"></script>
+</body>
+</html>
