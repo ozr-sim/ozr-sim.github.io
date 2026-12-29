@@ -12,7 +12,11 @@ const unit = (u) => T.units[u] || u;
 
 // ---- contents
 const side = $('#side'), menu = $('#menu'), here = $('[aria-current]', side);
-menu.onclick = () => menu.setAttribute('aria-expanded', side.classList.toggle('open'));
+menu.onclick = () => {
+  side.style.setProperty('--under', $('header').getBoundingClientRect().bottom + 'px');
+  menu.setAttribute('aria-expanded', side.classList.toggle('open'));
+  document.documentElement.classList.toggle('held', side.classList.contains('open'));
+};
 if (here) side.scrollTop = here.offsetTop - side.clientHeight / 2;
 
 // ---- search: every section of every page (window.SEARCH)

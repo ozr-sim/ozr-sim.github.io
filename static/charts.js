@@ -18,7 +18,7 @@ function draw(box) {
     const g = svg('svg', { viewBox: `0 0 ${w} ${H}`, role: 'img', 'aria-label': s.name + ', ' + s.unit });
     for (const v of s.ticks) g.append(svg('line', { class: 'grid', x1: L, x2: w - R, y1: y(v), y2: y(v) }), svg('text', { x: L - 8, y: y(v) + 4, 'text-anchor': 'end' }, fmt(v, s.td ?? 0)));
     for (const t of c.ticks) if (w > 560 || c.ticks.indexOf(t) % 2 === 0) g.append(svg('text', { x: x(t), y: H - 4, 'text-anchor': x(t) > w - R - 14 ? 'end' : 'middle' }, t + ' ' + c.unit));
-    g.append(svg('path', { class: 'line', d: s.v.map((v, i) => (i ? 'L' : 'M') + x(c.t[i]).toFixed(1) + ' ' + y(Math.min(s.max, Math.max(s.min, v))).toFixed(1)).join('') }));
+    g.append(svg('path', { class: 'line', pathLength: 1, d: s.v.map((v, i) => (i ? 'L' : 'M') + x(c.t[i]).toFixed(1) + ' ' + y(Math.min(s.max, Math.max(s.min, v))).toFixed(1)).join('') }));
     const cross = svg('line', { class: 'cross', y1: T, y2: H - B, visibility: 'hidden' });
     g.append(cross);
     const h = document.createElement('h3'), o = document.createElement('output');
