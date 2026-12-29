@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://ozr-sim.github.io/sitemap.xml
