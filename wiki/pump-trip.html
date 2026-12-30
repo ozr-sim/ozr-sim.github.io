@@ -34,7 +34,7 @@
 <p>ГЦН-13, key «ГЦН-3» on 2П, stops. Only two pumps are left in the first loop: the АЗ-1 trips and brings the setpoint down to 60 % in twenty seconds. The pressure falls to 6.64 MPa, then recovers.</p>
 <p><strong>Do nothing for one minute.</strong> The system knows how to handle it. Check:</p>
 <ul>
-<li><label><input type="checkbox" id="k-panne-gcn-0"><span>The regulator is still in service (3А or 5А).</span></label></li>
+<li><label><input type="checkbox" id="k-panne-gcn-0"><span>The regulator is still in service (its white lamp «ВКЛ.», 2А to 4А).</span></label></li>
 <li><label><input type="checkbox" id="k-panne-gcn-1"><span>The pressure is coming back to 69 kgf/cm², the БРУ-К is closed.</span></label></li>
 <li><label><input type="checkbox" id="k-panne-gcn-2"><span>The level stays around 0.</span></label></li>
 <li><label><input type="checkbox" id="k-panne-gcn-3"><span>Acknowledge: K.</span></label></li>
@@ -45,7 +45,7 @@
 <li><label><input type="checkbox" id="k-panne-gcn-4"><span>1А: call 513, close the ДРК to 30, release.</span></label></li>
 <li><label><input type="checkbox" id="k-panne-gcn-5"><span>2П: «ГЦН-3».</span></label></li>
 <li><label><input type="checkbox" id="k-panne-gcn-6"><span>1А: reopen 513 little by little.</span></label></li>
-<li><label><input type="checkbox" id="k-panne-gcn-7"><span>5А: «ОТМЕНА ПК». The ПК mode has stayed latched since the reduction.</span></label></li>
+<li><label><input type="checkbox" id="k-panne-gcn-7"><span>3А: «ОТМЕНА ПК». The ПК mode has stayed latched since the reduction.</span></label></li>
 </ul>
 <aside class="note"><strong>Checked</strong><div><p>The simulation also accepts a restart with the ДРК wide open, without a trip. At 30 % the ОЗР margin loses one rod in the process, against one and a half wide open.</p></div></aside>
 

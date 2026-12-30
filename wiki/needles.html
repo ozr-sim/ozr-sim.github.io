@@ -29,7 +29,7 @@
 <nav class="langs" aria-label="Language"><a href="../wiki/needles.html" lang="en" hreflang="en" title="English" aria-current="true">EN</a><a href="../fr/wiki/needles.html" lang="fr" hreflang="fr" title="Français">FR</a><a href="../ru/wiki/needles.html" lang="ru" hreflang="ru" title="Русский">RU</a></nav>
 </header>
 <div class="room"><nav id="side" aria-label="Contents"><h2>Getting started</h2><ul><li><a href="index.html">Home</a></li><li><a href="simulator.html">The simulator</a></li><li><a href="launching.html">Launching the game</a></li><li><a href="controls.html">Controls and screen</a></li><li><a href="scenarios.html">Scenarios</a></li><li><a href="crew.html">The crew and the network</a></li><li><a href="time.html">Time</a></li></ul><h2>How the plant works</h2><ul><li><a href="plant.html">Overview</a></li><li><a href="reactor.html">The reactor</a></li><li><a href="rods.html">The rods</a></li><li><a href="ozr.html">ОЗР, the margin</a></li><li><a href="xenon.html">Xenon</a></li><li><a href="regulators.html">The regulators</a></li><li><a href="protections.html">The protections</a></li><li><a href="circuit.html">The main circuit</a></li><li><a href="steam.html">Steam and feedwater</a></li><li><a href="turbines.html">The turbines</a></li><li><a href="electricity.html">Electricity</a></li><li><a href="auxiliaries.html">The auxiliaries</a></li><li><a href="skala.html">SKALA</a></li><li><a href="alarms.html">Alarms</a></li><li><a href="main-pumps.html">The ГЦН pumps</a></li><li><a href="rod-cooling.html">Rod cooling (СУЗ)</a></li><li><a href="gas.html">The gas circuit</a></li></ul><h2>The room</h2><ul><li><a href="room.html">Tour of the room</a></li><li><a href="desk-a.html">Desk А</a></li><li><a href="desk-p.html">Desk П</a></li><li><a href="desk-t.html">Desk Т</a></li><li><a href="panels.html">Wall panels</a></li></ul><h2>Running the unit</h2><ul><li><a href="start-up.html">Start-up: the whole plan</a></li><li><a href="start-up-1.html">Restoring power</a></li><li><a href="start-up-2.html">Water and pumps</a></li><li><a href="start-up-3.html">Going critical</a></li><li><a href="start-up-4.html">Nuclear heat-up</a></li><li><a href="start-up-5.html">The first turbine</a></li><li><a href="start-up-6.html">Up to 50 %</a></li><li><a href="at-power.html">At power</a></li><li><a href="shutdown.html">Planned shutdown</a></li><li><a href="pump-trip.html">Loss of a main pump</a></li><li><a href="26-april-1986.html">26 April 1986</a></li><li><a href="troubleshooting.html">When something goes wrong</a></li></ul><h2>Reference</h2><ul><li><a href="needles.html" aria-current="page">Reading the needles</a></li><li><a href="glossary.html">Glossary and alphabet</a></li><li><a href="assumptions.html">Assumptions and limits</a></li></ul></nav><main id="main"><article><h1>Reading the needles</h1><p class="lead">Almost all the dials go from 0 to 100. What 100 is worth changes from one to the next.</p><h2 id="converter">Converter</h2>
-<div class="conv"><div><label for="dial">Dial</label><select id="dial"><option value="temp">Circuit temperature, 5П and 3П</option><option value="arm">АРМ power and setpoint, 3А</option><option value="speed">Turbine speed, 1Т and 5Т</option><option value="flow">Flow of a ГЦН, 2П</option></select></div><div><label for="needle">Needle</label><input id="needle" type="number" min="0" max="100" value="40"><div class="scale"><i id="dial-i"></i></div><output id="dial-out"></output></div><div><label for="kgf">Separator pressure, kgf/cm²</label><input id="kgf" type="number" min="1" max="90" value="64"><output id="kgf-out"></output></div></div>
+<div class="conv"><div><label for="dial">Dial</label><select id="dial"><option value="temp">Circuit temperature, 5П and 3П</option><option value="arm">АРМ setpoint, 3А</option><option value="speed">Turbine speed, 1Т and 5Т</option><option value="flow">Flow of a ГЦН, 2П</option></select></div><div><label for="needle">Needle</label><input id="needle" type="number" min="0" max="100" value="40"><div class="scale"><i id="dial-i"></i></div><output id="dial-out"></output></div><div><label for="kgf">Separator pressure, kgf/cm²</label><input id="kgf" type="number" min="1" max="90" value="64"><output id="kgf-out"></output></div></div>
 
 <h2 id="what-each-dial-is-worth">What each dial is worth</h2>
 <div class="scroll"><table>
@@ -67,14 +67,14 @@
 <td>alarm at ±100</td>
 </tr>
 <tr>
-<td>3А, АРМ</td>
-<td>Power, setpoint</td>
+<td>3А, УЗМ</td>
+<td>АРМ setpoint</td>
 <td>6 % of rated</td>
 <td>0.28 % at 5, 5.3 % at 88</td>
 </tr>
 <tr>
-<td>3А, АР</td>
-<td>Power, setpoint</td>
+<td>2А, УЗМ</td>
+<td>АР setpoint</td>
 <td>100 %</td>
 <td>direct</td>
 </tr>
