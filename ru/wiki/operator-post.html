@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Работа на месте СИУРа, Вики ОЗР</title>
+<meta name="claude:search" content="Реактор — это три величины: мощность, её распределение и запас стержней, которые ещё можно ввести. Для этого и нужен весь пульт А.">
+<meta name="description" content="Реактор — это три величины: мощность, её распределение и запас стержней, которые ещё можно ввести. Для этого и нужен весь пульт А.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Работа на месте СИУРа, Вики ОЗР">
+<meta property="og:description" content="Реактор — это три величины: мощность, её распределение и запас стержней, которые ещё можно ввести. Для этого и нужен весь пульт А.">
+<link rel="alternate" hreflang="en" href="https://ozr-sim.github.io/wiki/operator-post.html">
+<link rel="alternate" hreflang="fr" href="https://ozr-sim.github.io/fr/wiki/operator-post.html">
+<link rel="alternate" hreflang="ru" href="https://ozr-sim.github.io/ru/wiki/operator-post.html">
+<link rel="alternate" hreflang="x-default" href="https://ozr-sim.github.io/wiki/operator-post.html">
+<link rel="canonical" href="https://ozr-sim.github.io/ru/wiki/operator-post.html">
+<meta property="og:image" content="https://ozr-sim.github.io/static/img/share.jpg">
+<meta name="google-site-verification" content="nMMgCsMSJ6Ng8PAN-yHsBNbMBdQqOX4_Mws8RNuwFSY">
+<link rel="icon" href="../../static/img/logo-tiny.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../static/img/touch.png">
+<link rel="stylesheet" href="../../static/wiki.css">
+<link rel="stylesheet" href="../../static/site.css">
+</head>
+<body class="wiki">
+<a class="skip" href="#main">К содержимому</a>
+<header>
+<a class="sign" href="../index.html"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="44 44 936 936"><circle cx="512" cy="512" r="430" fill="#1f3c48" stroke="#edeae0" stroke-width="72"/><path d="M273.0 751.0L350.8 673.2" stroke="#edeae0" stroke-width="50"/><path d="M199.7 382.7L301.4 424.7" stroke="#edeae0" stroke-width="50"/><path d="M512.0 174.0L512.0 284.0" stroke="#edeae0" stroke-width="50"/><path d="M824.3 382.7L722.6 424.7" stroke="#edeae0" stroke-width="50"/><path d="M751.0 751.0L673.2 673.2" stroke="#edeae0" stroke-width="50"/><path class="needle" fill="#d23230" d="M495.0 513.0L225.1 644.4A18.0 18.0 0 0 0 237.3 678.2L529.0 607.0Z"/><circle cx="512" cy="560" r="78" fill="#edeae0"/></svg><b>ОЗР</b></a>
+<button id="menu" aria-expanded="false" aria-controls="side">Содержание</button><div class="find"><input id="find" type="search" placeholder="Поиск: ДРК, АЗ-5, период…" aria-label="Поиск по вики" autocomplete="off"><div id="hits" hidden></div></div>
+<nav class="top" aria-label="Основное меню"><a href="../index.html">Игра</a><a href="../wiki/index.html" aria-current="page">Вики</a></nav>
+<nav class="langs" aria-label="Язык"><a href="../../wiki/operator-post.html" lang="en" hreflang="en" title="English">EN</a><a href="../../fr/wiki/operator-post.html" lang="fr" hreflang="fr" title="Français">FR</a><a href="../../ru/wiki/operator-post.html" lang="ru" hreflang="ru" title="Русский" aria-current="true">RU</a></nav>
+</header>
+<div class="room"><nav id="side" aria-label="Содержание"><h2>С чего начать</h2><ul><li><a href="index.html">Главная</a></li><li><a href="simulator.html">Симулятор</a></li><li><a href="launching.html">Запуск игры</a></li><li><a href="controls.html">Управление и экран</a></li><li><a href="scenarios.html">Сценарии</a></li><li><a href="crew.html">Смена и сеть</a></li><li><a href="time.html">Время</a></li></ul><h2>Как работает блок</h2><ul><li><a href="plant.html">Общий обзор</a></li><li><a href="reactor.html">Реактор</a></li><li><a href="rods.html">Стержни</a></li><li><a href="ozr.html">ОЗР</a></li><li><a href="xenon.html">Ксенон</a></li><li><a href="regulators.html">Регуляторы</a></li><li><a href="protections.html">Защиты</a></li><li><a href="circuit.html">Главный контур</a></li><li><a href="steam.html">Пар и питательная вода</a></li><li><a href="turbines.html">Турбины</a></li><li><a href="electricity.html">Электрика</a></li><li><a href="auxiliaries.html">Вспомогательные системы</a></li><li><a href="skala.html">СКАЛА</a></li><li><a href="alarms.html">Сигнализация</a></li><li><a href="main-pumps.html">Насосы ГЦН</a></li><li><a href="rod-cooling.html">Охлаждение СУЗ</a></li><li><a href="gas.html">Газовый контур</a></li></ul><h2>Помещение</h2><ul><li><a href="room.html">Обзор помещения</a></li><li><a href="desk-a.html">Пульт А</a></li><li><a href="desk-p.html">Пульт П</a></li><li><a href="desk-t.html">Пульт Т</a></li><li><a href="panels.html">Настенные панели</a></li><li><a href="operator-post.html" aria-current="page">Место СИУРа</a></li></ul><h2>Управление блоком</h2><ul><li><a href="start-up.html">Пуск: общий план</a></li><li><a href="start-up-1.html">Подать напряжение</a></li><li><a href="start-up-2.html">Вода и насосы</a></li><li><a href="start-up-3.html">Критическое состояние</a></li><li><a href="start-up-4.html">Ядерный разогрев</a></li><li><a href="start-up-5.html">Первая турбина</a></li><li><a href="start-up-6.html">До 50 %</a></li><li><a href="at-power.html">На мощности</a></li><li><a href="shutdown.html">Плановый останов</a></li><li><a href="pump-trip.html">Потеря ГЦН</a></li><li><a href="26-april-1986.html">26 апреля 1986 года</a></li><li><a href="troubleshooting.html">Если что-то пошло не так</a></li></ul><h2>Справочник</h2><ul><li><a href="needles.html">Как читать приборы</a></li><li><a href="glossary.html">Глоссарий</a></li><li><a href="assumptions.html">Допущения и ограничения</a></li></ul></nav><main id="main"><article><h1>Работа на месте СИУРа</h1><p class="lead">Реактор — это три величины: мощность, её распределение и запас стержней, которые ещё можно ввести. Для этого и нужен весь пульт А.</p><figure><img src="../../static/img/d2A.webp" srcset="../../static/img/s/d2A.webp 960w, ../../static/img/d2A.webp 1920w" sizes="(min-width: 1000px) 900px, 100vw" alt="Пульт 2А: два основных регулятора" loading="lazy" width="1600" height="900"></figure>
+
+<h2 id="za-chem-sledit">За чем следить</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Величина</th>
+<th>Где смотреть</th>
+<th>Чем исправлять</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Полная мощность</td>
+<td>3А, мегаватты и рассогласование</td>
+<td>Уставка ЗдМ, за которой следует регулятор</td>
+</tr>
+<tr>
+<td>Распределение</td>
+<td>Двенадцать приборов зон на 4А, картограммы, лампы между сельсинами</td>
+<td>Ручные стержни, корректор на 5А</td>
+</tr>
+<tr>
+<td>Запас стержней, <a href="ozr.html">ОЗР</a></td>
+<td><a href="skala.html">СКАЛА</a>, распечатка ПРИЗМА</td>
+<td>Подождать или снизить мощность</td>
+</tr>
+</tbody>
+</table></div>
+<p>Первой величиной регулятор занимается сам. Две другие — ваши.</p>
+<h2 id="kto-i-kogda-derzhit-moshnost">Кто и когда держит мощность</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Мощность</th>
+<th>Регулятор</th>
+<th>На что смотреть</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>До критичности</td>
+<td>Нет</td>
+<td>Скорость счёта и период, на 4А</td>
+</tr>
+<tr>
+<td>До 0,25 %</td>
+<td>Нет</td>
+<td>Период; по одному стержню</td>
+</tr>
+<tr>
+<td>0,25–6 %</td>
+<td>АРМ, 3А</td>
+<td>Стержни регулятора между 1 и 5 м</td>
+</tr>
+<tr>
+<td>5–16 %</td>
+<td>1АР или 2АР, 2А</td>
+<td>То же, на 2А</td>
+</tr>
+<tr>
+<td>Выше 16 %</td>
+<td>ЛАР, 3А</td>
+<td>Двенадцать зон</td>
+</tr>
+</tbody>
+</table></div>
+<p>Подробнее о каждом: <a href="regulators.html">Регуляторы</a>.</p>
+<h2 id="kamery-scheta">Камеры счёта</h2>
+<p>В самом низу диапазона три камеры ИСС считают нейтроны поштучно. Их приборы «СКОР. СЧЕТА» находятся на 4А.</p>
+<p>Когда прибор доходит до конца шкалы, на панели 6 загорается табло «N ПРЕДЕЛ ИСС». Тогда персонал извлекает камеру наполовину, что расширяет её диапазон, а позже — полностью. Стрелка падает: <strong>это не снижение мощности</strong>. Делать ничего не нужно; минута на камеру, по очереди. После останова камеры возвращают на место.</p>
+<h2 id="smena-ar-bez-tolchka">Смена АР без толчка</h2>
+<p>1АР и 2АР заменяют друг друга. Чтобы освободить работающий:</p>
+<ul>
+<li><label><input type="checkbox" id="k-poste-siur-0"><span>2А: у другого горит лампа «ГОТОВН.».</span></label></li>
+<li><label><input type="checkbox" id="k-poste-siur-1"><span>Поверните ключ «РЕЖИМ» первого из положения АВТ.</span></label></li>
+<li><label><input type="checkbox" id="k-poste-siur-2"><span>Другой включится сам, на той же мощности, и за несколько минут выведет её на уставку.</span></label></li>
+</ul>
+<p>Если другой не готов, мощность остаётся <strong>без регулятора</strong>: сразу включите какой-нибудь снова.</p>
+<h2 id="srabotala-signalizacia">Сработала сигнализация</h2>
+<ul>
+<li><label><input type="checkbox" id="k-poste-siur-3"><span>Снимите звук на 3А и сначала прочитайте, потом действуйте.</span></label></li>
+<li><label><input type="checkbox" id="k-poste-siur-4"><span>Панель 4: защиты и оба АР. Панель 6: АРМ, период, датчики в зоне. Панель 3: зоны ЛАР.</span></label></li>
+<li><label><input type="checkbox" id="k-poste-siur-5"><span>После АЗ-5 — панель 12: в блоке «ПЕРВОПРИЧИНА АЗ» горит только одно табло, первая причина. Остальные панели показывают и последствия.</span></label></li>
+<li><label><input type="checkbox" id="k-poste-siur-6"><span>Найдите табло в статье <a href="alarms.html">Сигнализация</a>, а причину — в статье <a href="protections.html">Защиты</a>.</span></label></li>
+</ul>
+<h2 id="chto-zavisit-ot-drugih">Что зависит от других</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Вы хотите</th>
+<th>Предупредите</th>
+<th>Почему</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Поднять мощность</td>
+<td>СИУБа</td>
+<td>Один питательный насос на каждые 25 %</td>
+</tr>
+<tr>
+<td>Менять мощность выше 16 %</td>
+<td>СИУТа</td>
+<td>Пар должен уходить в турбины</td>
+</tr>
+<tr>
+<td>Пройти 60 %</td>
+<td>СИУБа</td>
+<td>Ключ уровня на 5П меняет положение</td>
+</tr>
+</tbody>
+</table></div>
+<p>Если эти места держит смена, она делает это сама: лист указаний скажет, когда её подождать.</p>
+<aside class="note"><strong>Полезно знать</strong><div><p>Органы управления и табло этого места взяты из документа о блоке 3, составленного после 1986 года, и расставлены по фотографиям блока 4. Надписи в блоке «ПЕРВОПРИЧИНА АЗ» предположительные: на фотографии их закрывают наклейки.</p></div></aside><nav class="near" aria-label="Соседние страницы"><a href="panels.html"><span>Предыдущая страница: </span>Настенные панели</a><a href="start-up.html"><span>Следующая страница: </span>Пуск из холодного состояния</a></nav></article></main></div><dialog id="big"><button>Закрыть</button><img alt=""></dialog>
+<footer><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="44 44 936 936"><circle cx="512" cy="512" r="430" fill="#1f3c48" stroke="#edeae0" stroke-width="72"/><path d="M273.0 751.0L350.8 673.2" stroke="#edeae0" stroke-width="50"/><path d="M199.7 382.7L301.4 424.7" stroke="#edeae0" stroke-width="50"/><path d="M512.0 174.0L512.0 284.0" stroke="#edeae0" stroke-width="50"/><path d="M824.3 382.7L722.6 424.7" stroke="#edeae0" stroke-width="50"/><path d="M751.0 751.0L673.2 673.2" stroke="#edeae0" stroke-width="50"/><path class="needle" fill="#d23230" d="M495.0 513.0L225.1 644.4A18.0 18.0 0 0 0 237.3 678.2L529.0 607.0Z"/><circle cx="512" cy="560" r="78" fill="#edeae0"/></svg><p>Независимый неофициальный проект, не связанный с эксплуатирующими организациями, производителями и ведомствами. Не тренажёр и не справочник по безопасности.</p></footer>
+<script>window.T={"none": "Ничего не найдено. Попробуйте слово короче или надпись с таблички.", "untick": "Снять все отметки", "table": "Значения таблицей", "time": "Время", "sep": ": ", "units": {"% du nominal": "% номинала", "barres": "стержней", "% de réactivité absorbée": "% поглощённой реактивности", "tr/min": "об/мин", "kgf/cm²": "кгс/см²", "MPa": "МПа", "MW": "МВт", "h": "ч", "s": "с", "m³/h": "м³/ч"}, "names": {"Température du circuit": "Температура контура", "Pression des séparateurs": "Давление в сепараторах", "Puissance du réacteur": "Мощность реактора", "Puissance électrique": "Электрическая мощность", "Ouverture de la БРУ-К": "Открытие БРУ-К", "Marge ОЗР": "ОЗР", "Après un arrêt depuis 100 %": "После останова со 100 %", "Après une baisse de 100 à 50 %": "После снижения со 100 до 50 %"}, "press": "{mpa} МПа, вода {t} °C, стрелка 5П на {n}"};</script>
+<script src="../../static/data.js"></script>
+<script src="../../static/search-ru.js"></script>
+<script src="../../static/charts.js"></script>
+<script src="../../static/wiki.js"></script>
+</body>
+</html>
